@@ -347,6 +347,29 @@ depois da visita técnica, no Rio de Janeiro e no Grande Rio.
 
 ---
 
+## Cervejeira não gela: 7 causas e o que fazer
+
+Fonte: https://www.santosrefricomercial.com.br/blog/cervejeira-nao-gela.html
+Publicado em 2 de dezembro de 2026.
+
+As causas mais comuns de cervejeira que não gela são sete: condensador sujo,
+porta que não veda, ventilador interno parado, bloco de gelo no evaporador
+(degelo com defeito ou ar úmido entrando pela porta), controlador ou sensor
+desregulado, carga quente ou local sem ventilação e falta de gás ou compressor
+sem partida. Quando a cervejeira congela a cerveja, o defeito está no
+controlador ou no sensor, não no gás.
+
+A maioria das cervejeiras trabalha entre 0 °C e 4 °C, e as de frost vão abaixo
+de zero; a fabricante Imbera informa de 0 °C a -6 °C para as cervejeiras dela.
+Cervejeira abastecida de uma vez com cerveja em temperatura ambiente leva
+várias horas para voltar ao ponto, e isso não é defeito. Só completar o gás não
+resolve: se falta gás, há microvazamento a localizar e corrigir. A Santos
+Refrigeração conserta cervejeiras envelopadas de cervejaria e das fabricantes
+Metalfrio, Imbera, Gelopar e Esmaltec, no Rio de Janeiro e no Grande Rio, e não
+vende equipamento nem peça.
+
+---
+
 ## Equipamentos atendidos
 
 Câmara fria e câmara frigorífica — conserto, manutenção preventiva e corretiva,

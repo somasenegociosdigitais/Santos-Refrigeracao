@@ -3,7 +3,8 @@
  * Modal do WhatsApp. Todo link wa.me do site abre este modal (nome + telefone)
  * em vez de ir direto. Ao enviar: gera o código S-XXXX, manda o evento
  * whatsapp_lead pro dataLayer (GTM → GA4 + conversão Ads), grava a linha na
- * planilha e abre o WhatsApp com o código na mensagem.
+ * planilha e abre o WhatsApp com o código na mensagem. "Continuar sem preencher"
+ * faz o mesmo sem nome e telefone (lead_tipo: sem_dados).
  * Origem do botão: data-origem no link; senão cabecalho / rodape / conteudo.
  * Helpers (window.sr) vêm do Rastreio.astro, no <head>.
  */
@@ -25,6 +26,7 @@ import { NEGOCIO } from '../data/site.js';
 <span id="modal-zap-erro" role="alert" style="display:none;font-size:var(--fs-sm);color:#B42318">Confira o telefone com DDD.</span>
 <label style="display:flex;gap:10px;align-items:flex-start;font-size:var(--fs-sm);color:var(--text-muted);cursor:pointer"><input name="aceite" type="checkbox" required style="margin-top:3px;width:18px;height:18px;flex:0 0 auto"> Concordo em ser contatado pela {NEGOCIO.marca} para este atendimento.</label>
 <button type="submit" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:48px;background:var(--color-whatsapp);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:var(--fs-base);padding:14px 24px;border:none;border-radius:var(--radius-md);cursor:pointer">Abrir WhatsApp</button>
+<button type="button" id="modal-zap-pular" style="align-self:center;min-height:44px;padding:8px 12px;border:none;background:none;font-family:var(--font-body);font-size:var(--fs-sm);font-weight:600;color:var(--text-muted);text-decoration:underline;cursor:pointer">Continuar sem preencher</button>
 </form>
 </dialog>
 <style is:global>#modal-zap::backdrop{background:rgba(23,31,46,0.6)}</style>
@@ -44,6 +46,15 @@ import { NEGOCIO } from '../data/site.js';
   }, true);
   document.getElementById('modal-zap-fechar').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  // Atalho: abre o WhatsApp sem nome e telefone. Conta como whatsapp_lead (lead_tipo: sem_dados)
+  // para a conversão não depender do formulário; a linha da planilha vai marcada "sem dados".
+  document.getElementById('modal-zap-pular').addEventListener('click', function () {
+    var codigo = sr.codigo();
+    sr.evento('whatsapp_lead', { lead_code: codigo, cta_source: origemAtual, lead_tipo: 'sem_dados' });
+    sr.planilha({ tipo: 'WhatsApp (sem dados)', codigo: codigo, origem: origemAtual });
+    sr.abrir('Olá, vim pelo site e gostaria de um orçamento.\n\nCódigo do site: ' + codigo);
+    form.reset(); dlg.close();
+  });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var nome = form.nome.value.trim(), tel = sr.tel(form.tel.value);

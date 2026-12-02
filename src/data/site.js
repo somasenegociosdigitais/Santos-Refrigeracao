@@ -84,6 +84,7 @@ export const GRADE_HOME = [
     ['Expositor de bebidas', '/expositor-de-bebidas.html'],
     ['Cervejeira', '/cervejeira.html'],
     ['Conserto de geladeira', '/conserto-de-geladeira.html'],
+    ['Freezer comercial', '/conserto-de-freezer-comercial.html'],
   ]],
   ['/assets/icon-balcao-foto.webp', 'Balcão refrigerado', 'Conserto e manutenção de balcão refrigerado e expositor.', '/balcao-refrigerado.html'],
   ['/assets/icon-p-ilha.webp', 'Ilha de congelados', 'Conserto e manutenção de ilha de congelados e expositor.', '/ilha-de-congelados.html'],
