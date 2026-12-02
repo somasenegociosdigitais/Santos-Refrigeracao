@@ -2115,7 +2115,7 @@
     "metaDescription": "Quanto custa uma câmara fria: faixas de preço de referência, diferença entre 2x2 e 3x3, resfriados e congelados, e o que muda o valor do orçamento.",
     "category": "Câmara fria",
     "published": "2026-11-25",
-    "updated": "2026-11-25",
+    "updated": "2026-12-02",
     "readMin": 9,
     "cover": "/assets/trab-cfi-1.webp",
     "coverAlt": "Porta de uma câmara fria de produtos refrigerados vista por fora, com o controlador ao lado",
@@ -2133,7 +2133,8 @@
         "body": [
           "Dois tipos de equipamento aparecem na mesma busca. A mini câmara é um refrigerador de linha, com portas, comprado pronto em loja. A câmara modular é montada no local com painéis, tem porta para entrar e equipamento escolhido para o espaço.",
           "Em novembro de 2026, as mini câmaras prontas apareciam em loja online por cerca de R$ 5,5 mil a R$ 6,2 mil no modelo de 700 litros, R$ 8,1 mil a R$ 9 mil no de 1.100 litros e de R$ 15,6 mil a R$ 27,5 mil nos modelos de 2.900 a 4.000 litros.",
-          "Para câmara modular pequena e nova, os anúncios partiam de R$ 10 mil a R$ 20 mil. Um deles, de uma câmara de resfriados de 2,30 x 2,30 x 2,20 m, pedia cerca de R$ 14,3 mil. São preços de anúncio, na configuração mais simples: piso isolado, adequação elétrica e instalação no local podem não estar incluídos. Os pontos a seguir explicam por que o orçamento real varia tanto."
+          "Para câmara modular pequena e nova, os anúncios partiam de R$ 10 mil a R$ 20 mil. Um deles, de uma câmara de resfriados de 2,30 x 2,30 x 2,20 m, pedia cerca de R$ 14,3 mil. São preços de anúncio, na configuração mais simples: piso isolado, adequação elétrica e instalação no local podem não estar incluídos. Os pontos a seguir explicam por que o orçamento real varia tanto.",
+          "Fontes, consultadas em novembro de 2026: lojas online (<a href=\"https://m.magazineluiza.com.br/busca/camara+fria/\" target=\"_blank\" rel=\"nofollow noopener\">Magazine Luiza</a>) para as mini câmaras e classificados (<a href=\"https://www.mfrural.com.br/busca/camaras-frias/categoria/6-instalacoes\" target=\"_blank\" rel=\"nofollow noopener\">MF Rural</a>) para as câmaras modulares. São referências externas de mercado, não orçamento da Santos Refrigeração, e podem mudar ou sair do ar."
         ]
       },
       {
@@ -2354,7 +2355,7 @@
     "lead": "Cervejeira que não gela aparece primeiro no copo: a cerveja sai fresca em vez de gelada, e o cliente percebe antes do dono. Como ela trabalha mais fria que qualquer outro expositor do salão, qualquer perda de rendimento aparece nela antes. Este guia mostra as sete causas mais comuns em cervejeira vertical, de encosto e slim, de qualquer marca, e também o caso contrário: a cervejeira que congela a cerveja.",
     "answer": {
       "title": "Por que a cervejeira não gela?",
-      "text": "As causas mais comuns de cervejeira que não gela são sete: condensador sujo, porta que não veda, ventilador interno parado, bloco de gelo no evaporador, controlador ou sensor desregulado, carga quente ou local sem ventilação e falta de gás ou compressor sem partida. Quatro delas a equipe confere sem ferramenta. Quando a cervejeira congela a cerveja, o defeito está no controlador ou no sensor."
+      "text": "As causas mais comuns de cervejeira que não gela são sete: condensador sujo, porta que não veda, ventilador interno parado, bloco de gelo no evaporador, controlador ou sensor desregulado, carga quente ou local sem ventilação e falta de gás ou compressor sem partida. Quatro delas a equipe confere sem ferramenta. Quando a cervejeira congela a cerveja, uma das possibilidades é falha no controlador de temperatura ou no sensor."
     },
     "summaryTitle": "As 7 causas mais comuns de cervejeira que não gela",
     "sections": [
@@ -2410,8 +2411,8 @@
         },
         "body": [
           "O controlador decide quando o compressor liga e desliga. Regulagem alterada durante a limpeza, sensor fora de posição e controlador com defeito fazem a cervejeira parar antes de chegar na temperatura ou, no caso contrário, não parar nunca.",
-          "A faixa certa depende do modelo. A maioria trabalha entre 0 °C e 4 °C, e as cervejeiras de frost vão abaixo de zero. A <a href=\"https://www.reclameaqui.com.br/empresa/imbera/conteudos/qual-a-temperatura-ideal-para-cada-equipamento_EWpNZ-oBbcN10RZk/\" target=\"_blank\" rel=\"noopener\">fabricante Imbera</a>, por exemplo, informa de 0 °C a −6 °C para as cervejeiras dela.",
-          "<strong>Como conferir:</strong> compare o número do painel com um termômetro colocado no meio da carga por algumas horas. Se a cervejeira está congelando a cerveja e estourando garrafa, o controlador está regulado baixo demais ou o sensor não está lendo: é a mesma peça, com o defeito no sentido oposto."
+          "A temperatura adequada depende do modelo da cervejeira, das recomendações do fabricante, do tipo de bebida e da preferência de consumo. Alguns equipamentos trabalham próximos da faixa de 0 °C a 4 °C, e as cervejeiras de frost vão abaixo de zero. Consulte as especificações do modelo antes de alterar a regulagem.",
+          "<strong>Como conferir:</strong> compare o número do painel com um termômetro colocado no meio da carga por algumas horas. Quando a cervejeira começa a congelar as bebidas, uma das possibilidades é falha no controlador de temperatura ou no sensor. Também podem existir problemas de regulagem, de circulação de ar ou no funcionamento do sistema de refrigeração. O diagnóstico depende da verificação do equipamento e das condições em que ele está instalado."
         ]
       },
       {
@@ -2458,8 +2459,8 @@
       "button": "Chamar técnico de cervejeira"
     },
     "cta": {
-      "title": "Quando chamar o técnico",
-      "body": "Chame quando a cervejeira está ligada e não gela nada, quando o bloco de gelo volta um ou dois dias depois de derreter, quando o motor não desliga mesmo com condensador limpo e porta vedando, quando o painel não bate com o termômetro ou quando a cerveja começa a congelar. O técnico da Santos Refrigeração mede pressão e corrente, testa ventilador, degelo, sensor e controlador e localiza vazamento quando falta gás. Você recebe o diagnóstico e o preço fechado antes do serviço. Em equipamento comercial a visita é sem custo, no Rio de Janeiro e no Grande Rio."
+      "title": "Quando chamar uma assistência técnica de cervejeira?",
+      "body": "Se a cervejeira continua sem gelar mesmo depois de conferir a regulagem, a ventilação e o fechamento da porta, pode existir uma falha no sistema de refrigeração, no controlador, no sensor ou em outro componente. Chame também quando o bloco de gelo volta um ou dois dias depois de derreter, quando o painel não bate com o termômetro ou quando a cerveja começa a congelar. A Santos Refrigeração faz o diagnóstico e a manutenção de cervejeiras comerciais no Rio de Janeiro e Grande Rio: o equipamento é avaliado para identificar a causa do defeito, e o orçamento é apresentado antes da execução do serviço."
     },
     "conclusion": {
       "title": "Resumo",
@@ -2494,7 +2495,7 @@
           [
             "Controlador ou sensor",
             "Painel não bate com o termômetro; cerveja fresca ou cerveja congelando",
-            "Regular, calibrar ou trocar o componente"
+            "Verificar regulagem, sensor e controlador antes de trocar componente"
           ],
           [
             "Carga quente ou local sem ventilação",
@@ -2520,11 +2521,11 @@
       ],
       [
         "Por que a cervejeira está congelando a cerveja?",
-        "Porque o compressor não está desligando na hora certa. As causas são controlador regulado baixo demais, sensor com defeito ou fora de posição e controlador com falha. É caso de regulagem ou de troca do componente, não de gás."
+        "Uma das possibilidades é falha no controlador de temperatura ou no sensor, que deixa o compressor ligado além do necessário. Também podem existir problemas de regulagem, de circulação de ar ou no funcionamento do sistema de refrigeração. O diagnóstico depende da verificação do equipamento."
       ],
       [
         "Qual a temperatura ideal de uma cervejeira?",
-        "Depende do modelo. A maioria trabalha entre 0 °C e 4 °C, e as cervejeiras de frost vão abaixo de zero. A fabricante Imbera, por exemplo, informa de 0 °C a −6 °C para as cervejeiras dela."
+        "Depende do modelo, das recomendações do fabricante, do tipo de bebida e da preferência de consumo. Alguns equipamentos trabalham próximos da faixa de 0 °C a 4 °C, e as cervejeiras de frost vão abaixo de zero. Consulte as especificações do modelo antes de alterar a regulagem."
       ],
       [
         "Quanto tempo a cervejeira leva para gelar a cerveja?",

@@ -356,11 +356,12 @@ As causas mais comuns de cervejeira que não gela são sete: condensador sujo,
 porta que não veda, ventilador interno parado, bloco de gelo no evaporador
 (degelo com defeito ou ar úmido entrando pela porta), controlador ou sensor
 desregulado, carga quente ou local sem ventilação e falta de gás ou compressor
-sem partida. Quando a cervejeira congela a cerveja, o defeito está no
-controlador ou no sensor, não no gás.
+sem partida. Quando a cervejeira congela a cerveja, uma das possibilidades é
+falha no controlador de temperatura ou no sensor.
 
-A maioria das cervejeiras trabalha entre 0 °C e 4 °C, e as de frost vão abaixo
-de zero; a fabricante Imbera informa de 0 °C a -6 °C para as cervejeiras dela.
+A temperatura adequada depende do modelo e das recomendações do fabricante.
+Alguns equipamentos trabalham próximos de 0 °C a 4 °C, e as de frost vão abaixo
+de zero.
 Cervejeira abastecida de uma vez com cerveja em temperatura ambiente leva
 várias horas para voltar ao ponto, e isso não é defeito. Só completar o gás não
 resolve: se falta gás, há microvazamento a localizar e corrigir. A Santos
