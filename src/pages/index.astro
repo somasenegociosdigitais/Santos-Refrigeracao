@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icone from '../components/Icone.astro';
-import { NEGOCIO, AREAS, GRADE_HOME, EMPRESA_SCHEMA, wa } from '../data/site.js';
+import { NEGOCIO, AREAS, AREA_PAGINAS, GRADE_HOME, EMPRESA_SCHEMA, wa } from '../data/site.js';
 import conteudo from '../data/conteudo.json';
 import fs from 'node:fs';
 
@@ -162,7 +162,9 @@ const confia = [
 <h2 style="font-size:var(--fs-h2);margin:0;text-wrap:balance">Atendemos todo o Rio de Janeiro e o Grande Rio</h2>
 <p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">Nossa oficina fica na Zona Norte e de lá saímos para todo o Rio e Grande Rio. Se você procura <a href="/refrigeracao-cascadura.html">refrigeração em Cascadura</a>, o endereço e o telefone estão na página da oficina. Confira algumas das regiões que atendemos — não viu a sua? Fale conosco.</p>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:4px">
-{AREAS.map((a) => (
+{AREAS.map((a) => AREA_PAGINAS[a] ? (
+  <a href={AREA_PAGINAS[a]} style="display:inline-flex;align-items:center;gap:6px;background:var(--white);border:1px solid var(--blue-200);border-radius:var(--radius-pill);padding:7px 14px;font-family:var(--font-body);font-size:var(--fs-sm);font-weight:700;color:var(--color-primary);text-decoration:none"><Icone nome="map-pin" tam={14} cor="var(--color-primary)" /> {a}</a>
+) : (
   <span style="display:inline-flex;align-items:center;gap:6px;background:var(--white);border:1px solid var(--border-subtle);border-radius:var(--radius-pill);padding:7px 14px;font-family:var(--font-body);font-size:var(--fs-sm);font-weight:600;color:var(--text-body)"><Icone nome="map-pin" tam={14} cor="var(--color-primary)" /> {a}</span>
 ))}
 </div>

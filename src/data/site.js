@@ -61,6 +61,16 @@ export const MENU = [
 ];
 
 export const AREAS = ['Centro', 'Zona Sul', 'Zona Norte', 'Zona Oeste', 'Niterói', 'São Gonçalo', 'Duque de Caxias', 'Nova Iguaçu', 'São João de Meriti', 'Nilópolis'];
+// Cidades com página própria (chips da home viram link)
+export const AREA_PAGINAS = {
+  'Zona Norte': '/refrigeracao-cascadura.html',
+  'Niterói': '/refrigeracao-comercial-niteroi.html',
+  'São Gonçalo': '/refrigeracao-comercial-sao-goncalo.html',
+  'Duque de Caxias': '/refrigeracao-comercial-duque-de-caxias.html',
+  'Nova Iguaçu': '/refrigeracao-comercial-nova-iguacu.html',
+  'São João de Meriti': '/refrigeracao-comercial-sao-joao-de-meriti.html',
+  'Nilópolis': '/refrigeracao-comercial-nilopolis.html',
+};
 
 // Grade da home: um card por equipamento. Subserviços como links reais dentro
 // do card — é o que mantém as páginas filhas a um clique da home.
