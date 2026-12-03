@@ -100,6 +100,11 @@ const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', '
   <div style="display:flex;flex-direction:column;gap:14px">
   <h2 style="font-size:var(--fs-h3);margin:0;text-wrap:balance"><Destaque texto={sec.title} termo={d.highlight} cor={accent} /></h2>
   {sec.body.map((p) => (<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)" set:html={p}></p>))}
+  {sec.list && sec.list.length > 0 && (
+  <ul style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;font-size:var(--fs-base);color:var(--text-body);line-height:var(--lh-normal)">
+  {sec.list.map((it) => (<li set:html={it}></li>))}
+  </ul>
+  )}
   {sec.steps && sec.steps.length > 0 && (
   <ol style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px">
   {sec.steps.map((st, i) => (
@@ -220,7 +225,9 @@ const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', '
 <div class="ds-container" style="display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap">
 <div style="max-width:640px">
 <h2 style="font-size:var(--fs-h2);color:var(--white);margin:0 0 8px;text-wrap:balance"><Destaque texto={d.ctaTitle} termo={d.highlight} /></h2>
+{d.ctaBody ? d.ctaBody.map((p) => (<p style="font-size:var(--fs-base);color:rgba(255,255,255,0.85);margin:0 0 10px;line-height:var(--lh-normal)" set:html={p}></p>)) : (
 <p style="font-size:var(--fs-lg);color:rgba(255,255,255,0.82);margin:0">{d.visitaSemCusto ? 'Visita sem custo em equipamento comercial e industrial. Orçamento fechado antes da execução. Atendimento no Rio e Grande Rio.' : 'Orçamento sem compromisso. Atendimento rápido no Rio e Grande Rio.'}</p>
+)}
 </div>
 <div style="display:flex;gap:12px;flex-wrap:wrap">
 <a href={zap} target="_blank" rel="noopener nofollow" style="display:inline-flex;align-items:center;gap:10px;background:var(--color-whatsapp);color:var(--white);font-family:var(--font-body);font-weight:700;padding:14px 24px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="message-circle" tam={20} />Falar no WhatsApp</a>
