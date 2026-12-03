@@ -77,30 +77,30 @@ export const AREA_PAGINAS = {
 // ATENÇÃO: esta grade NÃO sai do conteudo.json. Página nova não aparece aqui
 // sozinha; o rodapé sim, esse lê os dados.
 export const GRADE_HOME = [
-  ['/assets/icon-p-camara.webp', 'Câmara fria', 'Instalação e manutenção de câmara fria e frigorífico comercial.', '/camara-fria.html', [
+  ['/assets/icon-p-camara.webp', 'Câmara fria', 'Projeto, instalação, conserto e manutenção de câmaras frias para resfriados e congelados.', '/camara-fria.html', [
     ['Projeto e instalação', '/instalacao-de-camara-fria.html'],
   ]],
-  ['/assets/icon-p-chopeira.webp', 'Chopeiras', 'Conserto, manutenção e instalação de chopeira, com higienização do sistema de tiragem.', '/chopeiras.html', [
+  ['/assets/icon-p-chopeira.webp', 'Chopeiras', 'Instalação, conserto e manutenção de chopeiras comerciais, com assepsia e sanitização das linhas de chopp.', '/chopeiras.html', [
     ['Assepsia', '/assepsia-de-chopeira.html'],
   ]],
-  ['/assets/icon-p-gela-caneca.webp', 'Gela Caneca', 'Manutenção e conserto de gela caneca para o seu bar.', '/gela-caneca.html'],
+  ['/assets/icon-p-gela-caneca.webp', 'Gela Caneca', 'Manutenção e conserto de gela caneca para bares que precisam manter canecas e copos resfriados.', '/gela-caneca.html'],
   ['/assets/icon-p-ar.webp', 'Ar condicionado', 'Ar condicionado comercial e residencial: instalação, manutenção e higienização.', '/ar-condicionado.html', [
     ['Instalação', '/instalacao-ar-condicionado.html'],
     ['Manutenção', '/manutencao-ar-condicionado.html'],
     ['Higienização', '/higienizacao-ar-condicionado.html'],
     ['Tubulação', '/tubulacao-ar-condicionado.html'],
   ]],
-  ['/assets/icon-p-geladeira.webp', 'Geladeira', 'Conserto e manutenção de expositor de bebidas, geladeira e refrigerador comercial.', '/geladeira-comercial.html', [
+  ['/assets/icon-p-geladeira.webp', 'Geladeira', 'Conserto e manutenção de geladeira e refrigerador comercial, cervejeira, expositor de bebidas e freezer.', '/geladeira-comercial.html', [
     ['Expositor de bebidas', '/expositor-de-bebidas.html'],
     ['Cervejeira', '/cervejeira.html'],
     ['Conserto de geladeira', '/conserto-de-geladeira.html'],
     ['Freezer comercial', '/conserto-de-freezer-comercial.html'],
   ]],
-  ['/assets/icon-balcao-foto.webp', 'Balcão refrigerado', 'Conserto e manutenção de balcão refrigerado e expositor.', '/balcao-refrigerado.html'],
-  ['/assets/icon-p-ilha.webp', 'Ilha de congelados', 'Conserto e manutenção de ilha de congelados e expositor.', '/ilha-de-congelados.html'],
+  ['/assets/icon-balcao-foto.webp', 'Balcão refrigerado', 'Conserto e manutenção de balcões refrigerados, vitrines e balcões de frios, açougue, pescado e alimentos.', '/balcao-refrigerado.html'],
+  ['/assets/icon-p-ilha.webp', 'Ilha de congelados', 'Manutenção de ilhas de congelados e expositores usados em mercados e estabelecimentos comerciais.', '/ilha-de-congelados.html'],
   ['/assets/icon-p-ultra-freezer.webp', 'Ultra freezer', 'Conserto e manutenção de ultra freezer e equipamento de baixa temperatura.', '/ultra-freezer.html'],
   ['/assets/icon-p-refresqueira.webp', 'Refresqueira', 'Conserto e manutenção de refresqueira para lanchonete, comércio e evento.', '/refresqueira.html'],
-  ['/assets/icon-p-maquina-gelo.webp', 'Máquina de gelo', 'Conserto e manutenção de máquina de gelo.', '/maquina-de-gelo.html'],
+  ['/assets/icon-p-maquina-gelo.webp', 'Máquina de gelo', 'Diagnóstico, conserto e manutenção de máquinas de gelo comerciais.', '/maquina-de-gelo.html'],
   ['/assets/icon-p-adega.webp', 'Adega climatizada de vinhos', 'Manutenção e instalação de adega climatizada de vinhos.', '/adega-vinhos.html'],
 ];
 

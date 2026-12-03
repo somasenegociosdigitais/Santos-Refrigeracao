@@ -33,6 +33,7 @@ const jsonld = [
     { '@type': 'ListItem', position: 3, name: d.title },
   ] },
 ];
+jsonld.push({ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url + '#webpage', url, name: d.metaTitle, description: d.metaDescription, inLanguage: 'pt-BR', isPartOf: { '@id': NEGOCIO.site + '/#website' }, about: { '@id': url + '#service' }, publisher: { '@id': EMPRESA_SCHEMA['@id'] } });
 if (d.faq && d.faq.length) {
   jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 }

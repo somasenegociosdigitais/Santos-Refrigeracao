@@ -4,58 +4,129 @@
     "title": "Câmara fria",
     "icon": "warehouse",
     "eyebrow": "Câmara fria",
-    "metaTitle": "Conserto e Manutenção de Câmara Fria no Rio | Santos",
-    "metaDescription": "Manutenção preventiva e conserto de câmara fria e frigorífica no Rio e Grande Rio. Atendemos fora do horário quando o equipamento não pode parar.",
-    "heroTitle": "Conserto e manutenção de câmara fria e câmara frigorífica no Rio",
+    "metaTitle": "Conserto e Instalação de Câmara Fria no Rio | Santos",
+    "metaDescription": "Conserto, manutenção e instalação de câmara fria no Rio e Grande Rio. Diagnóstico com medições e preço fechado antes da execução.",
+    "heroTitle": "Conserto, manutenção e instalação de câmara fria no Rio de Janeiro",
     "highlight": "câmara fria",
-    "heroLead": "Conserto e manutenção de câmara fria e câmara frigorífica no Rio de Janeiro e Grande Rio, com técnico no local, diagnóstico por medição e preço fechado antes do serviço. Atendemos câmara de resfriados e de congelados, com manutenção preventiva programada, corretiva de emergência fora do horário comercial e instalação de câmara nova.",
+    "heroLead": "A <strong>Santos Refrigeração</strong> realiza conserto, manutenção preventiva e corretiva e instalação de câmaras frias comerciais e industriais no Rio de Janeiro e Grande Rio. Atendemos câmaras de resfriamento e congelamento utilizadas em açougues, mercados, restaurantes, padarias, distribuidoras, cozinhas profissionais, frigoríficos e indústrias de alimentos.",
     "heroImageLabel": "Foto da câmara fria / serviço",
-    "servicesTitle": "Conserto e manutenção de câmara fria: do projeto ao degelo",
+    "servicesTitle": "Assistência técnica de câmara fria: diagnóstico antes do reparo",
     "intro": [
-      "O conserto de câmara fria começa pela medição: temperatura interna, pressão do gás, corrente do compressor e funcionamento do degelo. Com esses números o técnico separa o defeito real do sintoma e passa o preço fechado antes de trocar qualquer peça. Atendemos câmara de resfriados e de congelados em açougue, mercado, restaurante, padaria, distribuidora e indústria.",
-      "Para montar uma câmara nova, do cálculo de carga térmica ao isolamento com painel EPS, PUR ou PIR, o passo a passo está em <a href=\"/instalacao-de-camara-fria.html\">projeto e instalação de câmara fria</a>.",
-      "Na manutenção preventiva programada, limpamos o condensador (sujeira na unidade externa eleva a pressão e faz o motor desarmar ou queimar), inspecionamos as gaxetas de vedação das portas, monitoramos o fluido refrigerante em busca de microvazamentos e testamos drenos e resistências. Na corretiva, resolvemos emergências: ajuste de parâmetros do controlador digital, substituição de compressores, ventiladores e contatores, e reparo de painéis ou vedação avariados — sempre com diagnóstico e preço fechado antes de começar. O que conferir em cada visita está no <a href=\"/blog/manutencao-preventiva-camara-fria.html\">checklist de manutenção preventiva de câmara fria</a>. Se o problema é água ou gelo dentro da câmara, veja <a href=\"/blog/camara-fria-pingando-agua.html\">câmara fria pingando água</a>.",
-      "Se você procurou por técnico de câmara fria ou assistência técnica de câmara frigorífica, o serviço é este: o mesmo técnico que faz a montagem também atende manutenção e emergência, sempre com instrumento de medição."
+      "Uma câmara fria precisa manter temperatura estável mesmo com abertura de portas, entrada de mercadorias e variações de temperatura do ambiente. Para isso, o sistema deve estar corretamente dimensionado, instalado e regulado.",
+      "Nosso trabalho começa com avaliação técnica e medições. Verificamos temperatura, pressão do sistema, corrente elétrica, funcionamento do compressor, evaporador, condensador, degelo e controles, conforme a necessidade. O diagnóstico e o <strong>preço fechado são apresentados antes de qualquer execução</strong>.",
+      "Quando uma câmara fria deixa de atingir a temperatura, o sintoma pode ter diferentes origens. Evaporador congelado, condensador sujo, falha no degelo, vazamento de fluido refrigerante, ventilação inadequada, sensor descalibrado ou problema elétrico podem provocar comportamentos parecidos.",
+      "Por isso, trocar uma peça sem medir e verificar o sistema pode não resolver a causa. A avaliação técnica procura identificar o defeito real e definir a intervenção adequada."
     ],
     "sections": [
       {
-        "title": "Conserto de câmara fria: os defeitos que mais atendemos",
+        "title": "Defeitos de câmara fria que atendemos",
         "body": [
-          "<strong>Câmara que não atinge a temperatura</strong> costuma ter evaporador congelado, degelo que não funciona, condensadora suja ou falta de gás por vazamento. O guia <a href=\"/blog/camara-fria-nao-gela.html\">câmara fria não gela: causas e o que fazer</a> explica cada causa.",
-          "<strong>Compressor que desarma ou não parte</strong> pode ser capacitor, contator, pressostato ou sobrecarga por condensação ruim. Trocar o compressor sem medir é o erro mais caro: se a causa continua, o novo queima igual. O guia <a href=\"/blog/camara-fria-desligando-sozinha.html\">câmara fria desligando sozinha</a> mostra cada causa.",
-          "<strong>Gelo no piso, na porta ou água pingando</strong> aponta para resistência de porta ou de dreno queimada, gaxeta de vedação gasta ou dreno entupido. São reparos rápidos que evitam perda de mercadoria e acidente no piso.",
-          "<strong>Controlador mostrando temperatura errada ou alarme</strong> pode ser sensor descalibrado ou parâmetro alterado. O técnico confere com termômetro de referência antes de mexer no ajuste."
+          "Os sintomas mais comuns que levam ao chamado técnico:"
+        ],
+        "list": [
+          "Câmara fria que não gela ou não atinge a temperatura programada.",
+          "Câmara frigorífica com temperatura oscilando.",
+          "Compressor que não parte ou desarma.",
+          "Equipamento que funciona continuamente.",
+          "Evaporador com excesso de gelo.",
+          "Água acumulada ou pingando dentro da câmara.",
+          "Falhas no degelo e na drenagem.",
+          "Problemas em sensores, controladores e componentes elétricos.",
+          "Perda de eficiência por condensador sujo ou ventilação inadequada."
         ]
       },
       {
-        "title": "Câmara frigorífica: projeto, montagem e manutenção",
+        "title": "Projeto e instalação de câmara fria",
         "body": [
-          "Câmara fria e câmara frigorífica são o mesmo equipamento — o segundo termo é mais usado em contexto industrial e em açougue, frigorífico, restaurante e distribuidora. Atendemos os dois casos: montagem de câmara frigorífica nova a partir do cálculo de carga térmica, e manutenção de câmara já instalada.",
-          "O projeto define tudo o que vem depois: tipo de produto (resfriado ou congelado), volume interno, espessura e material do painel isotérmico, capacidade do motor e posição das unidades. Câmara com motor subdimensionado nunca atinge a temperatura de projeto, e o erro só aparece com a câmara carregada.",
-          "Para quem vai montar uma câmara nova, o passo a passo está em <a href=\"/instalacao-de-camara-fria.html\">projeto e instalação de câmara fria</a>: cálculo de carga térmica, piso, rede elétrica e estrutura, do zero à entrega."
+          "A instalação de uma câmara fria começa antes da montagem. É necessário entender quais produtos serão armazenados, a temperatura de conservação, o volume interno, a frequência de entrada e saída de mercadorias e as condições do ambiente.",
+          "O projeto considera:"
+        ],
+        "list": [
+          "Cálculo de carga térmica.",
+          "Dimensões e volume interno.",
+          "Temperatura de resfriamento ou congelamento.",
+          "Tipo e espessura dos painéis isotérmicos.",
+          "Isolamento em EPS, PUR ou PIR, conforme especificação do projeto.",
+          "Dimensionamento de evaporadora e unidade condensadora.",
+          "Posição dos equipamentos e circulação de ar.",
+          "Quadro de comando, alimentação elétrica e sistema de degelo.",
+          "Drenagem e resistência de dreno, quando aplicável."
+        ],
+        "after": [
+          "Um sistema subdimensionado pode não alcançar a temperatura desejada quando a câmara está carregada. Por isso, o dimensionamento deve considerar a operação real, e não somente as medidas externas do ambiente.",
+          "O passo a passo completo está em <a href=\"/instalacao-de-camara-fria.html\">projeto e instalação de câmara fria</a>, e as faixas de preço de referência no guia <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>. Para escolher a temperatura, veja <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">resfriados ou congelados</a> e <a href=\"/blog/camara-fria-para-gelo.html\">câmara fria para gelo</a>."
         ]
       },
       {
-        "title": "Diagnóstico por medição, antes de trocar peça",
+        "title": "Manutenção preventiva de câmara fria",
         "body": [
-          "O mesmo sintoma tem causas diferentes. Câmara que não atinge a temperatura pode ser carga de gás baixa por microvazamento, condensador obstruído, válvula de expansão travada, compressor com baixo rendimento ou parâmetro errado no controlador. Trocar peça por eliminação resolve por alguns dias e devolve o problema na semana seguinte.",
-          "Por isso o técnico chega com instrumento, não só com chave: medimos pressão de alta e baixa, superaquecimento, sub-resfriamento e corrente do compressor. São esses números que dizem onde está a falha. Só depois deles apresentamos o diagnóstico e o valor do reparo, para você aprovar antes de qualquer serviço."
+          "A manutenção preventiva ajuda a identificar desgaste, sujeira, perda de eficiência e falhas que podem provocar paradas inesperadas.",
+          "Conforme as condições do equipamento, a inspeção pode incluir:"
+        ],
+        "list": [
+          "Limpeza técnica do condensador e verificação da troca térmica.",
+          "Inspeção das aletas e serpentinas.",
+          "Verificação das gaxetas e da vedação das portas.",
+          "Avaliação do evaporador e dos ventiladores.",
+          "Teste do sistema de degelo.",
+          "Inspeção de drenos e resistências.",
+          "Verificação de parâmetros do controlador digital.",
+          "Medições elétricas e avaliação do funcionamento do compressor.",
+          "Verificação de indícios de vazamento no circuito frigorífico."
+        ],
+        "after": [
+          "A frequência adequada depende do tipo de operação, do ambiente, da carga de trabalho e das recomendações aplicáveis ao equipamento.",
+          "O que conferir em cada visita está no <a href=\"/blog/manutencao-preventiva-camara-fria.html\">checklist de manutenção preventiva de câmara fria</a>."
         ]
       },
       {
-        "title": "Quanto custa uma câmara fria? Como fazemos o orçamento",
+        "title": "Manutenção corretiva e conserto de câmara frigorífica",
         "body": [
-          "Não existe preço de tabela para câmara fria, porque o custo é definido pelo projeto: volume interno, temperatura de trabalho, tipo de painel, capacidade do motor, comprimento de tubulação e necessidade de adequação elétrica. Uma câmara de resfriados de 6 m³ e uma de congelados de 30 m³ não têm nada em comum além do nome.",
-          "Fazemos a visita técnica, o cálculo de carga térmica e enviamos o orçamento com material e mão de obra discriminados. Para manutenção, o diagnóstico vem com preço fechado antes de qualquer serviço. Em ambos os casos você aprova antes de começar.",
-          "As faixas de referência e os pontos que mudam o valor estão no guia <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>."
+          "Quando ocorre uma falha, o atendimento corretivo começa pela identificação da causa. Conforme o diagnóstico, o serviço pode envolver ajuste de parâmetros do controlador, reparo elétrico, substituição de ventiladores, contatores ou compressor, correção de vedação, desobstrução de dreno ou intervenção no sistema frigorífico.",
+          "A substituição de compressor, por exemplo, exige verificar por que o componente falhou. Se a causa original permanecer, o novo compressor poderá trabalhar nas mesmas condições inadequadas.",
+          "O orçamento é apresentado antes da execução, com a descrição do serviço recomendado. Nenhuma intervenção é realizada sem autorização.",
+          "Se a câmara desarma ou desliga sozinha, veja <a href=\"/blog/camara-fria-desligando-sozinha.html\">câmara fria desligando sozinha</a>."
         ]
       },
       {
-        "title": "Guias de câmara fria",
+        "title": "Câmara fria não gela: causas que precisam ser verificadas",
         "body": [
-          "Para quem quer entender o defeito antes de chamar o técnico, cada sintoma tem um guia: <a href=\"/blog/camara-fria-nao-gela.html\">câmara fria não gela</a>, <a href=\"/blog/camara-fria-desligando-sozinha.html\">câmara fria desligando sozinha</a> e <a href=\"/blog/camara-fria-pingando-agua.html\">câmara fria pingando água ou com gelo no piso</a>.",
-          "Para manter a câmara funcionando, o <a href=\"/blog/manutencao-preventiva-camara-fria.html\">checklist de manutenção preventiva</a> mostra o que a equipe confere todo dia e toda semana e o que o técnico faz em cada visita.",
-          "Para quem vai montar ou ampliar: <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">resfriados ou congelados</a>, <a href=\"/blog/camara-fria-para-gelo.html\">câmara fria para gelo</a> e <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>."
+          "Quando a câmara não atinge a temperatura, algumas possibilidades são:"
+        ],
+        "list": [
+          "Condensador sujo ou com ventilação insuficiente.",
+          "Evaporador bloqueado por gelo.",
+          "Falha no ciclo de degelo.",
+          "Vazamento de fluido refrigerante.",
+          "Problema em ventiladores ou circulação de ar.",
+          "Sensor ou controlador com leitura incorreta.",
+          "Capacidade do sistema incompatível com a carga térmica."
+        ],
+        "after": [
+          "Essas são possibilidades técnicas, não um diagnóstico à distância. A causa deve ser confirmada por inspeção e medições no equipamento.",
+          "<a href=\"/blog/camara-fria-nao-gela.html\">Câmara fria não gela: guia completo das causas</a>."
+        ]
+      },
+      {
+        "title": "Câmara fria pingando água ou formando gelo",
+        "body": [
+          "Água no piso, gelo próximo à porta ou acúmulo no evaporador podem estar relacionados a dreno obstruído, resistência de degelo ou de dreno com falha, vedação desgastada, entrada excessiva de umidade ou problemas de regulagem.",
+          "A avaliação identifica a origem do acúmulo e o reparo necessário. É importante não ignorar água no piso, pois ela pode causar escorregões e prejudicar a operação do estabelecimento.",
+          "O guia <a href=\"/blog/camara-fria-pingando-agua.html\">câmara fria pingando água ou com gelo no piso</a> detalha cada causa."
+        ]
+      },
+      {
+        "title": "Câmara fria para açougue, mercado, restaurante e indústria",
+        "body": [
+          "Cada atividade tem necessidades diferentes. Açougues e mercados podem exigir acesso frequente à câmara e armazenamento de produtos variados. Restaurantes e cozinhas profissionais precisam organizar a conservação de ingredientes. Distribuidoras e indústrias podem operar com volumes maiores e movimentação intensa de estoque.",
+          "O projeto, a manutenção e o conserto devem considerar a aplicação, o tipo de produto, a temperatura requerida e a rotina de utilização."
+        ]
+      },
+      {
+        "title": "Atendimento de câmara fria no Rio e Grande Rio",
+        "body": [
+          "A Santos Refrigeração realiza atendimento técnico no Rio de Janeiro e em municípios do Grande Rio, incluindo <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, <a href=\"/refrigeracao-comercial-sao-goncalo.html\">São Gonçalo</a>, <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a>, <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a>, mediante agendamento.",
+          "Nossa oficina fica em <a href=\"/refrigeracao-cascadura.html\">Cascadura</a>, na Zona Norte do Rio. O atendimento de câmara fria é realizado no endereço do cliente, conforme disponibilidade e localização."
         ]
       }
     ],
@@ -109,46 +180,50 @@
         "Desligamentos frequentes costumam ser condensador sujo ou pressão alta."
       ]
     ],
-    "ctaTitle": "Sua câmara fria parou? Conte conosco agora.",
+    "ctaTitle": "Precisa de técnico de câmara fria no Rio de Janeiro?",
+    "ctaBody": [
+      "Se sua câmara fria não está gelando, apresenta falhas de temperatura, forma gelo ou precisa de manutenção, entre em contato com a Santos Refrigeração. Informe o tipo de câmara, o problema observado e o endereço do estabelecimento.",
+      "<strong>Diagnóstico com medições e preço fechado antes da execução.</strong>"
+    ],
     "waMessage": "Olá! Preciso de atendimento para CÂMARA FRIA. Vou descrever o que está acontecendo com o equipamento e gostaria de agendar o diagnóstico.",
-    "faqTitle": "Dúvidas sobre câmara fria",
+    "faqTitle": "Perguntas frequentes sobre câmara fria",
     "emergency": "Câmara fria parada gera prejuízo por hora — mercadoria em risco e operação travada. Para câmara fria e sistemas que não podem parar, atendemos fora do horário comercial. Ligue e avaliamos na hora.",
     "faq": [
       [
-        "Vocês atendem fora do horário comercial?",
+        "Quanto custa o conserto de uma câmara fria?",
+        "O custo depende do defeito, do porte do equipamento, dos componentes envolvidos e do serviço necessário. O técnico realiza a avaliação, apresenta o diagnóstico e informa o preço fechado antes de começar."
+      ],
+      [
+        "Vocês fazem manutenção preventiva de câmara fria?",
+        "Sim. Realizamos manutenção preventiva programada, com inspeção dos componentes, limpeza técnica e verificações adequadas às condições do equipamento."
+      ],
+      [
+        "Vocês consertam câmara fria que não gela?",
+        "Sim. Avaliamos o sistema para identificar a causa da falta de refrigeração, que pode envolver condensador, evaporador, degelo, fluido refrigerante, compressor, ventilação ou controle."
+      ],
+      [
+        "Vocês instalam câmara fria nova?",
+        "Sim. Realizamos projeto e instalação de câmaras frias comerciais, considerando carga térmica, dimensões, isolamento, temperatura de operação e aplicação."
+      ],
+      [
+        "Qual a diferença entre câmara fria e câmara frigorífica?",
+        "Os termos são frequentemente usados para o mesmo tipo de equipamento. “Câmara frigorífica” aparece bastante em contextos industriais, frigoríficos, açougues e distribuidoras. O projeto e a manutenção dependem da aplicação e das condições de operação."
+      ],
+      [
+        "Vocês atendem câmara fria fora do horário comercial?",
         "Para equipamentos que não podem parar — câmara fria, ultra freezer, ilha de congelados — sim. Ligue e avaliamos o caso na hora. Prejuízo por hora parada é o critério, não o relógio."
-      ],
-      [
-        "Como funciona a instalação de uma câmara fria do zero?",
-        "Seguimos etapas estruturadas: estudo da carga térmica e do tipo de produto (resfriado ou congelado), dimensionamento do motor, esquadrejamento e nivelamento da base, montagem dos painéis isotérmicos, fixação das unidades evaporadora e condensadora, parte elétrica e hidráulica, e vedação final com silicone. Você recebe o projeto e o preço fechado antes de começar."
-      ],
-      [
-        "Qual a diferença entre câmara para resfriados e para congelados?",
-        "A finalidade define o projeto: resfriamento de bebidas e laticínios trabalha em temperaturas positivas; congelamento de carnes exige temperaturas negativas, motor mais robusto, isolamento reforçado e resistência de dreno para evitar congelamento interno. Por isso o dimensionamento correto é essencial."
-      ],
-      [
-        "De quanto em quanto tempo fazer a manutenção preventiva?",
-        "Recomendamos visitas programadas periódicas, com limpeza do condensador, inspeção de gaxetas, verificação do fluido refrigerante e teste de drenos. O condensador sujo é a principal causa de motor desarmando ou queimando em dias quentes — a preventiva evita a parada e reduz a conta de luz."
-      ],
-      [
-        "Minha câmara não atinge a temperatura. O que pode ser?",
-        "As causas mais comuns são parâmetros desajustados no controlador digital, gás refrigerante baixo por microvazamento, condensador sujo ou gaxetas de vedação ressecadas. Fazemos o diagnóstico medindo pressão e temperatura para corrigir a causa real, não só o sintoma."
-      ],
-      [
-        "Vocês fazem reforma e contrato de manutenção regular?",
-        "Sim. Atendemos instalação do zero, reforma de câmaras existentes (substituição de painéis, readequação de vedação, modernização do sistema) e contratos de manutenção regular com visitas programadas — ideal para quem não pode ter parada no estoque."
-      ],
-      [
-        "Vocês fazem conserto de câmara frigorífica?",
-        "Sim. Câmara fria e câmara frigorífica são o mesmo equipamento, e atendemos os dois termos: conserto, manutenção preventiva e montagem nova. Trabalhamos com câmara de resfriados e de congelados em açougue, mercado, restaurante, padaria, frigorífico e distribuidora, no Rio e Grande Rio. O diagnóstico é feito com medição e o preço é informado antes da aprovação."
-      ],
-      [
-        "Quanto custa o conserto de câmara fria?",
-        "Depende do defeito: limpar a condensadora ou trocar uma resistência de dreno custa bem menos que trocar um compressor. Por isso o técnico mede antes e passa o preço fechado, para você aprovar antes de qualquer serviço. Em equipamento comercial e industrial a visita é sem custo."
       ],
       [
         "Vocês cobram pela visita?",
         "Em equipamento comercial e industrial, não. O técnico vai até o local, avalia e passa o preço fechado antes de executar."
+      ],
+      [
+        "Vocês atendem câmaras frias em Niterói e na Baixada Fluminense?",
+        "Sim. Atendemos Rio de Janeiro, <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, <a href=\"/refrigeracao-comercial-sao-goncalo.html\">São Gonçalo</a>, <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a>, <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a>, além de outras regiões mediante consulta e agendamento."
+      ],
+      [
+        "A Santos Refrigeração vende peças ou equipamentos?",
+        "Não. A empresa presta serviços de projeto, instalação, manutenção e conserto de sistemas de refrigeração. Não comercializamos peças avulsas nem equipamentos."
       ]
     ],
     "gallery": [
@@ -3718,194 +3793,61 @@
     "title": "Refrigeração em São Gonçalo",
     "icon": "map-pin",
     "eyebrow": "São Gonçalo · Grande Rio",
-    "metaTitle": "Câmara Fria e Refrigeração Comercial em São Gonçalo",
-    "metaDescription": "Refrigeração comercial em São Gonçalo: conserto e manutenção de câmara fria, balcão de açougue, freezer e chopeira. Diagnóstico e preço fechado.",
-    "heroTitle": "Refrigeração comercial em São Gonçalo: câmara fria, balcão refrigerado, chopeira e freezer",
+    "metaTitle": "Refrigeração Comercial em São Gonçalo | Santos Refrigeração",
+    "metaDescription": "Conserto e manutenção de câmara fria, chopeira, freezer e balcão refrigerado em São Gonçalo. Diagnóstico técnico e preço fechado.",
+    "heroTitle": "Refrigeração comercial em São Gonçalo: conserto, instalação e manutenção",
     "highlight": "São Gonçalo",
-    "heroLead": "A <strong>Santos Refrigeração</strong> atende São Gonçalo no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em mercados, açougues, padarias, bares, restaurantes, distribuidoras e estabelecimentos comerciais.",
-    "servicesTitle": "Assistência técnica em refrigeração comercial em São Gonçalo",
+    "heroLead": "A <strong>Santos Refrigeração</strong> realiza assistência técnica em refrigeração comercial em São Gonçalo, com atendimento no endereço de mercados, açougues, padarias, bares, restaurantes, lanchonetes, distribuidoras e outros estabelecimentos. Fazemos conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e equipamentos utilizados na conservação de alimentos e bebidas.",
+    "servicesTitle": "Assistência técnica para o comércio de São Gonçalo",
     "intro": [
-      "O comércio de São Gonçalo se espalha por centros de bairro como Alcântara, Centro e Neves, com mercado, açougue e padaria abertos o dia inteiro. Nesses negócios, a refrigeração trabalha sem descanso: balcão exposto ao público, porta de câmara abrindo a cada pedido e produto chegando ao longo do dia.",
-      "Nosso trabalho começa com uma avaliação técnica do equipamento, com medições para identificar a origem do problema. Antes de qualquer execução, apresentamos o diagnóstico e o <strong>preço fechado do serviço</strong>. Nenhum serviço é realizado sem sua aprovação.",
-      "Atendemos Alcântara, Centro, Neves, Porto da Pedra, Gradim, Rocha, Mutuá, Colubandê, Trindade, Jardim Catarina, Laranjal, Tribobó, Arsenal e Santa Izabel e outras regiões de São Gonçalo.",
-      "A Santos Refrigeração é uma empresa de serviços técnicos. <strong>Não comercializamos equipamentos nem vendemos peças avulsas.</strong> Nosso trabalho é a instalação, a manutenção e a recuperação dos sistemas de refrigeração dos nossos clientes."
+      "O atendimento começa com uma avaliação técnica e medições para identificar a origem do defeito. Antes de iniciar qualquer serviço, apresentamos o diagnóstico e o <strong>preço fechado</strong>, e só executamos o reparo depois da aprovação do cliente.",
+      "Atendemos Alcântara, Centro, Neves, Porto da Pedra, Gradim, Rocha, Mutuá, Colubandê, Trindade, Jardim Catarina, Laranjal, Tribobó, Arsenal, Santa Izabel e outras regiões de São Gonçalo.",
+      "<strong>Precisa de um técnico de refrigeração em São Gonçalo?</strong> Fale com a Santos Refrigeração pelo WhatsApp e informe qual equipamento precisa de atendimento.",
+      "O comércio de São Gonçalo reúne mercados, açougues, padarias, bares e restaurantes em áreas movimentadas como Alcântara, Centro e Neves. Nesses estabelecimentos, os equipamentos de refrigeração trabalham por longos períodos e enfrentam aberturas frequentes de portas, reposição de mercadorias e variações de temperatura do ambiente.",
+      "A Santos Refrigeração avalia o funcionamento do conjunto, não apenas o sintoma apresentado. Verificamos, conforme o equipamento, compressor, condensador, evaporador, ventilação, vedação, degelo, controles e componentes elétricos.",
+      "Nossos serviços incluem:",
+      "A Santos Refrigeração presta serviços técnicos. <strong>Não vendemos equipamentos nem comercializamos peças avulsas.</strong>"
     ],
     "sections": [
       {
         "title": "Conserto e manutenção de câmara fria em São Gonçalo",
         "body": [
-          "Câmaras frias são indispensáveis para empresas que precisam conservar alimentos, bebidas, carnes, pescados, laticínios e outros produtos sob temperatura controlada.",
-          "Realizamos conserto e manutenção de câmara fria em São Gonçalo, tanto em sistemas de resfriamento quanto de congelamento.",
-          "Atendemos problemas como:"
-        ],
-        "list": [
-          "Câmara fria que não gela ou não atinge a temperatura programada.",
-          "Equipamento que funciona continuamente e não desliga.",
-          "Evaporador formando excesso de gelo.",
-          "Vazamento de água dentro da câmara.",
-          "Condensador com baixa eficiência de troca térmica.",
-          "Falhas no compressor e nos componentes elétricos.",
-          "Oscilação de temperatura e funcionamento irregular."
-        ],
-        "after": [
-          "Também realizamos projetos e instalação de câmaras frias comerciais, considerando as dimensões do ambiente, a aplicação, a carga térmica e a necessidade de conservação dos produtos.",
-          "Para empresas que dependem de refrigeração contínua, oferecemos manutenção preventiva programada, que identifica desgastes e falhas antes que provoquem a paralisação do equipamento.",
-          "Conheça também nossos serviços de <a href=\"/camara-fria.html\"><strong>conserto e manutenção de câmara fria</strong></a> e <a href=\"/instalacao-de-camara-fria.html\"><strong>projeto e instalação de câmara fria</strong></a>."
+          "Fazemos manutenção e conserto de <a href=\"/camara-fria.html\">câmaras frias</a> para resfriados e congelados, utilizadas em açougues, mercados, padarias, restaurantes, distribuidoras e empresas de alimentos.",
+          "Atendemos câmara fria que não gela, não alcança a temperatura configurada, apresenta excesso de gelo, vazamento de água, falhas de degelo, compressor que desarma ou funcionamento contínuo. Também realizamos <a href=\"/instalacao-de-camara-fria.html\">projeto e instalação de câmaras frias</a>, considerando dimensões, carga térmica, tipo de produto armazenado e condições do local.",
+          "Em mercados e padarias, a abertura frequente das portas pode comprometer a vedação e aumentar a entrada de umidade. Por isso, avaliamos borrachas, cortinas, degelo e circulação de ar, além do circuito frigorífico."
         ]
       },
       {
-        "title": "Açougue, mercado e padaria em São Gonçalo: o equipamento que não descansa",
+        "title": "Manutenção de chopeira, cervejeira e expositor em São Gonçalo",
         "body": [
-          "Em açougue, mercado e padaria, o equipamento de frio trabalha em condição mais pesada que a de um restaurante: a porta da câmara abre a cada reposição, o balcão fica exposto ao calor do salão e mercadoria nova entra várias vezes por dia.",
-          "Esse uso intenso costuma aparecer em três pontos:"
-        ],
-        "list": [
-          "Vedação da porta da câmara fria gasta pela abertura constante, deixando o ar quente entrar.",
-          "Evaporador acumulando gelo, porque a umidade de fora entra junto com cada abertura.",
-          "Balcão de açougue e vitrine com temperatura oscilando nas horas de maior movimento."
-        ],
-        "after": [
-          "Por isso, nesses estabelecimentos a manutenção preventiva precisa olhar com atenção para borrachas, degelo e circulação de ar, e não só para o gás e o compressor. Na primeira visita o técnico avalia o equipamento e indica a frequência adequada."
+          "Atendemos bares, restaurantes e estabelecimentos que dependem de bebidas refrigeradas. Realizamos instalação, conserto e manutenção de chopeiras, incluindo avaliação do sistema de refrigeração e sanitização das linhas de chopp.",
+          "Também fazemos manutenção de <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores de bebidas</a> que não atingem a temperatura, apresentam formação excessiva de gelo ou funcionam sem desligar. A avaliação pode incluir compressor, condensador, evaporador, ventiladores, sensores, controlador e vedação."
         ]
       },
       {
-        "title": "Conserto e manutenção de chopeira em São Gonçalo",
+        "title": "Balcão refrigerado, freezer e geladeira comercial",
         "body": [
-          "Bares, restaurantes, cervejarias e estabelecimentos que trabalham com chopp precisam manter suas chopeiras em boas condições de funcionamento para garantir a temperatura adequada e a qualidade da bebida.",
-          "A Santos Refrigeração realiza instalação, conserto e manutenção de chopeiras em São Gonçalo, incluindo equipamentos comerciais utilizados em bares, restaurantes e operações de eventos.",
-          "Nossos serviços incluem:"
-        ],
-        "list": [
-          "Instalação de chopeiras comerciais.",
-          "Manutenção preventiva e corretiva.",
-          "Diagnóstico de falhas no sistema de refrigeração.",
-          "Avaliação do sistema de circulação e resfriamento.",
-          "Assepsia e sanitização das linhas de chopp.",
-          "Manutenção de componentes e sistemas de refrigeração."
-        ],
-        "after": [
-          "Também trabalhamos com manutenção programada e <a href=\"/assepsia-de-chopeira.html\">contratos de assepsia de chopeiras</a>, conforme a necessidade de cada estabelecimento.",
-          "Conheça nossa página de <a href=\"/chopeiras.html\"><strong>assistência técnica de chopeiras</strong></a>."
+          "Realizamos conserto de <a href=\"/balcao-refrigerado.html\">balcões refrigerados</a> de açougue, vitrines de frios, expositores, freezers horizontais e verticais e <a href=\"/geladeira-comercial.html\">geladeiras comerciais</a>. O diagnóstico identifica se a falha está no sistema frigorífico, na circulação de ar, no degelo, na parte elétrica ou no controle de temperatura."
         ]
       },
       {
-        "title": "Conserto de cervejeira e expositor de bebidas em São Gonçalo",
-        "body": [
-          "Cervejeiras e expositores de bebidas são utilizados em bares, restaurantes, mercados, lojas de conveniência e estabelecimentos comerciais que precisam manter produtos refrigerados e prontos para consumo.",
-          "Quando o equipamento deixa de atingir a temperatura adequada, apresenta formação excessiva de gelo ou funciona sem interrupção, pode existir uma falha no sistema de refrigeração.",
-          "Realizamos diagnóstico, conserto e manutenção de <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores comerciais</a>, avaliando componentes como:"
-        ],
-        "list": [
-          "Compressor e sistema de refrigeração.",
-          "Condensador e evaporador.",
-          "Ventiladores e circulação de ar.",
-          "Controladores e sensores de temperatura.",
-          "Sistema de degelo.",
-          "Vedação e borrachas das portas."
-        ],
-        "after": [
-          "O objetivo é identificar a origem do problema e apresentar a solução técnica adequada para recuperar o funcionamento do equipamento."
-        ]
-      },
-      {
-        "title": "Manutenção de balcão refrigerado e vitrine refrigerada em São Gonçalo",
-        "body": [
-          "Balcões refrigerados, vitrines expositoras e balcões de atendimento são utilizados em açougues, padarias, supermercados, restaurantes, peixarias e lojas de alimentos.",
-          "Esses equipamentos precisam manter temperaturas adequadas para conservar os produtos expostos durante o funcionamento do estabelecimento.",
-          "A Santos Refrigeração realiza <a href=\"/balcao-refrigerado.html\">conserto e manutenção de balcões refrigerados</a> em São Gonçalo, incluindo:"
-        ],
-        "list": [
-          "Balcão refrigerado para açougue.",
-          "Balcão expositor de frios.",
-          "Balcão refrigerado para pescado.",
-          "Vitrines refrigeradas para padarias e confeitarias.",
-          "Balcões de saladas e alimentos.",
-          "Expositores refrigerados comerciais."
-        ],
-        "after": [
-          "Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, acumulam água, formam gelo excessivo ou apresentam falhas no sistema de refrigeração.",
-          "A avaliação técnica permite identificar se o problema está relacionado ao compressor, condensador, evaporador, ventilação, controle de temperatura ou outros componentes."
-        ]
-      },
-      {
-        "title": "Conserto de freezer e geladeira comercial em São Gonçalo",
-        "body": [
-          "Freezers e geladeiras comerciais são essenciais para a conservação de alimentos e bebidas em estabelecimentos que dependem de refrigeração constante.",
-          "Realizamos manutenção e conserto de <a href=\"/conserto-de-freezer-comercial.html\">freezer comercial</a> horizontal e vertical, conservadores de sorvete, freezers de armazenamento e <a href=\"/geladeira-comercial.html\">geladeiras</a> utilizadas em cozinhas profissionais e áreas comerciais.",
-          "Entre os problemas atendidos estão:"
-        ],
-        "list": [
-          "Freezer que não congela.",
-          "Geladeira comercial que não refrigera.",
-          "Equipamento com temperatura irregular.",
-          "Compressor que não parte ou não desliga.",
-          "Excesso de gelo no evaporador.",
-          "Falhas elétricas e de controle.",
-          "Problemas de ventilação e circulação de ar."
-        ],
-        "after": [
-          "O diagnóstico é realizado no local, com avaliação dos componentes e apresentação do orçamento antes da execução."
-        ]
-      },
-      {
-        "title": "Como funciona o atendimento técnico da Santos Refrigeração em São Gonçalo?",
-        "body": [
-          "Nosso atendimento é organizado para que o cliente saiba como funciona o serviço antes de autorizar qualquer intervenção."
-        ],
+        "title": "Como funciona o atendimento em São Gonçalo",
+        "body": [],
         "steps": [
-          "Primeiro contato: você informa pelo WhatsApp ou telefone qual equipamento apresenta problema, descreve os sintomas e indica o bairro de São Gonçalo onde está localizado.",
-          "Avaliação inicial: nossa equipe realiza uma triagem para entender a situação e verificar a necessidade de visita técnica.",
-          "Agendamento: combinamos o dia e o horário do atendimento, considerando a localização e a disponibilidade da equipe.",
-          "Diagnóstico técnico: o técnico avalia o equipamento e realiza as medições necessárias para identificar a origem do defeito.",
-          "Orçamento e aprovação: apresentamos o diagnóstico e o preço fechado do serviço. A execução somente acontece após sua aprovação.",
-          "Execução do serviço: com o orçamento aprovado, realizamos o serviço de manutenção, conserto ou instalação, conforme a necessidade identificada."
+          "Contato: informe o equipamento, os sintomas e o bairro.",
+          "Agendamento: verificamos a disponibilidade para atendimento no local.",
+          "Diagnóstico: o técnico avalia o equipamento e realiza as medições necessárias.",
+          "Orçamento: apresentamos o diagnóstico e o preço fechado antes de começar.",
+          "Execução: o serviço é realizado somente depois da sua aprovação."
         ]
       },
       {
-        "title": "Bairros de São Gonçalo atendidos pela Santos Refrigeração",
+        "title": "Bairros atendidos em São Gonçalo",
         "body": [
-          "A Santos Refrigeração atende estabelecimentos comerciais em diferentes regiões de São Gonçalo, sempre no endereço do cliente e com visita agendada.",
-          "Entre os bairros atendidos estão:"
-        ],
-        "list": [
-          "Alcântara",
-          "Centro",
-          "Neves",
-          "Porto da Pedra",
-          "Gradim",
-          "Rocha",
-          "Mutuá",
-          "Colubandê",
-          "Trindade",
-          "Jardim Catarina",
-          "Laranjal",
-          "Tribobó",
-          "Arsenal",
-          "Santa Izabel"
+          "Atendemos empresas em Alcântara, Centro, Neves, Porto da Pedra, Gradim, Rocha, Mutuá, Colubandê, Trindade, Jardim Catarina, Laranjal, Tribobó, Arsenal e Santa Izabel, além de outras localidades mediante agendamento."
         ],
         "after": [
-          "Também atendemos <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a>, <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a>, além de toda a cidade do Rio, mediante agendamento."
-        ]
-      },
-      {
-        "title": "Por que contratar a Santos Refrigeração?",
-        "body": [
-          "A escolha de uma assistência técnica especializada é importante para evitar substituições desnecessárias e intervenções que não resolvem a causa do problema.",
-          "Na Santos Refrigeração, o atendimento é orientado pelo diagnóstico técnico e pela transparência na execução.",
-          "<strong>Nossos diferenciais:</strong>"
-        ],
-        "list": [
-          "Atendimento técnico em São Gonçalo e Grande Rio.",
-          "Experiência em refrigeração comercial e industrial.",
-          "Conserto, instalação e manutenção preventiva e corretiva.",
-          "Diagnóstico com medições técnicas.",
-          "Preço fechado antes da execução.",
-          "Serviço realizado somente após aprovação do orçamento.",
-          "Atendimento a diferentes equipamentos e sistemas de refrigeração.",
-          "Empresa especializada em serviços técnicos, sem venda de equipamentos ou peças avulsas."
-        ],
-        "after": [
-          "Nossa <a href=\"/refrigeracao-cascadura.html\">oficina está localizada em Cascadura</a>, no Rio de Janeiro, e os atendimentos em São Gonçalo são realizados diretamente no endereço do cliente, mediante agendamento."
+          "Também atendemos a cidade vizinha de <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, além de toda a cidade do Rio de Janeiro."
         ]
       }
     ],
@@ -3948,86 +3890,47 @@
         "Freezer horizontal e vertical, conservador de sorvete e de gelo."
       ]
     ],
-    "servicesListTitle": "Nosso atendimento técnico em São Gonçalo contempla",
+    "servicesListTitle": "Nossos serviços em São Gonçalo",
     "services": [
-      "Diagnóstico de falhas em sistemas de refrigeração comercial",
-      "Conserto de equipamentos que não atingem a temperatura adequada",
+      "Diagnóstico de falhas em refrigeração comercial",
+      "Conserto de equipamentos que não gelam ou não atingem a temperatura programada",
       "Manutenção preventiva e corretiva",
       "Instalação de equipamentos e sistemas de refrigeração",
-      "Avaliação de compressores, condensadores, evaporadores e componentes elétricos",
-      "Limpeza técnica e manutenção de sistemas de troca térmica",
-      "Contratos de manutenção preventiva para estabelecimentos comerciais"
+      "Limpeza técnica de condensadores e componentes",
+      "Avaliação de compressores, evaporadores, ventiladores e controles",
+      "Manutenção programada para empresas e estabelecimentos comerciais"
     ],
     "ctaTitle": "Precisa de assistência técnica em refrigeração comercial em São Gonçalo?",
     "ctaBody": [
-      "Se sua câmara fria parou, a chopeira não está refrigerando, a cervejeira não atinge a temperatura ou seu balcão refrigerado apresenta problemas, fale com a gente.",
-      "A Santos Refrigeração realiza conserto, manutenção preventiva e corretiva e instalação de equipamentos de refrigeração comercial em São Gonçalo. Informe qual equipamento precisa de atendimento e solicite seu orçamento.",
-      "<strong>Diagnóstico técnico, transparência e preço fechado antes de começar.</strong>"
+      "Informe o equipamento, os sintomas e o bairro pelo WhatsApp ou pelo telefone (21) 96782-6279.",
+      "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em SÃO GONÇALO. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em São Gonçalo",
-    "emergency": "Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade.",
+    "faqTitle": "Perguntas frequentes — refrigeração comercial em São Gonçalo",
     "faq": [
       [
         "A Santos Refrigeração atende São Gonçalo?",
-        "Sim. A Santos Refrigeração realiza assistência técnica em refrigeração comercial em São Gonçalo, com atendimento no endereço do cliente. Atendemos Alcântara, Centro, Neves, Porto da Pedra, Gradim, Rocha, Mutuá, Colubandê, Trindade, Jardim Catarina, Laranjal, Tribobó, Arsenal e Santa Izabel e outras regiões da cidade."
+        "Sim. Realizamos atendimento técnico no endereço do cliente em São Gonçalo, incluindo Alcântara, Centro, Neves, Mutuá, Colubandê, Jardim Catarina e outras regiões."
       ],
       [
-        "Vocês fazem conserto de câmara fria em São Gonçalo?",
-        "Sim. Realizamos conserto e manutenção de câmaras frias de resfriamento e congelamento em São Gonçalo. Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, formação de gelo, vazamentos de água e falhas no sistema de refrigeração."
+        "Vocês consertam câmara fria em São Gonçalo?",
+        "Sim. Fazemos diagnóstico, conserto e manutenção preventiva e corretiva de câmaras frias para resfriados e congelados, além de projetos e instalação."
       ],
       [
-        "Vocês atendem açougue e mercado em São Gonçalo?",
-        "Sim. Fazemos conserto e manutenção de câmara fria, balcão de açougue, vitrine refrigerada, freezer e expositor em açougues, mercados e padarias de São Gonçalo, com atendimento no endereço do estabelecimento."
+        "Vocês fazem manutenção de chopeira?",
+        "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais para bares, restaurantes e estabelecimentos que trabalham com chopp."
       ],
       [
-        "Por que a câmara fria do açougue forma tanto gelo?",
-        "Na maioria dos casos, pela abertura frequente da porta e pela vedação gasta: a umidade do ar de fora entra e congela no evaporador. O técnico confere borrachas, degelo e ventilação para identificar a causa."
+        "Quanto custa o conserto de um equipamento?",
+        "O valor depende do equipamento e do defeito encontrado. Após a avaliação, apresentamos diagnóstico e preço fechado antes da execução. Nenhum serviço é realizado sem aprovação."
       ],
       [
-        "Vocês fazem manutenção de chopeira em São Gonçalo?",
-        "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em São Gonçalo, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
-      ],
-      [
-        "Vocês consertam freezer e geladeira comercial em São Gonçalo?",
-        "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
-      ],
-      [
-        "Vocês consertam balcão refrigerado e expositor de bebidas em São Gonçalo?",
-        "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
-      ],
-      [
-        "Vocês fazem conserto de cervejeira em São Gonçalo?",
-        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em São Gonçalo, no endereço do estabelecimento, com preço fechado antes da execução."
-      ],
-      [
-        "Quanto custa o conserto de refrigeração comercial em São Gonçalo?",
-        "O preço depende do equipamento, do defeito identificado, dos componentes envolvidos e do serviço necessário. O técnico realiza a avaliação, apresenta o diagnóstico e informa o preço fechado antes de executar qualquer serviço. Nenhum reparo é feito sem aprovação."
-      ],
-      [
-        "Em quanto tempo vocês atendem em São Gonçalo?",
-        "O atendimento é realizado mediante agendamento. No primeiro contato, verificamos o tipo de equipamento, a localização e a disponibilidade para combinar o dia e o horário da visita."
-      ],
-      [
-        "A Santos Refrigeração atende emergências de câmara fria?",
-        "Sim. Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade."
-      ],
-      [
-        "Vocês fazem projeto e instalação de câmara fria em São Gonçalo?",
-        "Sim. Realizamos projetos e instalação de câmaras frias comerciais, considerando dimensões, aplicação, carga térmica, conservação dos produtos e características do estabelecimento."
-      ],
-      [
-        "A Santos Refrigeração vende equipamentos ou peças?",
-        "Não. A Santos Refrigeração trabalha exclusivamente com serviços técnicos de instalação, manutenção e conserto de equipamentos de refrigeração comercial e industrial. Não vendemos equipamentos nem peças avulsas."
-      ],
-      [
-        "Vocês atendem outras cidades do Grande Rio?",
-        "Sim. Além de São Gonçalo, atendemos toda a cidade do Rio de Janeiro, Niterói, São Gonçalo, Duque de Caxias, Nova Iguaçu, São João de Meriti, Nilópolis e outras localidades do Grande Rio, mediante agendamento."
+        "A empresa vende peças ou equipamentos?",
+        "Não. A Santos Refrigeração trabalha com instalação, manutenção e conserto. Não vende equipamentos nem peças avulsas."
       ]
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em São Gonçalo",
     "cidade": "São Gonçalo",
     "servicosCidade": [
       [
@@ -4069,192 +3972,56 @@
     "title": "Refrigeração em Duque de Caxias",
     "icon": "map-pin",
     "eyebrow": "Duque de Caxias · Grande Rio",
-    "metaTitle": "Câmara Fria e Refrigeração Comercial em Duque de Caxias",
-    "metaDescription": "Refrigeração comercial em Duque de Caxias: câmara fria para estoque, distribuidora e atacado, chopeira, balcão e freezer. Preço fechado antes.",
-    "heroTitle": "Refrigeração comercial em Duque de Caxias: câmara fria, balcão refrigerado, chopeira e freezer",
+    "metaTitle": "Refrigeração Comercial em Duque de Caxias | Santos",
+    "metaDescription": "Assistência técnica em Duque de Caxias para câmara fria, freezer, chopeira e balcão refrigerado. Conserto e manutenção com preço fechado.",
+    "heroTitle": "Refrigeração comercial em Duque de Caxias: assistência técnica e manutenção",
     "highlight": "Duque de Caxias",
-    "heroLead": "A <strong>Santos Refrigeração</strong> atende Duque de Caxias no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em distribuidoras, atacados, mercados, indústrias de alimentos, bares, restaurantes e estabelecimentos comerciais.",
-    "servicesTitle": "Assistência técnica em refrigeração comercial em Duque de Caxias",
+    "heroLead": "A <strong>Santos Refrigeração</strong> atende empresas em Duque de Caxias com conserto, instalação e manutenção preventiva e corretiva de equipamentos de refrigeração comercial e industrial. Realizamos serviços em câmaras frias, chopeiras, cervejeiras, freezers comerciais, expositores de bebidas, balcões refrigerados e outros sistemas utilizados por distribuidoras, atacados, mercados, indústrias de alimentos, bares e restaurantes.",
+    "servicesTitle": "Assistência técnica para distribuidoras, atacados e comércio em Caxias",
     "intro": [
-      "Duque de Caxias concentra distribuidoras, atacados e centros de estoque ao longo da Rodovia Washington Luís e da Linha Vermelha, além do comércio do Centro e dos distritos. Em operação de estoque, câmara fria parada atinge um volume grande de mercadoria de uma só vez.",
-      "Nosso trabalho começa com uma avaliação técnica do equipamento, com medições para identificar a origem do problema. Antes de qualquer execução, apresentamos o diagnóstico e o <strong>preço fechado do serviço</strong>. Nenhum serviço é realizado sem sua aprovação.",
-      "Atendemos Centro, 25 de Agosto, Jardim Primavera, Vila São Luís, Parque Lafaiete, Gramacho, Campos Elíseos, Pilar, Saracuruna, Imbariê e Xerém e outras regiões de Duque de Caxias.",
-      "A Santos Refrigeração é uma empresa de serviços técnicos. <strong>Não comercializamos equipamentos nem vendemos peças avulsas.</strong> Nosso trabalho é a instalação, a manutenção e a recuperação dos sistemas de refrigeração dos nossos clientes."
+      "O técnico avalia o equipamento no local, realiza medições e identifica a causa da falha. Antes de qualquer intervenção, apresentamos o diagnóstico e o <strong>preço fechado do serviço</strong>. O reparo só começa após sua aprovação.",
+      "Atendemos Centro, 25 de Agosto, Jardim Primavera, Vila São Luís, Parque Lafaiete, Gramacho, Campos Elíseos, Pilar, Saracuruna, Imbariê, Xerém e outras regiões de Duque de Caxias.",
+      "Duque de Caxias reúne operações de comércio, armazenamento, distribuição e indústria. Em depósitos de bebidas, atacados e empresas de alimentos, uma falha de refrigeração pode afetar uma quantidade significativa de mercadorias e comprometer a rotina de recebimento e expedição.",
+      "Por isso, a avaliação técnica considera a capacidade do sistema, a frequência de abertura das portas, a entrada de produtos, a ventilação da unidade condensadora e as condições dos componentes.",
+      "A Santos Refrigeração realiza:",
+      "Não comercializamos equipamentos nem vendemos peças avulsas. Nosso trabalho é exclusivamente técnico."
     ],
     "sections": [
       {
         "title": "Conserto e manutenção de câmara fria em Duque de Caxias",
         "body": [
-          "Câmaras frias são indispensáveis para empresas que precisam conservar alimentos, bebidas, carnes, pescados, laticínios e outros produtos sob temperatura controlada.",
-          "Realizamos conserto e manutenção de câmara fria em Duque de Caxias, tanto em sistemas de resfriamento quanto de congelamento.",
-          "Atendemos problemas como:"
-        ],
-        "list": [
-          "Câmara fria que não gela ou não atinge a temperatura programada.",
-          "Equipamento que funciona continuamente e não desliga.",
-          "Evaporador formando excesso de gelo.",
-          "Vazamento de água dentro da câmara.",
-          "Condensador com baixa eficiência de troca térmica.",
-          "Falhas no compressor e nos componentes elétricos.",
-          "Oscilação de temperatura e funcionamento irregular."
-        ],
-        "after": [
-          "Também realizamos projetos e instalação de câmaras frias comerciais, considerando as dimensões do ambiente, a aplicação, a carga térmica e a necessidade de conservação dos produtos.",
-          "Para empresas que dependem de refrigeração contínua, oferecemos manutenção preventiva programada, que identifica desgastes e falhas antes que provoquem a paralisação do equipamento.",
-          "Conheça também nossos serviços de <a href=\"/camara-fria.html\"><strong>conserto e manutenção de câmara fria</strong></a> e <a href=\"/instalacao-de-camara-fria.html\"><strong>projeto e instalação de câmara fria</strong></a>."
+          "Fazemos conserto de <a href=\"/camara-fria.html\">câmaras frias</a> de resfriamento e congelamento utilizadas em distribuidoras, atacados, mercados, açougues, restaurantes e indústrias de alimentos.",
+          "Atendemos problemas como falta de refrigeração, temperatura instável, excesso de gelo no evaporador, falhas de degelo, vazamento de água, compressor que desarma e funcionamento contínuo.",
+          "Em câmaras de estoque, a movimentação de carga e descarga exige atenção à vedação das portas, cortinas de PVC, capacidade de refrigeração e drenagem do evaporador. Quando o volume armazenado aumenta, também é importante verificar se o sistema instalado continua dimensionado para a operação.",
+          "Além da manutenção, realizamos <a href=\"/instalacao-de-camara-fria.html\">projeto e instalação de câmaras frias</a>, com avaliação de carga térmica, dimensões, isolamento e aplicação."
         ]
       },
       {
-        "title": "Distribuidora e atacado em Duque de Caxias: câmara fria de estoque",
+        "title": "Chopeiras, cervejeiras e expositores de bebidas",
         "body": [
-          "Em distribuidora de bebidas, atacado e depósito de alimentos, a câmara fria guarda o estoque inteiro da operação. O uso é diferente do de uma cozinha: porta larga, carga e descarga frequentes e produto entrando em grande quantidade de uma vez.",
-          "Nessas câmaras, os pontos que mais pedem atenção são:"
-        ],
-        "list": [
-          "Porta e cortina de PVC, que perdem vedação com a movimentação de carga.",
-          "Capacidade do equipamento frente à carga que entra, principalmente quando o estoque cresce.",
-          "Degelo e drenagem do evaporador, sobrecarregados pela umidade que entra na descarga.",
-          "Quadro elétrico e proteção do compressor, que trabalham perto do limite em câmaras grandes."
-        ],
-        "after": [
-          "Para quem depende de estoque refrigerado, a manutenção preventiva programada evita a parada inesperada. E quando a operação cresce, avaliamos se a câmara atual ainda atende ou se é o caso de <a href=\"/instalacao-de-camara-fria.html\">projetar uma câmara nova ou ampliar a existente</a>."
+          "Realizamos instalação, conserto e manutenção de <a href=\"/chopeiras.html\">chopeiras comerciais</a> em bares, restaurantes e operações de eventos. O serviço pode incluir avaliação do sistema de refrigeração, circulação, resfriamento e <a href=\"/assepsia-de-chopeira.html\">assepsia das linhas de chopp</a>.",
+          "Também atendemos <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores de bebidas</a> com falhas de temperatura, formação de gelo, problemas de ventilação, vedação ou funcionamento do compressor."
         ]
       },
       {
-        "title": "Conserto e manutenção de chopeira em Duque de Caxias",
+        "title": "Freezers e balcões refrigerados",
         "body": [
-          "Bares, restaurantes, cervejarias e estabelecimentos que trabalham com chopp precisam manter suas chopeiras em boas condições de funcionamento para garantir a temperatura adequada e a qualidade da bebida.",
-          "A Santos Refrigeração realiza instalação, conserto e manutenção de chopeiras em Duque de Caxias, incluindo equipamentos comerciais utilizados em bares, restaurantes e operações de eventos.",
-          "Nossos serviços incluem:"
-        ],
-        "list": [
-          "Instalação de chopeiras comerciais.",
-          "Manutenção preventiva e corretiva.",
-          "Diagnóstico de falhas no sistema de refrigeração.",
-          "Avaliação do sistema de circulação e resfriamento.",
-          "Assepsia e sanitização das linhas de chopp.",
-          "Manutenção de componentes e sistemas de refrigeração."
-        ],
-        "after": [
-          "Também trabalhamos com manutenção programada e <a href=\"/assepsia-de-chopeira.html\">contratos de assepsia de chopeiras</a>, conforme a necessidade de cada estabelecimento.",
-          "Conheça nossa página de <a href=\"/chopeiras.html\"><strong>assistência técnica de chopeiras</strong></a>."
+          "Fazemos manutenção de <a href=\"/conserto-de-freezer-comercial.html\">freezers comerciais</a> horizontais e verticais, <a href=\"/geladeira-comercial.html\">geladeiras comerciais</a>, <a href=\"/balcao-refrigerado.html\">balcões refrigerados</a>, vitrines de frios e expositores. A avaliação identifica a origem da falha e orienta o reparo necessário, sem troca de componentes baseada apenas em suposição."
         ]
       },
       {
-        "title": "Conserto de cervejeira e expositor de bebidas em Duque de Caxias",
+        "title": "Atendimento técnico em Duque de Caxias",
         "body": [
-          "Cervejeiras e expositores de bebidas são utilizados em bares, restaurantes, mercados, lojas de conveniência e estabelecimentos comerciais que precisam manter produtos refrigerados e prontos para consumo.",
-          "Quando o equipamento deixa de atingir a temperatura adequada, apresenta formação excessiva de gelo ou funciona sem interrupção, pode existir uma falha no sistema de refrigeração.",
-          "Realizamos diagnóstico, conserto e manutenção de <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores comerciais</a>, avaliando componentes como:"
-        ],
-        "list": [
-          "Compressor e sistema de refrigeração.",
-          "Condensador e evaporador.",
-          "Ventiladores e circulação de ar.",
-          "Controladores e sensores de temperatura.",
-          "Sistema de degelo.",
-          "Vedação e borrachas das portas."
-        ],
-        "after": [
-          "O objetivo é identificar a origem do problema e apresentar a solução técnica adequada para recuperar o funcionamento do equipamento."
+          "O atendimento é realizado mediante agendamento no endereço da empresa. Informe o equipamento, os sintomas e a região. Após a avaliação técnica, você recebe o diagnóstico e o preço fechado antes de autorizar o serviço."
         ]
       },
       {
-        "title": "Manutenção de balcão refrigerado e vitrine refrigerada em Duque de Caxias",
+        "title": "Regiões atendidas em Duque de Caxias",
         "body": [
-          "Balcões refrigerados, vitrines expositoras e balcões de atendimento são utilizados em açougues, padarias, supermercados, restaurantes, peixarias e lojas de alimentos.",
-          "Esses equipamentos precisam manter temperaturas adequadas para conservar os produtos expostos durante o funcionamento do estabelecimento.",
-          "A Santos Refrigeração realiza <a href=\"/balcao-refrigerado.html\">conserto e manutenção de balcões refrigerados</a> em Duque de Caxias, incluindo:"
-        ],
-        "list": [
-          "Balcão refrigerado para açougue.",
-          "Balcão expositor de frios.",
-          "Balcão refrigerado para pescado.",
-          "Vitrines refrigeradas para padarias e confeitarias.",
-          "Balcões de saladas e alimentos.",
-          "Expositores refrigerados comerciais."
+          "Atendemos Centro, 25 de Agosto, Jardim Primavera, Vila São Luís, Parque Lafaiete, Gramacho, Campos Elíseos, Pilar, Saracuruna, Imbariê e Xerém, além de outras localidades mediante agendamento."
         ],
         "after": [
-          "Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, acumulam água, formam gelo excessivo ou apresentam falhas no sistema de refrigeração.",
-          "A avaliação técnica permite identificar se o problema está relacionado ao compressor, condensador, evaporador, ventilação, controle de temperatura ou outros componentes."
-        ]
-      },
-      {
-        "title": "Conserto de freezer e geladeira comercial em Duque de Caxias",
-        "body": [
-          "Freezers e geladeiras comerciais são essenciais para a conservação de alimentos e bebidas em estabelecimentos que dependem de refrigeração constante.",
-          "Realizamos manutenção e conserto de <a href=\"/conserto-de-freezer-comercial.html\">freezer comercial</a> horizontal e vertical, conservadores de sorvete, freezers de armazenamento e <a href=\"/geladeira-comercial.html\">geladeiras</a> utilizadas em cozinhas profissionais e áreas comerciais.",
-          "Entre os problemas atendidos estão:"
-        ],
-        "list": [
-          "Freezer que não congela.",
-          "Geladeira comercial que não refrigera.",
-          "Equipamento com temperatura irregular.",
-          "Compressor que não parte ou não desliga.",
-          "Excesso de gelo no evaporador.",
-          "Falhas elétricas e de controle.",
-          "Problemas de ventilação e circulação de ar."
-        ],
-        "after": [
-          "O diagnóstico é realizado no local, com avaliação dos componentes e apresentação do orçamento antes da execução."
-        ]
-      },
-      {
-        "title": "Como funciona o atendimento técnico da Santos Refrigeração em Duque de Caxias?",
-        "body": [
-          "Nosso atendimento é organizado para que o cliente saiba como funciona o serviço antes de autorizar qualquer intervenção."
-        ],
-        "steps": [
-          "Primeiro contato: você informa pelo WhatsApp ou telefone qual equipamento apresenta problema, descreve os sintomas e indica o bairro de Duque de Caxias onde está localizado.",
-          "Avaliação inicial: nossa equipe realiza uma triagem para entender a situação e verificar a necessidade de visita técnica.",
-          "Agendamento: combinamos o dia e o horário do atendimento, considerando a localização e a disponibilidade da equipe.",
-          "Diagnóstico técnico: o técnico avalia o equipamento e realiza as medições necessárias para identificar a origem do defeito.",
-          "Orçamento e aprovação: apresentamos o diagnóstico e o preço fechado do serviço. A execução somente acontece após sua aprovação.",
-          "Execução do serviço: com o orçamento aprovado, realizamos o serviço de manutenção, conserto ou instalação, conforme a necessidade identificada."
-        ]
-      },
-      {
-        "title": "Bairros de Duque de Caxias atendidos pela Santos Refrigeração",
-        "body": [
-          "A Santos Refrigeração atende estabelecimentos comerciais em diferentes regiões de Duque de Caxias, sempre no endereço do cliente e com visita agendada.",
-          "Entre os bairros atendidos estão:"
-        ],
-        "list": [
-          "Centro",
-          "25 de Agosto",
-          "Jardim Primavera",
-          "Vila São Luís",
-          "Parque Lafaiete",
-          "Gramacho",
-          "Campos Elíseos",
-          "Pilar",
-          "Saracuruna",
-          "Imbariê",
-          "Xerém"
-        ],
-        "after": [
-          "Também atendemos <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, <a href=\"/refrigeracao-comercial-sao-goncalo.html\">São Gonçalo</a>, <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a>, <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a>, além de toda a cidade do Rio, mediante agendamento."
-        ]
-      },
-      {
-        "title": "Por que contratar a Santos Refrigeração?",
-        "body": [
-          "A escolha de uma assistência técnica especializada é importante para evitar substituições desnecessárias e intervenções que não resolvem a causa do problema.",
-          "Na Santos Refrigeração, o atendimento é orientado pelo diagnóstico técnico e pela transparência na execução.",
-          "<strong>Nossos diferenciais:</strong>"
-        ],
-        "list": [
-          "Atendimento técnico em Duque de Caxias e Grande Rio.",
-          "Experiência em refrigeração comercial e industrial.",
-          "Conserto, instalação e manutenção preventiva e corretiva.",
-          "Diagnóstico com medições técnicas.",
-          "Preço fechado antes da execução.",
-          "Serviço realizado somente após aprovação do orçamento.",
-          "Atendimento a diferentes equipamentos e sistemas de refrigeração.",
-          "Empresa especializada em serviços técnicos, sem venda de equipamentos ou peças avulsas."
-        ],
-        "after": [
-          "Nossa <a href=\"/refrigeracao-cascadura.html\">oficina está localizada em Cascadura</a>, no Rio de Janeiro, e os atendimentos em Duque de Caxias são realizados diretamente no endereço do cliente, mediante agendamento."
+          "Também atendemos a cidade vizinha de <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a>, além de toda a cidade do Rio de Janeiro."
         ]
       }
     ],
@@ -4297,86 +4064,47 @@
         "Freezer horizontal e vertical, conservador de sorvete e de gelo."
       ]
     ],
-    "servicesListTitle": "Nosso atendimento técnico em Duque de Caxias contempla",
+    "servicesListTitle": "Nossos serviços em Duque de Caxias",
     "services": [
-      "Diagnóstico de falhas em sistemas de refrigeração comercial",
-      "Conserto de equipamentos que não atingem a temperatura adequada",
+      "Diagnóstico de falhas em sistemas de refrigeração comercial e industrial",
+      "Conserto de câmaras frias e equipamentos que não atingem a temperatura",
       "Manutenção preventiva e corretiva",
-      "Instalação de equipamentos e sistemas de refrigeração",
-      "Avaliação de compressores, condensadores, evaporadores e componentes elétricos",
-      "Limpeza técnica e manutenção de sistemas de troca térmica",
-      "Contratos de manutenção preventiva para estabelecimentos comerciais"
+      "Instalação de sistemas e equipamentos de refrigeração",
+      "Inspeção de compressores, condensadores, evaporadores e componentes elétricos",
+      "Limpeza técnica e revisão de sistemas de troca térmica",
+      "Manutenção programada para empresas"
     ],
     "ctaTitle": "Precisa de assistência técnica em refrigeração comercial em Duque de Caxias?",
     "ctaBody": [
-      "Se sua câmara fria parou, a chopeira não está refrigerando, a cervejeira não atinge a temperatura ou seu balcão refrigerado apresenta problemas, fale com a gente.",
-      "A Santos Refrigeração realiza conserto, manutenção preventiva e corretiva e instalação de equipamentos de refrigeração comercial em Duque de Caxias. Informe qual equipamento precisa de atendimento e solicite seu orçamento.",
-      "<strong>Diagnóstico técnico, transparência e preço fechado antes de começar.</strong>"
+      "Informe o equipamento, os sintomas e o bairro pelo WhatsApp ou pelo telefone (21) 96782-6279.",
+      "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em DUQUE DE CAXIAS. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em Duque de Caxias",
-    "emergency": "Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade.",
+    "faqTitle": "Perguntas frequentes — refrigeração comercial em Duque de Caxias",
     "faq": [
       [
         "A Santos Refrigeração atende Duque de Caxias?",
-        "Sim. A Santos Refrigeração realiza assistência técnica em refrigeração comercial em Duque de Caxias, com atendimento no endereço do cliente. Atendemos Centro, 25 de Agosto, Jardim Primavera, Vila São Luís, Parque Lafaiete, Gramacho, Campos Elíseos, Pilar, Saracuruna, Imbariê e Xerém e outras regiões da cidade."
+        "Sim. Fazemos atendimento técnico no local em Duque de Caxias, incluindo Centro, 25 de Agosto, Jardim Primavera, Gramacho, Campos Elíseos, Saracuruna, Imbariê e outras regiões."
       ],
       [
-        "Vocês fazem conserto de câmara fria em Duque de Caxias?",
-        "Sim. Realizamos conserto e manutenção de câmaras frias de resfriamento e congelamento em Duque de Caxias. Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, formação de gelo, vazamentos de água e falhas no sistema de refrigeração."
+        "Vocês fazem manutenção de câmara fria de estoque?",
+        "Sim. Atendemos câmaras frias de resfriamento e congelamento utilizadas em depósitos, distribuidoras, atacados, mercados e indústrias de alimentos."
       ],
       [
-        "Vocês atendem câmara fria de distribuidora em Duque de Caxias?",
-        "Sim. Fazemos conserto, manutenção preventiva e projeto de câmara fria para distribuidoras, atacados e depósitos em Duque de Caxias, com atendimento no local."
+        "É possível avaliar se a câmara fria está pequena para o estoque?",
+        "Sim. A avaliação pode considerar volume armazenado, carga térmica, frequência de abertura, entrada de mercadorias e capacidade do sistema instalado."
       ],
       [
-        "Vocês fazem manutenção programada para câmara de estoque?",
-        "Sim. Para operações que não podem parar, combinamos visitas preventivas programadas, com verificação de vedação, degelo, parte elétrica e desempenho do equipamento."
+        "Quanto custa uma assistência técnica?",
+        "O valor depende do equipamento e do defeito. O diagnóstico e o preço fechado são apresentados antes da execução, que só ocorre com a aprovação do cliente."
       ],
       [
-        "Vocês fazem manutenção de chopeira em Duque de Caxias?",
-        "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em Duque de Caxias, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
-      ],
-      [
-        "Vocês consertam freezer e geladeira comercial em Duque de Caxias?",
-        "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
-      ],
-      [
-        "Vocês consertam balcão refrigerado e expositor de bebidas em Duque de Caxias?",
-        "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
-      ],
-      [
-        "Vocês fazem conserto de cervejeira em Duque de Caxias?",
-        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em Duque de Caxias, no endereço do estabelecimento, com preço fechado antes da execução."
-      ],
-      [
-        "Quanto custa o conserto de refrigeração comercial em Duque de Caxias?",
-        "O preço depende do equipamento, do defeito identificado, dos componentes envolvidos e do serviço necessário. O técnico realiza a avaliação, apresenta o diagnóstico e informa o preço fechado antes de executar qualquer serviço. Nenhum reparo é feito sem aprovação."
-      ],
-      [
-        "Em quanto tempo vocês atendem em Duque de Caxias?",
-        "O atendimento é realizado mediante agendamento. No primeiro contato, verificamos o tipo de equipamento, a localização e a disponibilidade para combinar o dia e o horário da visita."
-      ],
-      [
-        "A Santos Refrigeração atende emergências de câmara fria?",
-        "Sim. Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade."
-      ],
-      [
-        "Vocês fazem projeto e instalação de câmara fria em Duque de Caxias?",
-        "Sim. Realizamos projetos e instalação de câmaras frias comerciais, considerando dimensões, aplicação, carga térmica, conservação dos produtos e características do estabelecimento."
-      ],
-      [
-        "A Santos Refrigeração vende equipamentos ou peças?",
-        "Não. A Santos Refrigeração trabalha exclusivamente com serviços técnicos de instalação, manutenção e conserto de equipamentos de refrigeração comercial e industrial. Não vendemos equipamentos nem peças avulsas."
-      ],
-      [
-        "Vocês atendem outras cidades do Grande Rio?",
-        "Sim. Além de Duque de Caxias, atendemos toda a cidade do Rio de Janeiro, Niterói, São Gonçalo, Duque de Caxias, Nova Iguaçu, São João de Meriti, Nilópolis e outras localidades do Grande Rio, mediante agendamento."
+        "Vocês vendem peças ou equipamentos?",
+        "Não. Prestamos serviços de instalação, manutenção e conserto de refrigeração comercial e industrial."
       ]
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em Duque de Caxias",
     "cidade": "Duque de Caxias",
     "servicosCidade": [
       [
@@ -4418,193 +4146,57 @@
     "title": "Refrigeração em Nova Iguaçu",
     "icon": "map-pin",
     "eyebrow": "Nova Iguaçu · Grande Rio",
-    "metaTitle": "Câmara Fria e Refrigeração Comercial em Nova Iguaçu",
-    "metaDescription": "Refrigeração comercial em Nova Iguaçu: conserto e manutenção de câmara fria, chopeira, balcão refrigerado e freezer. Diagnóstico e preço fechado.",
-    "heroTitle": "Refrigeração comercial em Nova Iguaçu: câmara fria, balcão refrigerado, chopeira e freezer",
+    "metaTitle": "Refrigeração Comercial em Nova Iguaçu | Santos",
+    "metaDescription": "Conserto e manutenção de câmara fria, chopeira, freezer e expositor em Nova Iguaçu. Atendimento técnico com diagnóstico e preço fechado.",
+    "heroTitle": "Refrigeração comercial em Nova Iguaçu: conserto e manutenção de equipamentos",
     "highlight": "Nova Iguaçu",
-    "heroLead": "A <strong>Santos Refrigeração</strong> atende Nova Iguaçu no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em mercados, açougues, padarias, bares, restaurantes, distribuidoras e estabelecimentos comerciais.",
-    "servicesTitle": "Assistência técnica em refrigeração comercial em Nova Iguaçu",
+    "heroLead": "A <strong>Santos Refrigeração</strong> realiza assistência técnica em refrigeração comercial em Nova Iguaçu, atendendo mercados, açougues, padarias, bares, restaurantes, distribuidoras e empresas que dependem de equipamentos para conservar alimentos e bebidas.",
+    "servicesTitle": "Assistência técnica para o comércio de Nova Iguaçu",
     "intro": [
-      "Nova Iguaçu reúne um comércio forte no Centro e em bairros como Posse, Comendador Soares e Austin. A cidade fica numa das áreas mais quentes da região metropolitana, e o calor do verão é justamente o que mais exige dos equipamentos de refrigeração.",
-      "Nosso trabalho começa com uma avaliação técnica do equipamento, com medições para identificar a origem do problema. Antes de qualquer execução, apresentamos o diagnóstico e o <strong>preço fechado do serviço</strong>. Nenhum serviço é realizado sem sua aprovação.",
-      "Atendemos Centro, Posse, Comendador Soares, Austin, Cabuçu, Miguel Couto, Vila de Cava, Moquetá, Jardim Iguaçu, Prata, Caonze e Rancho Novo e outras regiões de Nova Iguaçu.",
-      "A Santos Refrigeração é uma empresa de serviços técnicos. <strong>Não comercializamos equipamentos nem vendemos peças avulsas.</strong> Nosso trabalho é a instalação, a manutenção e a recuperação dos sistemas de refrigeração dos nossos clientes."
+      "Fazemos conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos. O técnico avalia o sistema, realiza as medições necessárias e apresenta o diagnóstico com <strong>preço fechado antes de começar</strong>. Nenhum serviço é executado sem aprovação.",
+      "Atendemos Centro, Posse, Comendador Soares, Austin, Cabuçu, Miguel Couto, Vila de Cava, Moquetá, Jardim Iguaçu, Prata, Caonze, Rancho Novo e outras regiões de Nova Iguaçu.",
+      "Nova Iguaçu concentra comércio, mercados, restaurantes, padarias, açougues e distribuidoras em diferentes bairros. O calor intenso da Baixada Fluminense, especialmente nos períodos mais quentes, aumenta a exigência sobre condensadores e sistemas de refrigeração.",
+      "Quando o ar ao redor da unidade condensadora está muito quente ou a ventilação é insuficiente, a troca térmica perde eficiência. O equipamento pode demorar mais para atingir a temperatura, funcionar por períodos prolongados ou desarmar pela proteção térmica.",
+      "Por isso, na avaliação técnica verificamos não apenas o compressor, mas também a limpeza do condensador, a ventilação do local, o evaporador, os controles e as condições gerais de instalação.",
+      "Nossos serviços incluem:",
+      "A Santos Refrigeração é prestadora de serviços técnicos. Não vendemos equipamentos nem peças avulsas."
     ],
     "sections": [
       {
         "title": "Conserto e manutenção de câmara fria em Nova Iguaçu",
         "body": [
-          "Câmaras frias são indispensáveis para empresas que precisam conservar alimentos, bebidas, carnes, pescados, laticínios e outros produtos sob temperatura controlada.",
-          "Realizamos conserto e manutenção de câmara fria em Nova Iguaçu, tanto em sistemas de resfriamento quanto de congelamento.",
-          "Atendemos problemas como:"
-        ],
-        "list": [
-          "Câmara fria que não gela ou não atinge a temperatura programada.",
-          "Equipamento que funciona continuamente e não desliga.",
-          "Evaporador formando excesso de gelo.",
-          "Vazamento de água dentro da câmara.",
-          "Condensador com baixa eficiência de troca térmica.",
-          "Falhas no compressor e nos componentes elétricos.",
-          "Oscilação de temperatura e funcionamento irregular."
-        ],
-        "after": [
-          "Também realizamos projetos e instalação de câmaras frias comerciais, considerando as dimensões do ambiente, a aplicação, a carga térmica e a necessidade de conservação dos produtos.",
-          "Para empresas que dependem de refrigeração contínua, oferecemos manutenção preventiva programada, que identifica desgastes e falhas antes que provoquem a paralisação do equipamento.",
-          "Conheça também nossos serviços de <a href=\"/camara-fria.html\"><strong>conserto e manutenção de câmara fria</strong></a> e <a href=\"/instalacao-de-camara-fria.html\"><strong>projeto e instalação de câmara fria</strong></a>."
+          "Realizamos manutenção de <a href=\"/camara-fria.html\">câmaras frias</a> para resfriados e congelados em mercados, açougues, padarias, restaurantes, distribuidoras e empresas de alimentos.",
+          "Atendemos câmara fria que não atinge a temperatura, compressor que não desliga, evaporador congelado, falhas no degelo, vazamento de água, problemas elétricos e oscilação de temperatura.",
+          "Também fazemos <a href=\"/instalacao-de-camara-fria.html\">projeto e instalação de câmaras frias</a> comerciais. O dimensionamento considera volume interno, tipo e quantidade de produtos, temperatura desejada, frequência de abertura e condições do ambiente."
         ]
       },
       {
-        "title": "Calor da Baixada: por que o equipamento sofre mais no verão em Nova Iguaçu",
+        "title": "Calor e refrigeração: atenção ao condensador",
         "body": [
-          "Todo equipamento de refrigeração tira o calor de dentro e joga para fora pelo condensador. Quanto mais quente o ar em volta do condensador, mais difícil fica essa troca, e mais o compressor precisa trabalhar.",
-          "Em dias de calor forte, isso aparece de algumas formas:"
-        ],
-        "list": [
-          "Câmara fria, balcão ou freezer que não chega na temperatura nas horas mais quentes do dia.",
-          "Compressor funcionando sem parar e conta de luz mais alta.",
-          "Equipamento que desarma pela proteção térmica do compressor.",
-          "Condensador sujo ou instalado em local abafado, que agrava todos os problemas acima."
-        ],
-        "after": [
-          "Por isso, em Nova Iguaçu, vale fazer a limpeza técnica do condensador e a revisão do equipamento antes do verão, e conferir se a unidade condensadora está num local com ventilação. O técnico avalia a instalação e indica o que precisa ser ajustado."
+          "Em períodos de calor forte, a unidade condensadora precisa dissipar calor para o ambiente. Se estiver suja, instalada em local abafado ou sem espaço adequado para ventilação, o sistema pode trabalhar sob maior esforço.",
+          "A limpeza técnica e a inspeção da instalação ajudam a identificar condições que prejudicam o rendimento. A necessidade de cada intervenção deve ser confirmada pelo técnico, de acordo com as medições e o estado real do equipamento."
         ]
       },
       {
-        "title": "Conserto e manutenção de chopeira em Nova Iguaçu",
+        "title": "Chopeira, cervejeira e expositor de bebidas em Nova Iguaçu",
         "body": [
-          "Bares, restaurantes, cervejarias e estabelecimentos que trabalham com chopp precisam manter suas chopeiras em boas condições de funcionamento para garantir a temperatura adequada e a qualidade da bebida.",
-          "A Santos Refrigeração realiza instalação, conserto e manutenção de chopeiras em Nova Iguaçu, incluindo equipamentos comerciais utilizados em bares, restaurantes e operações de eventos.",
-          "Nossos serviços incluem:"
-        ],
-        "list": [
-          "Instalação de chopeiras comerciais.",
-          "Manutenção preventiva e corretiva.",
-          "Diagnóstico de falhas no sistema de refrigeração.",
-          "Avaliação do sistema de circulação e resfriamento.",
-          "Assepsia e sanitização das linhas de chopp.",
-          "Manutenção de componentes e sistemas de refrigeração."
-        ],
-        "after": [
-          "Também trabalhamos com manutenção programada e <a href=\"/assepsia-de-chopeira.html\">contratos de assepsia de chopeiras</a>, conforme a necessidade de cada estabelecimento.",
-          "Conheça nossa página de <a href=\"/chopeiras.html\"><strong>assistência técnica de chopeiras</strong></a>."
+          "Atendemos bares, restaurantes e estabelecimentos que utilizam <a href=\"/chopeiras.html\">chopeiras comerciais</a>. Fazemos instalação, conserto, manutenção preventiva e corretiva, avaliação do sistema de resfriamento e <a href=\"/assepsia-de-chopeira.html\">assepsia das linhas de chopp</a>.",
+          "Também realizamos manutenção de <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores de bebidas</a> que não mantêm a temperatura, apresentam gelo em excesso ou funcionam continuamente."
         ]
       },
       {
-        "title": "Conserto de cervejeira e expositor de bebidas em Nova Iguaçu",
+        "title": "Freezer, geladeira e balcão refrigerado",
         "body": [
-          "Cervejeiras e expositores de bebidas são utilizados em bares, restaurantes, mercados, lojas de conveniência e estabelecimentos comerciais que precisam manter produtos refrigerados e prontos para consumo.",
-          "Quando o equipamento deixa de atingir a temperatura adequada, apresenta formação excessiva de gelo ou funciona sem interrupção, pode existir uma falha no sistema de refrigeração.",
-          "Realizamos diagnóstico, conserto e manutenção de <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores comerciais</a>, avaliando componentes como:"
-        ],
-        "list": [
-          "Compressor e sistema de refrigeração.",
-          "Condensador e evaporador.",
-          "Ventiladores e circulação de ar.",
-          "Controladores e sensores de temperatura.",
-          "Sistema de degelo.",
-          "Vedação e borrachas das portas."
-        ],
-        "after": [
-          "O objetivo é identificar a origem do problema e apresentar a solução técnica adequada para recuperar o funcionamento do equipamento."
+          "Fazemos conserto de <a href=\"/conserto-de-freezer-comercial.html\">freezer comercial</a>, <a href=\"/geladeira-comercial.html\">geladeira comercial</a>, balcão refrigerado, vitrine de frios e expositor. O diagnóstico pode envolver compressor, condensador, evaporador, ventilação, degelo, sensores, controlador e vedação."
         ]
       },
       {
-        "title": "Manutenção de balcão refrigerado e vitrine refrigerada em Nova Iguaçu",
+        "title": "Bairros atendidos em Nova Iguaçu",
         "body": [
-          "Balcões refrigerados, vitrines expositoras e balcões de atendimento são utilizados em açougues, padarias, supermercados, restaurantes, peixarias e lojas de alimentos.",
-          "Esses equipamentos precisam manter temperaturas adequadas para conservar os produtos expostos durante o funcionamento do estabelecimento.",
-          "A Santos Refrigeração realiza <a href=\"/balcao-refrigerado.html\">conserto e manutenção de balcões refrigerados</a> em Nova Iguaçu, incluindo:"
-        ],
-        "list": [
-          "Balcão refrigerado para açougue.",
-          "Balcão expositor de frios.",
-          "Balcão refrigerado para pescado.",
-          "Vitrines refrigeradas para padarias e confeitarias.",
-          "Balcões de saladas e alimentos.",
-          "Expositores refrigerados comerciais."
+          "Atendemos Centro, Posse, Comendador Soares, Austin, Cabuçu, Miguel Couto, Vila de Cava, Moquetá, Jardim Iguaçu, Prata, Caonze e Rancho Novo, além de outras localidades mediante agendamento."
         ],
         "after": [
-          "Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, acumulam água, formam gelo excessivo ou apresentam falhas no sistema de refrigeração.",
-          "A avaliação técnica permite identificar se o problema está relacionado ao compressor, condensador, evaporador, ventilação, controle de temperatura ou outros componentes."
-        ]
-      },
-      {
-        "title": "Conserto de freezer e geladeira comercial em Nova Iguaçu",
-        "body": [
-          "Freezers e geladeiras comerciais são essenciais para a conservação de alimentos e bebidas em estabelecimentos que dependem de refrigeração constante.",
-          "Realizamos manutenção e conserto de <a href=\"/conserto-de-freezer-comercial.html\">freezer comercial</a> horizontal e vertical, conservadores de sorvete, freezers de armazenamento e <a href=\"/geladeira-comercial.html\">geladeiras</a> utilizadas em cozinhas profissionais e áreas comerciais.",
-          "Entre os problemas atendidos estão:"
-        ],
-        "list": [
-          "Freezer que não congela.",
-          "Geladeira comercial que não refrigera.",
-          "Equipamento com temperatura irregular.",
-          "Compressor que não parte ou não desliga.",
-          "Excesso de gelo no evaporador.",
-          "Falhas elétricas e de controle.",
-          "Problemas de ventilação e circulação de ar."
-        ],
-        "after": [
-          "O diagnóstico é realizado no local, com avaliação dos componentes e apresentação do orçamento antes da execução."
-        ]
-      },
-      {
-        "title": "Como funciona o atendimento técnico da Santos Refrigeração em Nova Iguaçu?",
-        "body": [
-          "Nosso atendimento é organizado para que o cliente saiba como funciona o serviço antes de autorizar qualquer intervenção."
-        ],
-        "steps": [
-          "Primeiro contato: você informa pelo WhatsApp ou telefone qual equipamento apresenta problema, descreve os sintomas e indica o bairro de Nova Iguaçu onde está localizado.",
-          "Avaliação inicial: nossa equipe realiza uma triagem para entender a situação e verificar a necessidade de visita técnica.",
-          "Agendamento: combinamos o dia e o horário do atendimento, considerando a localização e a disponibilidade da equipe.",
-          "Diagnóstico técnico: o técnico avalia o equipamento e realiza as medições necessárias para identificar a origem do defeito.",
-          "Orçamento e aprovação: apresentamos o diagnóstico e o preço fechado do serviço. A execução somente acontece após sua aprovação.",
-          "Execução do serviço: com o orçamento aprovado, realizamos o serviço de manutenção, conserto ou instalação, conforme a necessidade identificada."
-        ]
-      },
-      {
-        "title": "Bairros de Nova Iguaçu atendidos pela Santos Refrigeração",
-        "body": [
-          "A Santos Refrigeração atende estabelecimentos comerciais em diferentes regiões de Nova Iguaçu, sempre no endereço do cliente e com visita agendada.",
-          "Entre os bairros atendidos estão:"
-        ],
-        "list": [
-          "Centro",
-          "Posse",
-          "Comendador Soares",
-          "Austin",
-          "Cabuçu",
-          "Miguel Couto",
-          "Vila de Cava",
-          "Moquetá",
-          "Jardim Iguaçu",
-          "Prata",
-          "Caonze",
-          "Rancho Novo"
-        ],
-        "after": [
-          "Também atendemos <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, <a href=\"/refrigeracao-comercial-sao-goncalo.html\">São Gonçalo</a>, <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a>, além de toda a cidade do Rio, mediante agendamento."
-        ]
-      },
-      {
-        "title": "Por que contratar a Santos Refrigeração?",
-        "body": [
-          "A escolha de uma assistência técnica especializada é importante para evitar substituições desnecessárias e intervenções que não resolvem a causa do problema.",
-          "Na Santos Refrigeração, o atendimento é orientado pelo diagnóstico técnico e pela transparência na execução.",
-          "<strong>Nossos diferenciais:</strong>"
-        ],
-        "list": [
-          "Atendimento técnico em Nova Iguaçu e Grande Rio.",
-          "Experiência em refrigeração comercial e industrial.",
-          "Conserto, instalação e manutenção preventiva e corretiva.",
-          "Diagnóstico com medições técnicas.",
-          "Preço fechado antes da execução.",
-          "Serviço realizado somente após aprovação do orçamento.",
-          "Atendimento a diferentes equipamentos e sistemas de refrigeração.",
-          "Empresa especializada em serviços técnicos, sem venda de equipamentos ou peças avulsas."
-        ],
-        "after": [
-          "Nossa <a href=\"/refrigeracao-cascadura.html\">oficina está localizada em Cascadura</a>, no Rio de Janeiro, e os atendimentos em Nova Iguaçu são realizados diretamente no endereço do cliente, mediante agendamento."
+          "Também atendemos a cidade vizinha de <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a>, além de toda a cidade do Rio de Janeiro."
         ]
       }
     ],
@@ -4647,86 +4239,47 @@
         "Freezer horizontal e vertical, conservador de sorvete e de gelo."
       ]
     ],
-    "servicesListTitle": "Nosso atendimento técnico em Nova Iguaçu contempla",
+    "servicesListTitle": "Nossos serviços em Nova Iguaçu",
     "services": [
-      "Diagnóstico de falhas em sistemas de refrigeração comercial",
-      "Conserto de equipamentos que não atingem a temperatura adequada",
+      "Diagnóstico de falhas em refrigeração comercial",
+      "Conserto de equipamentos que não gelam ou não congelam",
       "Manutenção preventiva e corretiva",
-      "Instalação de equipamentos e sistemas de refrigeração",
-      "Avaliação de compressores, condensadores, evaporadores e componentes elétricos",
-      "Limpeza técnica e manutenção de sistemas de troca térmica",
-      "Contratos de manutenção preventiva para estabelecimentos comerciais"
+      "Instalação de equipamentos e sistemas",
+      "Limpeza técnica de condensadores",
+      "Avaliação de compressores, evaporadores, ventiladores e controles",
+      "Manutenção programada para estabelecimentos comerciais"
     ],
     "ctaTitle": "Precisa de assistência técnica em refrigeração comercial em Nova Iguaçu?",
     "ctaBody": [
-      "Se sua câmara fria parou, a chopeira não está refrigerando, a cervejeira não atinge a temperatura ou seu balcão refrigerado apresenta problemas, fale com a gente.",
-      "A Santos Refrigeração realiza conserto, manutenção preventiva e corretiva e instalação de equipamentos de refrigeração comercial em Nova Iguaçu. Informe qual equipamento precisa de atendimento e solicite seu orçamento.",
-      "<strong>Diagnóstico técnico, transparência e preço fechado antes de começar.</strong>"
+      "Informe o equipamento, os sintomas e o bairro pelo WhatsApp ou pelo telefone (21) 96782-6279.",
+      "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em NOVA IGUAÇU. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em Nova Iguaçu",
-    "emergency": "Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade.",
+    "faqTitle": "Perguntas frequentes — refrigeração comercial em Nova Iguaçu",
     "faq": [
       [
         "A Santos Refrigeração atende Nova Iguaçu?",
-        "Sim. A Santos Refrigeração realiza assistência técnica em refrigeração comercial em Nova Iguaçu, com atendimento no endereço do cliente. Atendemos Centro, Posse, Comendador Soares, Austin, Cabuçu, Miguel Couto, Vila de Cava, Moquetá, Jardim Iguaçu, Prata, Caonze e Rancho Novo e outras regiões da cidade."
+        "Sim. Realizamos atendimento técnico no endereço do cliente em Nova Iguaçu, incluindo Centro, Posse, Austin, Comendador Soares, Cabuçu, Miguel Couto e outras regiões."
       ],
       [
-        "Vocês fazem conserto de câmara fria em Nova Iguaçu?",
-        "Sim. Realizamos conserto e manutenção de câmaras frias de resfriamento e congelamento em Nova Iguaçu. Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, formação de gelo, vazamentos de água e falhas no sistema de refrigeração."
+        "O calor pode fazer a câmara fria perder rendimento?",
+        "Sim. Temperaturas externas elevadas, condensador sujo ou ventilação insuficiente podem dificultar a dissipação de calor e prejudicar o desempenho. A avaliação técnica identifica a causa."
       ],
       [
-        "Por que a câmara fria não gela direito no verão?",
-        "O calor dificulta a troca de calor no condensador, principalmente se ele estiver sujo ou num local sem ventilação. O compressor passa a trabalhar mais e o equipamento pode não alcançar a temperatura. A revisão antes do verão ajuda a evitar isso."
+        "Vocês consertam freezer e expositor comercial?",
+        "Sim. Fazemos diagnóstico, conserto e manutenção de freezers, geladeiras comerciais, cervejeiras, expositores e balcões refrigerados."
       ],
       [
-        "Vocês fazem manutenção preventiva antes do verão em Nova Iguaçu?",
-        "Sim. Fazemos limpeza técnica do condensador, medição de temperatura, pressão e corrente e revisão da parte elétrica, para o equipamento chegar ao verão em condição de trabalhar no calor."
+        "Quanto custa o conserto?",
+        "O preço depende do equipamento e do defeito. Apresentamos diagnóstico e preço fechado antes de executar qualquer serviço."
       ],
       [
-        "Vocês fazem manutenção de chopeira em Nova Iguaçu?",
-        "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em Nova Iguaçu, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
-      ],
-      [
-        "Vocês consertam freezer e geladeira comercial em Nova Iguaçu?",
-        "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
-      ],
-      [
-        "Vocês consertam balcão refrigerado e expositor de bebidas em Nova Iguaçu?",
-        "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
-      ],
-      [
-        "Vocês fazem conserto de cervejeira em Nova Iguaçu?",
-        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em Nova Iguaçu, no endereço do estabelecimento, com preço fechado antes da execução."
-      ],
-      [
-        "Quanto custa o conserto de refrigeração comercial em Nova Iguaçu?",
-        "O preço depende do equipamento, do defeito identificado, dos componentes envolvidos e do serviço necessário. O técnico realiza a avaliação, apresenta o diagnóstico e informa o preço fechado antes de executar qualquer serviço. Nenhum reparo é feito sem aprovação."
-      ],
-      [
-        "Em quanto tempo vocês atendem em Nova Iguaçu?",
-        "O atendimento é realizado mediante agendamento. No primeiro contato, verificamos o tipo de equipamento, a localização e a disponibilidade para combinar o dia e o horário da visita."
-      ],
-      [
-        "A Santos Refrigeração atende emergências de câmara fria?",
-        "Sim. Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade."
-      ],
-      [
-        "Vocês fazem projeto e instalação de câmara fria em Nova Iguaçu?",
-        "Sim. Realizamos projetos e instalação de câmaras frias comerciais, considerando dimensões, aplicação, carga térmica, conservação dos produtos e características do estabelecimento."
-      ],
-      [
-        "A Santos Refrigeração vende equipamentos ou peças?",
-        "Não. A Santos Refrigeração trabalha exclusivamente com serviços técnicos de instalação, manutenção e conserto de equipamentos de refrigeração comercial e industrial. Não vendemos equipamentos nem peças avulsas."
-      ],
-      [
-        "Vocês atendem outras cidades do Grande Rio?",
-        "Sim. Além de Nova Iguaçu, atendemos toda a cidade do Rio de Janeiro, Niterói, São Gonçalo, Duque de Caxias, Nova Iguaçu, São João de Meriti, Nilópolis e outras localidades do Grande Rio, mediante agendamento."
+        "Vocês vendem equipamentos?",
+        "Não. A Santos Refrigeração presta serviços técnicos de instalação, manutenção e conserto, sem venda de equipamentos ou peças avulsas."
       ]
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em Nova Iguaçu",
     "cidade": "Nova Iguaçu",
     "servicosCidade": [
       [
@@ -4768,191 +4321,50 @@
     "title": "Refrigeração em São João de Meriti",
     "icon": "map-pin",
     "eyebrow": "São João de Meriti · Grande Rio",
-    "metaTitle": "Câmara Fria e Refrigeração Comercial em São João de Meriti",
-    "metaDescription": "Refrigeração comercial em São João de Meriti: conserto e manutenção de câmara fria, balcão, freezer, cervejeira e chopeira. Preço fechado antes.",
-    "heroTitle": "Refrigeração comercial em São João de Meriti: câmara fria, balcão refrigerado, chopeira e freezer",
+    "metaTitle": "Refrigeração Comercial em São João de Meriti | Santos",
+    "metaDescription": "Assistência técnica em São João de Meriti para câmara fria, chopeira, freezer e balcão refrigerado. Conserto com diagnóstico e preço fechado.",
+    "heroTitle": "Refrigeração comercial em São João de Meriti: assistência técnica e conserto",
     "highlight": "São João de Meriti",
-    "heroLead": "A <strong>Santos Refrigeração</strong> atende São João de Meriti no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em mercados, açougues, padarias, bares, lanchonetes, restaurantes e estabelecimentos comerciais.",
-    "servicesTitle": "Assistência técnica em refrigeração comercial em São João de Meriti",
+    "heroLead": "A <strong>Santos Refrigeração</strong> atende estabelecimentos comerciais em São João de Meriti com serviços de instalação, conserto e manutenção preventiva e corretiva de equipamentos de refrigeração. Fazemos assistência técnica de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e geladeira comercial.",
+    "servicesTitle": "Técnico de refrigeração para lojas e comércios em Meriti",
     "intro": [
-      "São João de Meriti é uma das cidades mais densamente ocupadas do país, com comércio de rua em Vilar dos Teles, no Centro e em Coelho da Rocha. Em loja pequena, o equipamento de frio costuma dividir pouco espaço com o resto da operação, e isso pesa no funcionamento dele.",
-      "Nosso trabalho começa com uma avaliação técnica do equipamento, com medições para identificar a origem do problema. Antes de qualquer execução, apresentamos o diagnóstico e o <strong>preço fechado do serviço</strong>. Nenhum serviço é realizado sem sua aprovação.",
-      "Atendemos Centro, Vilar dos Teles, Coelho da Rocha, São Mateus, Jardim Meriti, Éden, Vila Rosali, Agostinho Porto, Parque Araruama e Venda Velha e outras regiões de São João de Meriti.",
-      "A Santos Refrigeração é uma empresa de serviços técnicos. <strong>Não comercializamos equipamentos nem vendemos peças avulsas.</strong> Nosso trabalho é a instalação, a manutenção e a recuperação dos sistemas de refrigeração dos nossos clientes."
+      "Atendemos mercados, açougues, padarias, bares, lanchonetes, restaurantes e outros negócios que precisam manter alimentos e bebidas na temperatura adequada.",
+      "O serviço começa com diagnóstico e medições técnicas. Antes de qualquer reparo, informamos o problema identificado e o <strong>preço fechado</strong>, aguardando a aprovação do cliente para iniciar.",
+      "Atendemos Centro, Vilar dos Teles, Coelho da Rocha, São Mateus, Jardim Meriti, Éden, Vila Rosali, Agostinho Porto, Parque Araruama, Venda Velha e outras regiões de São João de Meriti.",
+      "Em lojas de rua e estabelecimentos com espaço reduzido, a posição dos equipamentos pode influenciar diretamente o funcionamento. Condensadores instalados muito próximos de paredes, dentro de depósitos fechados ou ao lado de outras fontes de calor podem ter dificuldade para dissipar o calor.",
+      "Esse cenário pode provocar perda de rendimento ao longo do dia, funcionamento contínuo do compressor, superaquecimento e desligamentos por proteção térmica.",
+      "Na visita, avaliamos as condições do equipamento e do ambiente. Dependendo do caso, a solução pode envolver manutenção, limpeza técnica, melhoria da ventilação ou adequação do posicionamento da unidade condensadora.",
+      "A Santos Refrigeração realiza:",
+      "Não vendemos equipamentos nem peças avulsas. Nosso trabalho é exclusivamente de prestação de serviços técnicos."
     ],
     "sections": [
       {
         "title": "Conserto e manutenção de câmara fria em São João de Meriti",
         "body": [
-          "Câmaras frias são indispensáveis para empresas que precisam conservar alimentos, bebidas, carnes, pescados, laticínios e outros produtos sob temperatura controlada.",
-          "Realizamos conserto e manutenção de câmara fria em São João de Meriti, tanto em sistemas de resfriamento quanto de congelamento.",
-          "Atendemos problemas como:"
-        ],
-        "list": [
-          "Câmara fria que não gela ou não atinge a temperatura programada.",
-          "Equipamento que funciona continuamente e não desliga.",
-          "Evaporador formando excesso de gelo.",
-          "Vazamento de água dentro da câmara.",
-          "Condensador com baixa eficiência de troca térmica.",
-          "Falhas no compressor e nos componentes elétricos.",
-          "Oscilação de temperatura e funcionamento irregular."
-        ],
-        "after": [
-          "Também realizamos projetos e instalação de câmaras frias comerciais, considerando as dimensões do ambiente, a aplicação, a carga térmica e a necessidade de conservação dos produtos.",
-          "Para empresas que dependem de refrigeração contínua, oferecemos manutenção preventiva programada, que identifica desgastes e falhas antes que provoquem a paralisação do equipamento.",
-          "Conheça também nossos serviços de <a href=\"/camara-fria.html\"><strong>conserto e manutenção de câmara fria</strong></a> e <a href=\"/instalacao-de-camara-fria.html\"><strong>projeto e instalação de câmara fria</strong></a>."
+          "Fazemos conserto e manutenção de <a href=\"/camara-fria.html\">câmaras frias</a> para resfriados e congelados. Atendemos falhas de temperatura, excesso de gelo, problemas no degelo, vazamento de água, compressor que desarma e funcionamento irregular.",
+          "Também realizamos <a href=\"/instalacao-de-camara-fria.html\">projetos e instalação de câmaras frias</a> comerciais, avaliando dimensões, carga térmica, isolamento e condições de instalação."
         ]
       },
       {
-        "title": "Loja pequena, equipamento sem respiro: instalação em espaço apertado",
+        "title": "Chopeira, cervejeira e expositor de bebidas",
         "body": [
-          "Em loja de rua com pouco espaço, é comum o condensador ficar encostado na parede, embaixo do balcão, dentro de um depósito fechado ou ao lado de outro equipamento que também joga calor. Sem circulação de ar, o calor que o equipamento tira de dentro não tem para onde ir.",
-          "Os sinais mais comuns dessa situação são:"
-        ],
-        "list": [
-          "Cervejeira, freezer ou balcão que gela bem de manhã e perde temperatura ao longo do dia.",
-          "Motor muito quente e funcionando sem desligar.",
-          "Equipamento que desarma ou não parte depois de um tempo ligado.",
-          "Vários equipamentos no mesmo ambiente esquentando o local."
-        ],
-        "after": [
-          "Muitas vezes a solução passa pela instalação, e não só pelo conserto: afastar o equipamento da parede, melhorar a ventilação do local ou, em câmara fria, levar a unidade condensadora para uma área externa. O técnico avalia o espaço e indica o que é possível no seu estabelecimento."
+          "Realizamos instalação, conserto e manutenção de <a href=\"/chopeiras.html\">chopeiras comerciais</a>, incluindo avaliação do sistema de refrigeração e <a href=\"/assepsia-de-chopeira.html\">assepsia das linhas de chopp</a>.",
+          "Também atendemos <a href=\"/cervejeira.html\">cervejeiras</a> e expositores que não refrigeram corretamente, apresentam oscilação de temperatura ou funcionam sem parar. A inspeção considera condensador, evaporador, ventiladores, sensores, controlador e vedação."
         ]
       },
       {
-        "title": "Conserto e manutenção de chopeira em São João de Meriti",
+        "title": "Freezer e balcão refrigerado",
         "body": [
-          "Bares, restaurantes, cervejarias e estabelecimentos que trabalham com chopp precisam manter suas chopeiras em boas condições de funcionamento para garantir a temperatura adequada e a qualidade da bebida.",
-          "A Santos Refrigeração realiza instalação, conserto e manutenção de chopeiras em São João de Meriti, incluindo equipamentos comerciais utilizados em bares, restaurantes e operações de eventos.",
-          "Nossos serviços incluem:"
-        ],
-        "list": [
-          "Instalação de chopeiras comerciais.",
-          "Manutenção preventiva e corretiva.",
-          "Diagnóstico de falhas no sistema de refrigeração.",
-          "Avaliação do sistema de circulação e resfriamento.",
-          "Assepsia e sanitização das linhas de chopp.",
-          "Manutenção de componentes e sistemas de refrigeração."
-        ],
-        "after": [
-          "Também trabalhamos com manutenção programada e <a href=\"/assepsia-de-chopeira.html\">contratos de assepsia de chopeiras</a>, conforme a necessidade de cada estabelecimento.",
-          "Conheça nossa página de <a href=\"/chopeiras.html\"><strong>assistência técnica de chopeiras</strong></a>."
+          "Fazemos manutenção de <a href=\"/conserto-de-freezer-comercial.html\">freezers comerciais</a>, geladeiras, <a href=\"/balcao-refrigerado.html\">balcões refrigerados</a>, vitrines de frios e expositores. O diagnóstico técnico identifica a origem do defeito antes da definição do serviço."
         ]
       },
       {
-        "title": "Conserto de cervejeira e expositor de bebidas em São João de Meriti",
+        "title": "Bairros atendidos em São João de Meriti",
         "body": [
-          "Cervejeiras e expositores de bebidas são utilizados em bares, restaurantes, mercados, lojas de conveniência e estabelecimentos comerciais que precisam manter produtos refrigerados e prontos para consumo.",
-          "Quando o equipamento deixa de atingir a temperatura adequada, apresenta formação excessiva de gelo ou funciona sem interrupção, pode existir uma falha no sistema de refrigeração.",
-          "Realizamos diagnóstico, conserto e manutenção de <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores comerciais</a>, avaliando componentes como:"
-        ],
-        "list": [
-          "Compressor e sistema de refrigeração.",
-          "Condensador e evaporador.",
-          "Ventiladores e circulação de ar.",
-          "Controladores e sensores de temperatura.",
-          "Sistema de degelo.",
-          "Vedação e borrachas das portas."
+          "Atendemos Centro, Vilar dos Teles, Coelho da Rocha, São Mateus, Jardim Meriti, Éden, Vila Rosali, Agostinho Porto, Parque Araruama e Venda Velha, além de outras regiões mediante agendamento."
         ],
         "after": [
-          "O objetivo é identificar a origem do problema e apresentar a solução técnica adequada para recuperar o funcionamento do equipamento."
-        ]
-      },
-      {
-        "title": "Manutenção de balcão refrigerado e vitrine refrigerada em São João de Meriti",
-        "body": [
-          "Balcões refrigerados, vitrines expositoras e balcões de atendimento são utilizados em açougues, padarias, supermercados, restaurantes, peixarias e lojas de alimentos.",
-          "Esses equipamentos precisam manter temperaturas adequadas para conservar os produtos expostos durante o funcionamento do estabelecimento.",
-          "A Santos Refrigeração realiza <a href=\"/balcao-refrigerado.html\">conserto e manutenção de balcões refrigerados</a> em São João de Meriti, incluindo:"
-        ],
-        "list": [
-          "Balcão refrigerado para açougue.",
-          "Balcão expositor de frios.",
-          "Balcão refrigerado para pescado.",
-          "Vitrines refrigeradas para padarias e confeitarias.",
-          "Balcões de saladas e alimentos.",
-          "Expositores refrigerados comerciais."
-        ],
-        "after": [
-          "Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, acumulam água, formam gelo excessivo ou apresentam falhas no sistema de refrigeração.",
-          "A avaliação técnica permite identificar se o problema está relacionado ao compressor, condensador, evaporador, ventilação, controle de temperatura ou outros componentes."
-        ]
-      },
-      {
-        "title": "Conserto de freezer e geladeira comercial em São João de Meriti",
-        "body": [
-          "Freezers e geladeiras comerciais são essenciais para a conservação de alimentos e bebidas em estabelecimentos que dependem de refrigeração constante.",
-          "Realizamos manutenção e conserto de <a href=\"/conserto-de-freezer-comercial.html\">freezer comercial</a> horizontal e vertical, conservadores de sorvete, freezers de armazenamento e <a href=\"/geladeira-comercial.html\">geladeiras</a> utilizadas em cozinhas profissionais e áreas comerciais.",
-          "Entre os problemas atendidos estão:"
-        ],
-        "list": [
-          "Freezer que não congela.",
-          "Geladeira comercial que não refrigera.",
-          "Equipamento com temperatura irregular.",
-          "Compressor que não parte ou não desliga.",
-          "Excesso de gelo no evaporador.",
-          "Falhas elétricas e de controle.",
-          "Problemas de ventilação e circulação de ar."
-        ],
-        "after": [
-          "O diagnóstico é realizado no local, com avaliação dos componentes e apresentação do orçamento antes da execução."
-        ]
-      },
-      {
-        "title": "Como funciona o atendimento técnico da Santos Refrigeração em São João de Meriti?",
-        "body": [
-          "Nosso atendimento é organizado para que o cliente saiba como funciona o serviço antes de autorizar qualquer intervenção."
-        ],
-        "steps": [
-          "Primeiro contato: você informa pelo WhatsApp ou telefone qual equipamento apresenta problema, descreve os sintomas e indica o bairro de São João de Meriti onde está localizado.",
-          "Avaliação inicial: nossa equipe realiza uma triagem para entender a situação e verificar a necessidade de visita técnica.",
-          "Agendamento: combinamos o dia e o horário do atendimento, considerando a localização e a disponibilidade da equipe.",
-          "Diagnóstico técnico: o técnico avalia o equipamento e realiza as medições necessárias para identificar a origem do defeito.",
-          "Orçamento e aprovação: apresentamos o diagnóstico e o preço fechado do serviço. A execução somente acontece após sua aprovação.",
-          "Execução do serviço: com o orçamento aprovado, realizamos o serviço de manutenção, conserto ou instalação, conforme a necessidade identificada."
-        ]
-      },
-      {
-        "title": "Bairros de São João de Meriti atendidos pela Santos Refrigeração",
-        "body": [
-          "A Santos Refrigeração atende estabelecimentos comerciais em diferentes regiões de São João de Meriti, sempre no endereço do cliente e com visita agendada.",
-          "Entre os bairros atendidos estão:"
-        ],
-        "list": [
-          "Centro",
-          "Vilar dos Teles",
-          "Coelho da Rocha",
-          "São Mateus",
-          "Jardim Meriti",
-          "Éden",
-          "Vila Rosali",
-          "Agostinho Porto",
-          "Parque Araruama",
-          "Venda Velha"
-        ],
-        "after": [
-          "Também atendemos <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, <a href=\"/refrigeracao-comercial-sao-goncalo.html\">São Gonçalo</a>, <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a> e <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a>, além de toda a cidade do Rio, mediante agendamento."
-        ]
-      },
-      {
-        "title": "Por que contratar a Santos Refrigeração?",
-        "body": [
-          "A escolha de uma assistência técnica especializada é importante para evitar substituições desnecessárias e intervenções que não resolvem a causa do problema.",
-          "Na Santos Refrigeração, o atendimento é orientado pelo diagnóstico técnico e pela transparência na execução.",
-          "<strong>Nossos diferenciais:</strong>"
-        ],
-        "list": [
-          "Atendimento técnico em São João de Meriti e Grande Rio.",
-          "Experiência em refrigeração comercial e industrial.",
-          "Conserto, instalação e manutenção preventiva e corretiva.",
-          "Diagnóstico com medições técnicas.",
-          "Preço fechado antes da execução.",
-          "Serviço realizado somente após aprovação do orçamento.",
-          "Atendimento a diferentes equipamentos e sistemas de refrigeração.",
-          "Empresa especializada em serviços técnicos, sem venda de equipamentos ou peças avulsas."
-        ],
-        "after": [
-          "Nossa <a href=\"/refrigeracao-cascadura.html\">oficina está localizada em Cascadura</a>, no Rio de Janeiro, e os atendimentos em São João de Meriti são realizados diretamente no endereço do cliente, mediante agendamento."
+          "Também atendemos a cidade vizinha de <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a> e <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, além de toda a cidade do Rio de Janeiro."
         ]
       }
     ],
@@ -4995,86 +4407,47 @@
         "Freezer horizontal e vertical, conservador de sorvete e de gelo."
       ]
     ],
-    "servicesListTitle": "Nosso atendimento técnico em São João de Meriti contempla",
+    "servicesListTitle": "Nossos serviços em São João de Meriti",
     "services": [
-      "Diagnóstico de falhas em sistemas de refrigeração comercial",
-      "Conserto de equipamentos que não atingem a temperatura adequada",
+      "Diagnóstico de falhas em sistemas de refrigeração",
+      "Conserto de equipamentos que não atingem a temperatura",
       "Manutenção preventiva e corretiva",
-      "Instalação de equipamentos e sistemas de refrigeração",
-      "Avaliação de compressores, condensadores, evaporadores e componentes elétricos",
+      "Instalação e adequação de equipamentos",
+      "Avaliação de compressores, condensadores, evaporadores e controles",
       "Limpeza técnica e manutenção de sistemas de troca térmica",
-      "Contratos de manutenção preventiva para estabelecimentos comerciais"
+      "Manutenção programada para estabelecimentos comerciais"
     ],
     "ctaTitle": "Precisa de assistência técnica em refrigeração comercial em São João de Meriti?",
     "ctaBody": [
-      "Se sua câmara fria parou, a chopeira não está refrigerando, a cervejeira não atinge a temperatura ou seu balcão refrigerado apresenta problemas, fale com a gente.",
-      "A Santos Refrigeração realiza conserto, manutenção preventiva e corretiva e instalação de equipamentos de refrigeração comercial em São João de Meriti. Informe qual equipamento precisa de atendimento e solicite seu orçamento.",
-      "<strong>Diagnóstico técnico, transparência e preço fechado antes de começar.</strong>"
+      "Informe o equipamento, os sintomas e o bairro pelo WhatsApp ou pelo telefone (21) 96782-6279.",
+      "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em SÃO JOÃO DE MERITI. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em São João de Meriti",
-    "emergency": "Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade.",
+    "faqTitle": "Perguntas frequentes — refrigeração comercial em São João de Meriti",
     "faq": [
       [
         "A Santos Refrigeração atende São João de Meriti?",
-        "Sim. A Santos Refrigeração realiza assistência técnica em refrigeração comercial em São João de Meriti, com atendimento no endereço do cliente. Atendemos Centro, Vilar dos Teles, Coelho da Rocha, São Mateus, Jardim Meriti, Éden, Vila Rosali, Agostinho Porto, Parque Araruama e Venda Velha e outras regiões da cidade."
+        "Sim. Realizamos atendimento técnico no local em São João de Meriti, incluindo Centro, Vilar dos Teles, Coelho da Rocha, São Mateus, Éden e outras regiões."
       ],
       [
-        "Vocês fazem conserto de câmara fria em São João de Meriti?",
-        "Sim. Realizamos conserto e manutenção de câmaras frias de resfriamento e congelamento em São João de Meriti. Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, formação de gelo, vazamentos de água e falhas no sistema de refrigeração."
+        "O local onde o equipamento está instalado pode causar defeito?",
+        "Sim. Falta de ventilação ao redor do condensador e excesso de calor no ambiente podem prejudicar a troca térmica. O técnico verifica as condições de instalação durante o diagnóstico."
       ],
       [
-        "Por que minha cervejeira gela de manhã e esquenta à tarde?",
-        "Uma causa frequente é o condensador sem ventilação: encostado na parede ou num local abafado, ele não consegue jogar o calor para fora, e o equipamento perde rendimento ao longo do dia. Também pode ser vedação da porta, degelo ou carga de gás. O técnico mede para separar a causa."
+        "Vocês consertam câmara fria?",
+        "Sim. Fazemos conserto, manutenção preventiva e corretiva e instalação de câmaras frias comerciais."
       ],
       [
-        "Dá para instalar câmara fria em loja pequena?",
-        "Depende do espaço e da ventilação disponíveis. Em muitos casos, a unidade condensadora pode ficar em área externa, longe da câmara. A avaliação no local mostra o que é possível."
+        "Vocês fazem assepsia de chopeira?",
+        "Sim. Realizamos assepsia e sanitização das linhas de chopp, além de instalação, manutenção e conserto de chopeiras comerciais."
       ],
       [
-        "Vocês fazem manutenção de chopeira em São João de Meriti?",
-        "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em São João de Meriti, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
-      ],
-      [
-        "Vocês consertam freezer e geladeira comercial em São João de Meriti?",
-        "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
-      ],
-      [
-        "Vocês consertam balcão refrigerado e expositor de bebidas em São João de Meriti?",
-        "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
-      ],
-      [
-        "Vocês fazem conserto de cervejeira em São João de Meriti?",
-        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em São João de Meriti, no endereço do estabelecimento, com preço fechado antes da execução."
-      ],
-      [
-        "Quanto custa o conserto de refrigeração comercial em São João de Meriti?",
-        "O preço depende do equipamento, do defeito identificado, dos componentes envolvidos e do serviço necessário. O técnico realiza a avaliação, apresenta o diagnóstico e informa o preço fechado antes de executar qualquer serviço. Nenhum reparo é feito sem aprovação."
-      ],
-      [
-        "Em quanto tempo vocês atendem em São João de Meriti?",
-        "O atendimento é realizado mediante agendamento. No primeiro contato, verificamos o tipo de equipamento, a localização e a disponibilidade para combinar o dia e o horário da visita."
-      ],
-      [
-        "A Santos Refrigeração atende emergências de câmara fria?",
-        "Sim. Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade."
-      ],
-      [
-        "Vocês fazem projeto e instalação de câmara fria em São João de Meriti?",
-        "Sim. Realizamos projetos e instalação de câmaras frias comerciais, considerando dimensões, aplicação, carga térmica, conservação dos produtos e características do estabelecimento."
-      ],
-      [
-        "A Santos Refrigeração vende equipamentos ou peças?",
-        "Não. A Santos Refrigeração trabalha exclusivamente com serviços técnicos de instalação, manutenção e conserto de equipamentos de refrigeração comercial e industrial. Não vendemos equipamentos nem peças avulsas."
-      ],
-      [
-        "Vocês atendem outras cidades do Grande Rio?",
-        "Sim. Além de São João de Meriti, atendemos toda a cidade do Rio de Janeiro, Niterói, São Gonçalo, Duque de Caxias, Nova Iguaçu, São João de Meriti, Nilópolis e outras localidades do Grande Rio, mediante agendamento."
+        "Como recebo o orçamento?",
+        "Após a avaliação técnica, apresentamos o diagnóstico e o preço fechado. O serviço só é realizado depois da aprovação."
       ]
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em São João de Meriti",
     "cidade": "São João de Meriti",
     "servicosCidade": [
       [
@@ -5116,191 +4489,51 @@
     "title": "Refrigeração em Nilópolis",
     "icon": "map-pin",
     "eyebrow": "Nilópolis · Grande Rio",
-    "metaTitle": "Câmara Fria e Refrigeração Comercial em Nilópolis",
-    "metaDescription": "Refrigeração comercial em Nilópolis: conserto e manutenção de chopeira, câmara fria, cervejeira, balcão e freezer. Diagnóstico e preço fechado.",
-    "heroTitle": "Refrigeração comercial em Nilópolis: câmara fria, balcão refrigerado, chopeira e freezer",
+    "metaTitle": "Refrigeração Comercial em Nilópolis | Santos Refrigeração",
+    "metaDescription": "Conserto e manutenção de chopeira, câmara fria, cervejeira, freezer e balcão refrigerado em Nilópolis. Atendimento técnico com preço fechado.",
+    "heroTitle": "Refrigeração comercial em Nilópolis: conserto e manutenção",
     "highlight": "Nilópolis",
-    "heroLead": "A <strong>Santos Refrigeração</strong> atende Nilópolis no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em bares, restaurantes, mercados, açougues, padarias, quadras e estabelecimentos comerciais.",
-    "servicesTitle": "Assistência técnica em refrigeração comercial em Nilópolis",
+    "heroLead": "A <strong>Santos Refrigeração</strong> realiza assistência técnica em refrigeração comercial em Nilópolis, com atendimento no endereço de bares, restaurantes, mercados, açougues, padarias, quadras, lanchonetes e outros estabelecimentos.",
+    "servicesTitle": "Assistência técnica para bares, quadras e comércio de Nilópolis",
     "intro": [
-      "Nilópolis é vizinha da Zona Norte do Rio, a mesma região da nossa oficina. É uma cidade de muitos bares, quadras e festas, com o carnaval da Beija-Flor como marca, e em dia de movimento a refrigeração de bebida é o equipamento que não pode falhar.",
-      "Nosso trabalho começa com uma avaliação técnica do equipamento, com medições para identificar a origem do problema. Antes de qualquer execução, apresentamos o diagnóstico e o <strong>preço fechado do serviço</strong>. Nenhum serviço é realizado sem sua aprovação.",
-      "Atendemos Centro, Olinda, Cabral, Cabuís, Frigorífico, Manoel Reis, Nossa Senhora de Fátima, Novo Horizonte, Paiol de Pólvora e Santos Dumont e outras regiões de Nilópolis.",
-      "A Santos Refrigeração é uma empresa de serviços técnicos. <strong>Não comercializamos equipamentos nem vendemos peças avulsas.</strong> Nosso trabalho é a instalação, a manutenção e a recuperação dos sistemas de refrigeração dos nossos clientes."
+      "Fazemos conserto, instalação e manutenção preventiva e corretiva de chopeiras, câmaras frias, cervejeiras, freezers comerciais, expositores de bebidas, balcões refrigerados e geladeiras comerciais.",
+      "O técnico avalia o equipamento, realiza medições e identifica a origem do defeito. O diagnóstico e o <strong>preço fechado são apresentados antes da execução</strong>. Nenhum serviço começa sem a aprovação do cliente.",
+      "Atendemos Centro, Olinda, Cabral, Cabuís, Frigorífico, Manoel Reis, Nossa Senhora de Fátima, Novo Horizonte, Paiol de Pólvora, Santos Dumont e outras regiões de Nilópolis.",
+      "Bares, restaurantes, quadras e estabelecimentos que trabalham com bebidas precisam de refrigeração confiável, principalmente em períodos de maior movimento, eventos e datas comemorativas.",
+      "Quando a chopeira começa a servir bebida quente ou com excesso de espuma, a cervejeira perde rendimento ou a máquina de gelo não acompanha a demanda, a operação pode ser prejudicada.",
+      "A Santos Refrigeração atende equipamentos de refrigeração comercial e avalia as condições de funcionamento para identificar a causa do problema.",
+      "Nossos serviços incluem:",
+      "A empresa presta serviços técnicos e não comercializa equipamentos nem peças avulsas."
     ],
     "sections": [
       {
+        "title": "Revisão de refrigeração antes de eventos e dias de movimento",
+        "body": [
+          "Para estabelecimentos que dependem de bebidas geladas, vale verificar antecipadamente o funcionamento dos equipamentos. A avaliação pode incluir temperatura da chopeira, condições de refrigeração, assepsia das linhas, vedação da cervejeira, limpeza do condensador e funcionamento da <a href=\"/maquina-de-gelo.html\">máquina de gelo</a>.",
+          "A manutenção preventiva ajuda a identificar falhas antes de períodos de maior utilização. A necessidade de cada serviço é definida após avaliação técnica."
+        ]
+      },
+      {
         "title": "Conserto e manutenção de câmara fria em Nilópolis",
         "body": [
-          "Câmaras frias são indispensáveis para empresas que precisam conservar alimentos, bebidas, carnes, pescados, laticínios e outros produtos sob temperatura controlada.",
-          "Realizamos conserto e manutenção de câmara fria em Nilópolis, tanto em sistemas de resfriamento quanto de congelamento.",
-          "Atendemos problemas como:"
-        ],
-        "list": [
-          "Câmara fria que não gela ou não atinge a temperatura programada.",
-          "Equipamento que funciona continuamente e não desliga.",
-          "Evaporador formando excesso de gelo.",
-          "Vazamento de água dentro da câmara.",
-          "Condensador com baixa eficiência de troca térmica.",
-          "Falhas no compressor e nos componentes elétricos.",
-          "Oscilação de temperatura e funcionamento irregular."
-        ],
-        "after": [
-          "Também realizamos projetos e instalação de câmaras frias comerciais, considerando as dimensões do ambiente, a aplicação, a carga térmica e a necessidade de conservação dos produtos.",
-          "Para empresas que dependem de refrigeração contínua, oferecemos manutenção preventiva programada, que identifica desgastes e falhas antes que provoquem a paralisação do equipamento.",
-          "Conheça também nossos serviços de <a href=\"/camara-fria.html\"><strong>conserto e manutenção de câmara fria</strong></a> e <a href=\"/instalacao-de-camara-fria.html\"><strong>projeto e instalação de câmara fria</strong></a>."
+          "Realizamos conserto de <a href=\"/camara-fria.html\">câmaras frias</a> para resfriados e congelados, utilizadas em mercados, açougues, restaurantes e estabelecimentos que precisam conservar alimentos e bebidas.",
+          "Atendemos falta de refrigeração, temperatura instável, evaporador com excesso de gelo, falhas de degelo, vazamento de água, problemas elétricos e compressor que desarma. Também fazemos <a href=\"/instalacao-de-camara-fria.html\">projeto e instalação de câmaras frias</a> comerciais."
         ]
       },
       {
-        "title": "Bar, quadra e festa em Nilópolis: chopeira e bebida gelada no dia de movimento",
+        "title": "Chopeira, cervejeira, freezer e balcão refrigerado",
         "body": [
-          "Em bar e em evento, o problema de refrigeração quase sempre aparece no pior momento: quando o movimento é maior, a chopeira passa a tirar espuma, a cervejeira não dá conta da reposição e falta gelo.",
-          "Antes de um dia de muito movimento, vale conferir:"
-        ],
-        "list": [
-          "A chopeira: temperatura, pressão do gás e assepsia da linha, que evitam espuma e chopp quente.",
-          "A cervejeira e o expositor: vedação da porta e condensador limpo, para aguentar a reposição constante.",
-          "A máquina de gelo, se o estabelecimento depende dela.",
-          "A câmara fria ou o freezer onde fica o estoque de bebida."
-        ],
-        "after": [
-          "Fazemos instalação, manutenção e <a href=\"/assepsia-de-chopeira.html\">assepsia de chopeira</a>, conserto de cervejeira e manutenção preventiva programada para bares e estabelecimentos que trabalham com bebida. Para evento, o ideal é combinar a revisão com antecedência."
+          "Fazemos instalação, conserto e manutenção de <a href=\"/chopeiras.html\">chopeiras comerciais</a>, incluindo assepsia das linhas. Atendemos <a href=\"/cervejeira.html\">cervejeiras</a>, expositores, freezers horizontais e verticais, <a href=\"/geladeira-comercial.html\">geladeiras comerciais</a>, <a href=\"/balcao-refrigerado.html\">balcões refrigerados</a> e vitrines.",
+          "O diagnóstico verifica os componentes envolvidos no funcionamento do equipamento e orienta o serviço necessário."
         ]
       },
       {
-        "title": "Conserto e manutenção de chopeira em Nilópolis",
+        "title": "Bairros atendidos em Nilópolis",
         "body": [
-          "Bares, restaurantes, cervejarias e estabelecimentos que trabalham com chopp precisam manter suas chopeiras em boas condições de funcionamento para garantir a temperatura adequada e a qualidade da bebida.",
-          "A Santos Refrigeração realiza instalação, conserto e manutenção de chopeiras em Nilópolis, incluindo equipamentos comerciais utilizados em bares, restaurantes e operações de eventos.",
-          "Nossos serviços incluem:"
-        ],
-        "list": [
-          "Instalação de chopeiras comerciais.",
-          "Manutenção preventiva e corretiva.",
-          "Diagnóstico de falhas no sistema de refrigeração.",
-          "Avaliação do sistema de circulação e resfriamento.",
-          "Assepsia e sanitização das linhas de chopp.",
-          "Manutenção de componentes e sistemas de refrigeração."
+          "Atendemos Centro, Olinda, Cabral, Cabuís, Frigorífico, Manoel Reis, Nossa Senhora de Fátima, Novo Horizonte, Paiol de Pólvora e Santos Dumont, além de outras localidades mediante agendamento."
         ],
         "after": [
-          "Também trabalhamos com manutenção programada e <a href=\"/assepsia-de-chopeira.html\">contratos de assepsia de chopeiras</a>, conforme a necessidade de cada estabelecimento.",
-          "Conheça nossa página de <a href=\"/chopeiras.html\"><strong>assistência técnica de chopeiras</strong></a>."
-        ]
-      },
-      {
-        "title": "Conserto de cervejeira e expositor de bebidas em Nilópolis",
-        "body": [
-          "Cervejeiras e expositores de bebidas são utilizados em bares, restaurantes, mercados, lojas de conveniência e estabelecimentos comerciais que precisam manter produtos refrigerados e prontos para consumo.",
-          "Quando o equipamento deixa de atingir a temperatura adequada, apresenta formação excessiva de gelo ou funciona sem interrupção, pode existir uma falha no sistema de refrigeração.",
-          "Realizamos diagnóstico, conserto e manutenção de <a href=\"/cervejeira.html\">cervejeiras</a> e <a href=\"/expositor-de-bebidas.html\">expositores comerciais</a>, avaliando componentes como:"
-        ],
-        "list": [
-          "Compressor e sistema de refrigeração.",
-          "Condensador e evaporador.",
-          "Ventiladores e circulação de ar.",
-          "Controladores e sensores de temperatura.",
-          "Sistema de degelo.",
-          "Vedação e borrachas das portas."
-        ],
-        "after": [
-          "O objetivo é identificar a origem do problema e apresentar a solução técnica adequada para recuperar o funcionamento do equipamento."
-        ]
-      },
-      {
-        "title": "Manutenção de balcão refrigerado e vitrine refrigerada em Nilópolis",
-        "body": [
-          "Balcões refrigerados, vitrines expositoras e balcões de atendimento são utilizados em açougues, padarias, supermercados, restaurantes, peixarias e lojas de alimentos.",
-          "Esses equipamentos precisam manter temperaturas adequadas para conservar os produtos expostos durante o funcionamento do estabelecimento.",
-          "A Santos Refrigeração realiza <a href=\"/balcao-refrigerado.html\">conserto e manutenção de balcões refrigerados</a> em Nilópolis, incluindo:"
-        ],
-        "list": [
-          "Balcão refrigerado para açougue.",
-          "Balcão expositor de frios.",
-          "Balcão refrigerado para pescado.",
-          "Vitrines refrigeradas para padarias e confeitarias.",
-          "Balcões de saladas e alimentos.",
-          "Expositores refrigerados comerciais."
-        ],
-        "after": [
-          "Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, acumulam água, formam gelo excessivo ou apresentam falhas no sistema de refrigeração.",
-          "A avaliação técnica permite identificar se o problema está relacionado ao compressor, condensador, evaporador, ventilação, controle de temperatura ou outros componentes."
-        ]
-      },
-      {
-        "title": "Conserto de freezer e geladeira comercial em Nilópolis",
-        "body": [
-          "Freezers e geladeiras comerciais são essenciais para a conservação de alimentos e bebidas em estabelecimentos que dependem de refrigeração constante.",
-          "Realizamos manutenção e conserto de <a href=\"/conserto-de-freezer-comercial.html\">freezer comercial</a> horizontal e vertical, conservadores de sorvete, freezers de armazenamento e <a href=\"/geladeira-comercial.html\">geladeiras</a> utilizadas em cozinhas profissionais e áreas comerciais.",
-          "Entre os problemas atendidos estão:"
-        ],
-        "list": [
-          "Freezer que não congela.",
-          "Geladeira comercial que não refrigera.",
-          "Equipamento com temperatura irregular.",
-          "Compressor que não parte ou não desliga.",
-          "Excesso de gelo no evaporador.",
-          "Falhas elétricas e de controle.",
-          "Problemas de ventilação e circulação de ar."
-        ],
-        "after": [
-          "O diagnóstico é realizado no local, com avaliação dos componentes e apresentação do orçamento antes da execução."
-        ]
-      },
-      {
-        "title": "Como funciona o atendimento técnico da Santos Refrigeração em Nilópolis?",
-        "body": [
-          "Nosso atendimento é organizado para que o cliente saiba como funciona o serviço antes de autorizar qualquer intervenção."
-        ],
-        "steps": [
-          "Primeiro contato: você informa pelo WhatsApp ou telefone qual equipamento apresenta problema, descreve os sintomas e indica o bairro de Nilópolis onde está localizado.",
-          "Avaliação inicial: nossa equipe realiza uma triagem para entender a situação e verificar a necessidade de visita técnica.",
-          "Agendamento: combinamos o dia e o horário do atendimento, considerando a localização e a disponibilidade da equipe.",
-          "Diagnóstico técnico: o técnico avalia o equipamento e realiza as medições necessárias para identificar a origem do defeito.",
-          "Orçamento e aprovação: apresentamos o diagnóstico e o preço fechado do serviço. A execução somente acontece após sua aprovação.",
-          "Execução do serviço: com o orçamento aprovado, realizamos o serviço de manutenção, conserto ou instalação, conforme a necessidade identificada."
-        ]
-      },
-      {
-        "title": "Bairros de Nilópolis atendidos pela Santos Refrigeração",
-        "body": [
-          "A Santos Refrigeração atende estabelecimentos comerciais em diferentes regiões de Nilópolis, sempre no endereço do cliente e com visita agendada.",
-          "Entre os bairros atendidos estão:"
-        ],
-        "list": [
-          "Centro",
-          "Olinda",
-          "Cabral",
-          "Cabuís",
-          "Frigorífico",
-          "Manoel Reis",
-          "Nossa Senhora de Fátima",
-          "Novo Horizonte",
-          "Paiol de Pólvora",
-          "Santos Dumont"
-        ],
-        "after": [
-          "Também atendemos <a href=\"/refrigeracao-comercial-niteroi.html\">Niterói</a>, <a href=\"/refrigeracao-comercial-sao-goncalo.html\">São Gonçalo</a>, <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a> e <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a>, além de toda a cidade do Rio, mediante agendamento."
-        ]
-      },
-      {
-        "title": "Por que contratar a Santos Refrigeração?",
-        "body": [
-          "A escolha de uma assistência técnica especializada é importante para evitar substituições desnecessárias e intervenções que não resolvem a causa do problema.",
-          "Na Santos Refrigeração, o atendimento é orientado pelo diagnóstico técnico e pela transparência na execução.",
-          "<strong>Nossos diferenciais:</strong>"
-        ],
-        "list": [
-          "Atendimento técnico em Nilópolis e Grande Rio.",
-          "Experiência em refrigeração comercial e industrial.",
-          "Conserto, instalação e manutenção preventiva e corretiva.",
-          "Diagnóstico com medições técnicas.",
-          "Preço fechado antes da execução.",
-          "Serviço realizado somente após aprovação do orçamento.",
-          "Atendimento a diferentes equipamentos e sistemas de refrigeração.",
-          "Empresa especializada em serviços técnicos, sem venda de equipamentos ou peças avulsas."
-        ],
-        "after": [
-          "Nossa <a href=\"/refrigeracao-cascadura.html\">oficina está localizada em Cascadura</a>, no Rio de Janeiro, e os atendimentos em Nilópolis são realizados diretamente no endereço do cliente, mediante agendamento."
+          "Também atendemos a cidade vizinha de <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a>, além de toda a cidade do Rio de Janeiro."
         ]
       }
     ],
@@ -5343,86 +4576,47 @@
         "Freezer horizontal e vertical, conservador de sorvete e de gelo."
       ]
     ],
-    "servicesListTitle": "Nosso atendimento técnico em Nilópolis contempla",
+    "servicesListTitle": "Nossos serviços em Nilópolis",
     "services": [
-      "Diagnóstico de falhas em sistemas de refrigeração comercial",
-      "Conserto de equipamentos que não atingem a temperatura adequada",
-      "Manutenção preventiva e corretiva",
-      "Instalação de equipamentos e sistemas de refrigeração",
-      "Avaliação de compressores, condensadores, evaporadores e componentes elétricos",
-      "Limpeza técnica e manutenção de sistemas de troca térmica",
-      "Contratos de manutenção preventiva para estabelecimentos comerciais"
+      "Instalação, conserto e manutenção de chopeiras",
+      "Assepsia e sanitização de linhas de chopp",
+      "Manutenção de cervejeiras e expositores de bebidas",
+      "Conserto de freezers e geladeiras comerciais",
+      "Manutenção de balcões refrigerados",
+      "Conserto e manutenção de câmaras frias",
+      "Manutenção preventiva programada"
     ],
     "ctaTitle": "Precisa de assistência técnica em refrigeração comercial em Nilópolis?",
     "ctaBody": [
-      "Se sua câmara fria parou, a chopeira não está refrigerando, a cervejeira não atinge a temperatura ou seu balcão refrigerado apresenta problemas, fale com a gente.",
-      "A Santos Refrigeração realiza conserto, manutenção preventiva e corretiva e instalação de equipamentos de refrigeração comercial em Nilópolis. Informe qual equipamento precisa de atendimento e solicite seu orçamento.",
-      "<strong>Diagnóstico técnico, transparência e preço fechado antes de começar.</strong>"
+      "Informe o equipamento, os sintomas e o bairro pelo WhatsApp ou pelo telefone (21) 96782-6279.",
+      "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em NILÓPOLIS. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em Nilópolis",
-    "emergency": "Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade.",
+    "faqTitle": "Perguntas frequentes — refrigeração comercial em Nilópolis",
     "faq": [
       [
         "A Santos Refrigeração atende Nilópolis?",
-        "Sim. A Santos Refrigeração realiza assistência técnica em refrigeração comercial em Nilópolis, com atendimento no endereço do cliente. Atendemos Centro, Olinda, Cabral, Cabuís, Frigorífico, Manoel Reis, Nossa Senhora de Fátima, Novo Horizonte, Paiol de Pólvora e Santos Dumont e outras regiões da cidade."
+        "Sim. Fazemos atendimento técnico no endereço do cliente em Nilópolis, incluindo Centro, Olinda, Cabral, Cabuís, Paiol de Pólvora e outros bairros."
       ],
       [
-        "Vocês fazem conserto de câmara fria em Nilópolis?",
-        "Sim. Realizamos conserto e manutenção de câmaras frias de resfriamento e congelamento em Nilópolis. Atendemos equipamentos que não gelam, apresentam oscilação de temperatura, formação de gelo, vazamentos de água e falhas no sistema de refrigeração."
+        "Vocês fazem manutenção de chopeira para bares?",
+        "Sim. Realizamos instalação, conserto, manutenção preventiva e corretiva e assepsia de chopeiras comerciais."
       ],
       [
-        "Vocês fazem revisão de chopeira antes de evento em Nilópolis?",
-        "Sim. Fazemos manutenção, regulagem e assepsia de chopeira. Para evento, combine a visita com antecedência para o equipamento estar revisado antes do dia."
+        "É possível fazer revisão antes de um evento?",
+        "Sim. Entre em contato para verificar a disponibilidade de agendamento e avaliar os equipamentos que precisam de revisão."
       ],
       [
-        "Por que a chopeira tira muita espuma?",
-        "As causas mais comuns são chopp acima da temperatura, pressão do gás errada e linha sem assepsia. O técnico confere cada ponto e regula o equipamento."
+        "Vocês consertam máquina de gelo e freezer?",
+        "A Santos Refrigeração atende diferentes equipamentos comerciais, incluindo máquinas de gelo, freezers, cervejeiras, expositores e câmaras frias. Informe o modelo e o defeito para confirmar o atendimento."
       ],
       [
-        "Vocês fazem manutenção de chopeira em Nilópolis?",
-        "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em Nilópolis, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
-      ],
-      [
-        "Vocês consertam freezer e geladeira comercial em Nilópolis?",
-        "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
-      ],
-      [
-        "Vocês consertam balcão refrigerado e expositor de bebidas em Nilópolis?",
-        "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
-      ],
-      [
-        "Vocês fazem conserto de cervejeira em Nilópolis?",
-        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em Nilópolis, no endereço do estabelecimento, com preço fechado antes da execução."
-      ],
-      [
-        "Quanto custa o conserto de refrigeração comercial em Nilópolis?",
-        "O preço depende do equipamento, do defeito identificado, dos componentes envolvidos e do serviço necessário. O técnico realiza a avaliação, apresenta o diagnóstico e informa o preço fechado antes de executar qualquer serviço. Nenhum reparo é feito sem aprovação."
-      ],
-      [
-        "Em quanto tempo vocês atendem em Nilópolis?",
-        "O atendimento é realizado mediante agendamento. No primeiro contato, verificamos o tipo de equipamento, a localização e a disponibilidade para combinar o dia e o horário da visita."
-      ],
-      [
-        "A Santos Refrigeração atende emergências de câmara fria?",
-        "Sim. Para câmaras frias e sistemas de refrigeração que não podem ficar parados, avaliamos a possibilidade de atendimento fora do horário comercial. Entre em contato pelo telefone ou WhatsApp para verificar a disponibilidade."
-      ],
-      [
-        "Vocês fazem projeto e instalação de câmara fria em Nilópolis?",
-        "Sim. Realizamos projetos e instalação de câmaras frias comerciais, considerando dimensões, aplicação, carga térmica, conservação dos produtos e características do estabelecimento."
-      ],
-      [
-        "A Santos Refrigeração vende equipamentos ou peças?",
-        "Não. A Santos Refrigeração trabalha exclusivamente com serviços técnicos de instalação, manutenção e conserto de equipamentos de refrigeração comercial e industrial. Não vendemos equipamentos nem peças avulsas."
-      ],
-      [
-        "Vocês atendem outras cidades do Grande Rio?",
-        "Sim. Além de Nilópolis, atendemos toda a cidade do Rio de Janeiro, Niterói, São Gonçalo, Duque de Caxias, Nova Iguaçu, São João de Meriti, Nilópolis e outras localidades do Grande Rio, mediante agendamento."
+        "O orçamento é informado antes do serviço?",
+        "Sim. O técnico apresenta o diagnóstico e o preço fechado antes da execução. O serviço só começa após a aprovação."
       ]
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em Nilópolis",
     "cidade": "Nilópolis",
     "servicosCidade": [
       [
