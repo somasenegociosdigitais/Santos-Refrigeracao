@@ -17,6 +17,15 @@ const zap = wa(d.waMessage);
 
 const jsonld = [
   { '@context': 'https://schema.org', ...EMPRESA_SCHEMA },
+  d.cidade ? {
+    '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#service',
+    name: 'Refrigeração comercial em ' + d.cidade, serviceType: 'Assistência técnica em refrigeração comercial',
+    provider: { '@id': EMPRESA_SCHEMA['@id'] },
+    areaServed: { '@type': 'City', name: d.cidade, containedInPlace: { '@type': 'State', name: 'Rio de Janeiro' } },
+    description: d.metaDescription, url,
+    hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Serviços de refrigeração comercial em ' + d.cidade,
+      itemListElement: d.servicosCidade.map(([nome, link]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: nome + ' em ' + d.cidade, url: NEGOCIO.site + link, areaServed: { '@type': 'City', name: d.cidade } } })) },
+  } :
   { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#service', name: d.title, serviceType: d.title, provider: { '@id': EMPRESA_SCHEMA['@id'] }, areaServed: 'Rio de Janeiro e Grande Rio', description: d.metaDescription, url },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Início', item: NEGOCIO.site + '/' },
@@ -39,6 +48,12 @@ const estiloElo = 'color:var(--color-primary);font-weight:700';
 const elos = ['Conhe\u00e7a tamb\u00e9m os <a href="/" style="' + estiloElo + '">outros servi\u00e7os de refrigera\u00e7\u00e3o comercial da Santos Refrigera\u00e7\u00e3o</a>'];
 if (d.slug !== 'refrigeracao-cascadura') elos.push('a nossa <a href="/refrigeracao-cascadura.html" style="' + estiloElo + '">oficina de refrigera\u00e7\u00e3o em Cascadura</a>');
 if (d.slug !== 'tecnico-refrigeracao-comercial') elos.push('a <a href="/tecnico-refrigeracao-comercial.html" style="' + estiloElo + '">assist\u00eancia t\u00e9cnica em refrigera\u00e7\u00e3o comercial</a>');
+// Paginas de servico apontam para as paginas de cidade com ancora servico + cidade
+// (ex.: "camara fria em Niteroi"), e as de cidade apontam de volta para os servicos.
+const CIDADES = [['Niter\u00f3i','refrigeracao-comercial-niteroi'],['S\u00e3o Gon\u00e7alo','refrigeracao-comercial-sao-goncalo'],['Duque de Caxias','refrigeracao-comercial-duque-de-caxias'],['Nova Igua\u00e7u','refrigeracao-comercial-nova-iguacu'],['S\u00e3o Jo\u00e3o de Meriti','refrigeracao-comercial-sao-joao-de-meriti'],['Nil\u00f3polis','refrigeracao-comercial-nilopolis']];
+const TERMO_SERVICO = { 'camara-fria': 'c\u00e2mara fria', 'instalacao-de-camara-fria': 'instala\u00e7\u00e3o de c\u00e2mara fria', 'balcao-refrigerado': 'balc\u00e3o refrigerado', 'chopeiras': 'chopeira', 'assepsia-de-chopeira': 'assepsia de chopeira', 'cervejeira': 'cervejeira', 'expositor-de-bebidas': 'expositor de bebidas', 'conserto-de-freezer-comercial': 'freezer comercial', 'geladeira-comercial': 'geladeira comercial', 'maquina-de-gelo': 'm\u00e1quina de gelo' };
+const termoCidade = TERMO_SERVICO[d.slug];
+const paragrafoCidades = termoCidade ? 'Atendimento de ' + termoCidade + ' tamb\u00e9m no Grande Rio: ' + CIDADES.map(([c, sl], i) => (i === CIDADES.length - 1 ? 'e ' : '') + '<a href="/' + sl + '.html" style="' + estiloElo + '">' + termoCidade + ' em ' + c + '</a>').join(', ').replace(', e ', ' e ') + '.' : '';
 const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', ') + ' e ' + elos[elos.length - 1]) + ', no Rio e Grande Rio.';
 ---
 <Base titulo={d.metaTitle} descricao={d.metaDescription} caminho={caminho} jsonld={jsonld} zapHref={zap}>
@@ -76,6 +91,7 @@ const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', '
 <h2 style="font-size:var(--fs-h2);margin:0;text-wrap:balance"><Destaque texto={d.servicesTitle} termo={d.highlight} cor={accent} /></h2>
 {d.intro.map((p) => (<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)" set:html={p}></p>))}
 <p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)" set:html={paragrafoElos}></p>
+{paragrafoCidades && (<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)" set:html={paragrafoCidades}></p>)}
 </div>
 <div style="background:var(--surface-card);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:16px">
 <h3 style="font-size:var(--fs-h4);margin:0"><Destaque texto={d.servicesListTitle} termo={d.highlight} cor={accent} /></h3>

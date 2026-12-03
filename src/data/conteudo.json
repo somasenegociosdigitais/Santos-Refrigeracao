@@ -3676,16 +3676,51 @@
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em Niterói"
+    "emergencyTitle": "Câmara fria parada em Niterói",
+    "cidade": "Niterói",
+    "servicosCidade": [
+      [
+        "Conserto e manutenção de câmara fria",
+        "/camara-fria.html"
+      ],
+      [
+        "Projeto e instalação de câmara fria",
+        "/instalacao-de-camara-fria.html"
+      ],
+      [
+        "Conserto de balcão refrigerado e vitrine",
+        "/balcao-refrigerado.html"
+      ],
+      [
+        "Manutenção e assepsia de chopeira",
+        "/chopeiras.html"
+      ],
+      [
+        "Conserto de cervejeira",
+        "/cervejeira.html"
+      ],
+      [
+        "Conserto de expositor de bebidas",
+        "/expositor-de-bebidas.html"
+      ],
+      [
+        "Conserto de freezer comercial",
+        "/conserto-de-freezer-comercial.html"
+      ],
+      [
+        "Conserto de geladeira comercial",
+        "/geladeira-comercial.html"
+      ]
+    ]
   },
   "refrigeracao-comercial-sao-goncalo": {
     "slug": "refrigeracao-comercial-sao-goncalo",
     "title": "Refrigeração em São Gonçalo",
     "icon": "map-pin",
     "eyebrow": "São Gonçalo · Grande Rio",
-    "metaTitle": "Refrigeração Comercial em São Gonçalo | Santos Refrigeração",
+    "metaTitle": "Câmara Fria e Refrigeração Comercial em São Gonçalo",
     "metaDescription": "Refrigeração comercial em São Gonçalo: conserto e manutenção de câmara fria, balcão de açougue, freezer e chopeira. Diagnóstico e preço fechado.",
-    "heroTitle": "Refrigeração comercial em São Gonçalo: assistência técnica, conserto e manutenção",
+    "heroTitle": "Refrigeração comercial em São Gonçalo: câmara fria, balcão refrigerado, chopeira e freezer",
     "highlight": "São Gonçalo",
     "heroLead": "A <strong>Santos Refrigeração</strong> atende São Gonçalo no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em mercados, açougues, padarias, bares, restaurantes, distribuidoras e estabelecimentos comerciais.",
     "servicesTitle": "Assistência técnica em refrigeração comercial em São Gonçalo",
@@ -3954,12 +3989,16 @@
         "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em São Gonçalo, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
       ],
       [
-        "Vocês consertam freezer e geladeira comercial?",
+        "Vocês consertam freezer e geladeira comercial em São Gonçalo?",
         "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
       ],
       [
-        "Vocês atendem balcão refrigerado e expositor de bebidas?",
+        "Vocês consertam balcão refrigerado e expositor de bebidas em São Gonçalo?",
         "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
+      ],
+      [
+        "Vocês fazem conserto de cervejeira em São Gonçalo?",
+        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em São Gonçalo, no endereço do estabelecimento, com preço fechado antes da execução."
       ],
       [
         "Quanto custa o conserto de refrigeração comercial em São Gonçalo?",
@@ -3988,16 +4027,51 @@
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em São Gonçalo"
+    "emergencyTitle": "Câmara fria parada em São Gonçalo",
+    "cidade": "São Gonçalo",
+    "servicosCidade": [
+      [
+        "Conserto e manutenção de câmara fria",
+        "/camara-fria.html"
+      ],
+      [
+        "Projeto e instalação de câmara fria",
+        "/instalacao-de-camara-fria.html"
+      ],
+      [
+        "Conserto de balcão refrigerado e vitrine",
+        "/balcao-refrigerado.html"
+      ],
+      [
+        "Manutenção e assepsia de chopeira",
+        "/chopeiras.html"
+      ],
+      [
+        "Conserto de cervejeira",
+        "/cervejeira.html"
+      ],
+      [
+        "Conserto de expositor de bebidas",
+        "/expositor-de-bebidas.html"
+      ],
+      [
+        "Conserto de freezer comercial",
+        "/conserto-de-freezer-comercial.html"
+      ],
+      [
+        "Conserto de geladeira comercial",
+        "/geladeira-comercial.html"
+      ]
+    ]
   },
   "refrigeracao-comercial-duque-de-caxias": {
     "slug": "refrigeracao-comercial-duque-de-caxias",
     "title": "Refrigeração em Duque de Caxias",
     "icon": "map-pin",
     "eyebrow": "Duque de Caxias · Grande Rio",
-    "metaTitle": "Refrigeração Comercial em Duque de Caxias | Câmara Fria",
+    "metaTitle": "Câmara Fria e Refrigeração Comercial em Duque de Caxias",
     "metaDescription": "Refrigeração comercial em Duque de Caxias: câmara fria para estoque, distribuidora e atacado, chopeira, balcão e freezer. Preço fechado antes.",
-    "heroTitle": "Refrigeração comercial em Duque de Caxias: assistência técnica, conserto e manutenção",
+    "heroTitle": "Refrigeração comercial em Duque de Caxias: câmara fria, balcão refrigerado, chopeira e freezer",
     "highlight": "Duque de Caxias",
     "heroLead": "A <strong>Santos Refrigeração</strong> atende Duque de Caxias no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em distribuidoras, atacados, mercados, indústrias de alimentos, bares, restaurantes e estabelecimentos comerciais.",
     "servicesTitle": "Assistência técnica em refrigeração comercial em Duque de Caxias",
@@ -4264,12 +4338,16 @@
         "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em Duque de Caxias, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
       ],
       [
-        "Vocês consertam freezer e geladeira comercial?",
+        "Vocês consertam freezer e geladeira comercial em Duque de Caxias?",
         "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
       ],
       [
-        "Vocês atendem balcão refrigerado e expositor de bebidas?",
+        "Vocês consertam balcão refrigerado e expositor de bebidas em Duque de Caxias?",
         "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
+      ],
+      [
+        "Vocês fazem conserto de cervejeira em Duque de Caxias?",
+        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em Duque de Caxias, no endereço do estabelecimento, com preço fechado antes da execução."
       ],
       [
         "Quanto custa o conserto de refrigeração comercial em Duque de Caxias?",
@@ -4298,16 +4376,51 @@
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em Duque de Caxias"
+    "emergencyTitle": "Câmara fria parada em Duque de Caxias",
+    "cidade": "Duque de Caxias",
+    "servicosCidade": [
+      [
+        "Conserto e manutenção de câmara fria",
+        "/camara-fria.html"
+      ],
+      [
+        "Projeto e instalação de câmara fria",
+        "/instalacao-de-camara-fria.html"
+      ],
+      [
+        "Conserto de balcão refrigerado e vitrine",
+        "/balcao-refrigerado.html"
+      ],
+      [
+        "Manutenção e assepsia de chopeira",
+        "/chopeiras.html"
+      ],
+      [
+        "Conserto de cervejeira",
+        "/cervejeira.html"
+      ],
+      [
+        "Conserto de expositor de bebidas",
+        "/expositor-de-bebidas.html"
+      ],
+      [
+        "Conserto de freezer comercial",
+        "/conserto-de-freezer-comercial.html"
+      ],
+      [
+        "Conserto de geladeira comercial",
+        "/geladeira-comercial.html"
+      ]
+    ]
   },
   "refrigeracao-comercial-nova-iguacu": {
     "slug": "refrigeracao-comercial-nova-iguacu",
     "title": "Refrigeração em Nova Iguaçu",
     "icon": "map-pin",
     "eyebrow": "Nova Iguaçu · Grande Rio",
-    "metaTitle": "Refrigeração Comercial em Nova Iguaçu | Santos Refrigeração",
+    "metaTitle": "Câmara Fria e Refrigeração Comercial em Nova Iguaçu",
     "metaDescription": "Refrigeração comercial em Nova Iguaçu: conserto e manutenção de câmara fria, chopeira, balcão refrigerado e freezer. Diagnóstico e preço fechado.",
-    "heroTitle": "Refrigeração comercial em Nova Iguaçu: assistência técnica, conserto e manutenção",
+    "heroTitle": "Refrigeração comercial em Nova Iguaçu: câmara fria, balcão refrigerado, chopeira e freezer",
     "highlight": "Nova Iguaçu",
     "heroLead": "A <strong>Santos Refrigeração</strong> atende Nova Iguaçu no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em mercados, açougues, padarias, bares, restaurantes, distribuidoras e estabelecimentos comerciais.",
     "servicesTitle": "Assistência técnica em refrigeração comercial em Nova Iguaçu",
@@ -4575,12 +4688,16 @@
         "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em Nova Iguaçu, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
       ],
       [
-        "Vocês consertam freezer e geladeira comercial?",
+        "Vocês consertam freezer e geladeira comercial em Nova Iguaçu?",
         "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
       ],
       [
-        "Vocês atendem balcão refrigerado e expositor de bebidas?",
+        "Vocês consertam balcão refrigerado e expositor de bebidas em Nova Iguaçu?",
         "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
+      ],
+      [
+        "Vocês fazem conserto de cervejeira em Nova Iguaçu?",
+        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em Nova Iguaçu, no endereço do estabelecimento, com preço fechado antes da execução."
       ],
       [
         "Quanto custa o conserto de refrigeração comercial em Nova Iguaçu?",
@@ -4609,16 +4726,51 @@
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em Nova Iguaçu"
+    "emergencyTitle": "Câmara fria parada em Nova Iguaçu",
+    "cidade": "Nova Iguaçu",
+    "servicosCidade": [
+      [
+        "Conserto e manutenção de câmara fria",
+        "/camara-fria.html"
+      ],
+      [
+        "Projeto e instalação de câmara fria",
+        "/instalacao-de-camara-fria.html"
+      ],
+      [
+        "Conserto de balcão refrigerado e vitrine",
+        "/balcao-refrigerado.html"
+      ],
+      [
+        "Manutenção e assepsia de chopeira",
+        "/chopeiras.html"
+      ],
+      [
+        "Conserto de cervejeira",
+        "/cervejeira.html"
+      ],
+      [
+        "Conserto de expositor de bebidas",
+        "/expositor-de-bebidas.html"
+      ],
+      [
+        "Conserto de freezer comercial",
+        "/conserto-de-freezer-comercial.html"
+      ],
+      [
+        "Conserto de geladeira comercial",
+        "/geladeira-comercial.html"
+      ]
+    ]
   },
   "refrigeracao-comercial-sao-joao-de-meriti": {
     "slug": "refrigeracao-comercial-sao-joao-de-meriti",
     "title": "Refrigeração em São João de Meriti",
     "icon": "map-pin",
     "eyebrow": "São João de Meriti · Grande Rio",
-    "metaTitle": "Refrigeração Comercial em São João de Meriti | Câmara Fria",
+    "metaTitle": "Câmara Fria e Refrigeração Comercial em São João de Meriti",
     "metaDescription": "Refrigeração comercial em São João de Meriti: conserto e manutenção de câmara fria, balcão, freezer, cervejeira e chopeira. Preço fechado antes.",
-    "heroTitle": "Refrigeração comercial em São João de Meriti: assistência técnica, conserto e manutenção",
+    "heroTitle": "Refrigeração comercial em São João de Meriti: câmara fria, balcão refrigerado, chopeira e freezer",
     "highlight": "São João de Meriti",
     "heroLead": "A <strong>Santos Refrigeração</strong> atende São João de Meriti no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em mercados, açougues, padarias, bares, lanchonetes, restaurantes e estabelecimentos comerciais.",
     "servicesTitle": "Assistência técnica em refrigeração comercial em São João de Meriti",
@@ -4884,12 +5036,16 @@
         "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em São João de Meriti, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
       ],
       [
-        "Vocês consertam freezer e geladeira comercial?",
+        "Vocês consertam freezer e geladeira comercial em São João de Meriti?",
         "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
       ],
       [
-        "Vocês atendem balcão refrigerado e expositor de bebidas?",
+        "Vocês consertam balcão refrigerado e expositor de bebidas em São João de Meriti?",
         "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
+      ],
+      [
+        "Vocês fazem conserto de cervejeira em São João de Meriti?",
+        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em São João de Meriti, no endereço do estabelecimento, com preço fechado antes da execução."
       ],
       [
         "Quanto custa o conserto de refrigeração comercial em São João de Meriti?",
@@ -4918,16 +5074,51 @@
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em São João de Meriti"
+    "emergencyTitle": "Câmara fria parada em São João de Meriti",
+    "cidade": "São João de Meriti",
+    "servicosCidade": [
+      [
+        "Conserto e manutenção de câmara fria",
+        "/camara-fria.html"
+      ],
+      [
+        "Projeto e instalação de câmara fria",
+        "/instalacao-de-camara-fria.html"
+      ],
+      [
+        "Conserto de balcão refrigerado e vitrine",
+        "/balcao-refrigerado.html"
+      ],
+      [
+        "Manutenção e assepsia de chopeira",
+        "/chopeiras.html"
+      ],
+      [
+        "Conserto de cervejeira",
+        "/cervejeira.html"
+      ],
+      [
+        "Conserto de expositor de bebidas",
+        "/expositor-de-bebidas.html"
+      ],
+      [
+        "Conserto de freezer comercial",
+        "/conserto-de-freezer-comercial.html"
+      ],
+      [
+        "Conserto de geladeira comercial",
+        "/geladeira-comercial.html"
+      ]
+    ]
   },
   "refrigeracao-comercial-nilopolis": {
     "slug": "refrigeracao-comercial-nilopolis",
     "title": "Refrigeração em Nilópolis",
     "icon": "map-pin",
     "eyebrow": "Nilópolis · Grande Rio",
-    "metaTitle": "Refrigeração Comercial em Nilópolis | Santos Refrigeração",
+    "metaTitle": "Câmara Fria e Refrigeração Comercial em Nilópolis",
     "metaDescription": "Refrigeração comercial em Nilópolis: conserto e manutenção de chopeira, câmara fria, cervejeira, balcão e freezer. Diagnóstico e preço fechado.",
-    "heroTitle": "Refrigeração comercial em Nilópolis: assistência técnica, conserto e manutenção",
+    "heroTitle": "Refrigeração comercial em Nilópolis: câmara fria, balcão refrigerado, chopeira e freezer",
     "highlight": "Nilópolis",
     "heroLead": "A <strong>Santos Refrigeração</strong> atende Nilópolis no local: conserto, instalação e manutenção preventiva e corretiva de câmara fria, chopeira, cervejeira, freezer comercial, expositor de bebidas, balcão refrigerado e outros equipamentos, em bares, restaurantes, mercados, açougues, padarias, quadras e estabelecimentos comerciais.",
     "servicesTitle": "Assistência técnica em refrigeração comercial em Nilópolis",
@@ -5193,12 +5384,16 @@
         "Sim. Realizamos instalação, manutenção, conserto e assepsia de chopeiras comerciais em Nilópolis, atendendo bares, restaurantes e estabelecimentos que trabalham com chopp."
       ],
       [
-        "Vocês consertam freezer e geladeira comercial?",
+        "Vocês consertam freezer e geladeira comercial em Nilópolis?",
         "Sim. Realizamos diagnóstico, conserto e manutenção de freezers horizontais e verticais, geladeiras comerciais, conservadores de sorvete e outros equipamentos utilizados em estabelecimentos comerciais."
       ],
       [
-        "Vocês atendem balcão refrigerado e expositor de bebidas?",
+        "Vocês consertam balcão refrigerado e expositor de bebidas em Nilópolis?",
         "Sim. Fazemos manutenção e conserto de balcões refrigerados, vitrines expositoras, balcões de açougue, pescado, frios e saladas, além de cervejeiras e expositores de bebidas."
+      ],
+      [
+        "Vocês fazem conserto de cervejeira em Nilópolis?",
+        "Sim. Fazemos diagnóstico, conserto e manutenção de cervejeira vertical, horizontal, de encosto e expositor de bebidas em Nilópolis, no endereço do estabelecimento, com preço fechado antes da execução."
       ],
       [
         "Quanto custa o conserto de refrigeração comercial em Nilópolis?",
@@ -5227,6 +5422,41 @@
     ],
     "gallery": [],
     "visitaSemCusto": false,
-    "emergencyTitle": "Câmara fria parada em Nilópolis"
+    "emergencyTitle": "Câmara fria parada em Nilópolis",
+    "cidade": "Nilópolis",
+    "servicosCidade": [
+      [
+        "Conserto e manutenção de câmara fria",
+        "/camara-fria.html"
+      ],
+      [
+        "Projeto e instalação de câmara fria",
+        "/instalacao-de-camara-fria.html"
+      ],
+      [
+        "Conserto de balcão refrigerado e vitrine",
+        "/balcao-refrigerado.html"
+      ],
+      [
+        "Manutenção e assepsia de chopeira",
+        "/chopeiras.html"
+      ],
+      [
+        "Conserto de cervejeira",
+        "/cervejeira.html"
+      ],
+      [
+        "Conserto de expositor de bebidas",
+        "/expositor-de-bebidas.html"
+      ],
+      [
+        "Conserto de freezer comercial",
+        "/conserto-de-freezer-comercial.html"
+      ],
+      [
+        "Conserto de geladeira comercial",
+        "/geladeira-comercial.html"
+      ]
+    ]
   }
 }
