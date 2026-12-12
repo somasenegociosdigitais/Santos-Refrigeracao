@@ -1,4 +1,195 @@
 {
+  "camara-fria-para-bebidas": {
+    "slug": "camara-fria-para-bebidas",
+    "title": "Câmara fria para bebidas: temperatura, tamanho e preço",
+    "metaTitle": "Câmara fria para bebidas: temperatura, tamanho e preço",
+    "metaDescription": "Câmara fria para bebidas e cerveja: temperatura de trabalho, como calcular o tamanho, porta de vidro e o que define o preço. Projeto e instalação no RJ.",
+    "category": "Câmara fria",
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "readMin": 7,
+    "cover": "/assets/trab-cfi-1.webp",
+    "coverAlt": "Porta de câmara fria fechada, vista de fora",
+    "excerpt": "Câmara para bebidas é uma câmara de resfriados. Veja a temperatura de trabalho, como calcular o tamanho pelo estoque, quando usar porta de vidro e o que define o preço.",
+    "lead": "Bar, distribuidora, adega e conveniência chegam ao mesmo ponto quando o movimento cresce: as cervejeiras não dão conta, a bebida sai quente no pico e o estoque do fim de semana fica fora da refrigeração. A câmara fria para bebidas resolve isso, mas não se escolhe só pela medida. Temperatura, porta, piso e equipamento mudam o projeto e o preço. Este guia mostra os sete pontos que definem uma câmara para bebidas e cerveja.",
+    "answer": {
+      "title": "O que é uma câmara fria para bebidas?",
+      "text": "Câmara fria para bebidas é uma câmara de resfriados, com temperatura acima de zero, feita para guardar e gelar cerveja, refrigerante, água e outras bebidas em volume. O tamanho sai do estoque e do giro de vendas no pico, e o preço depende do volume, do isolamento, do tipo de porta e do equipamento."
+    },
+    "summaryTitle": "Os 7 pontos que definem uma câmara fria para bebidas",
+    "sections": [
+      {
+        "id": "temperatura",
+        "title": "1. Temperatura de trabalho",
+        "body": [
+          "Bebida é produto resfriado: a câmara trabalha acima de zero, numa faixa definida no projeto conforme o que se quer servir. Para cerveja, o objetivo é entregar a lata ou a garrafa bem gelada sem chegar ao ponto de congelar, porque cerveja congelada estoura a embalagem e se perde.",
+          "Isso faz da câmara de bebidas uma câmara de resfriados, com painel, piso e equipamento diferentes de uma câmara de congelados. A diferença entre os dois tipos está em <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">câmara fria de resfriados ou de congelados</a>."
+        ]
+      },
+      {
+        "id": "tamanho",
+        "title": "2. Tamanho: comece pelo estoque, não pela medida",
+        "body": [
+          "O tamanho não começa em 2x2 ou 3x3. Começa em quantas caixas, fardos ou barris precisam estar gelados no pico, geralmente sexta e sábado, e em quanto entra de mercadoria por vez. Uma distribuidora que recebe carga cheia precisa de área de piso e altura para os fardos; um bar precisa de prateleiras e acesso rápido.",
+          "Na visita técnica, essas respostas viram a medida da câmara e a carga térmica do equipamento."
+        ]
+      },
+      {
+        "id": "giro",
+        "title": "3. Giro de mercadoria e bebida que entra quente",
+        "body": [
+          "Bebida que chega do fornecedor entra quente na câmara. Quanto mais mercadoria entra por dia, mais força o equipamento precisa ter para baixar a temperatura sem deixar esquentar o estoque que já estava gelado.",
+          "É por isso que duas câmaras do mesmo tamanho, uma de bar e outra de distribuidora, podem levar equipamentos diferentes. O cálculo de carga térmica leva em conta o que entra, quanto entra e quantas vezes a porta abre."
+        ]
+      },
+      {
+        "id": "porta",
+        "title": "4. Porta cega ou porta de vidro",
+        "body": [
+          "<strong>Porta cega</strong> é para estoque: isola melhor e é a escolha de distribuidora e depósito.",
+          "<strong>Porta de vidro</strong>, a câmara de exposição, é para o cliente ver e pegar a bebida, como em conveniência e adega. Ela exige porta própria para refrigeração, com vidro duplo ou triplo e aquecimento antiembaçante, e um equipamento dimensionado para as aberturas frequentes.",
+          "Muitos estabelecimentos combinam as duas coisas: estoque no fundo e frente de vidro para a venda."
+        ]
+      },
+      {
+        "id": "piso-local",
+        "title": "5. Piso e local",
+        "body": [
+          "O piso precisa aguentar o peso dos fardos e barris e o movimento do carrinho. O local precisa de espaço e ventilação para a unidade condensadora, que joga o calor para fora: condensadora abafada trabalha mais, gasta mais e dura menos.",
+          "Também é preciso ponto elétrico adequado ao equipamento, monofásico ou trifásico conforme a potência."
+        ]
+      },
+      {
+        "id": "chope",
+        "title": "6. Câmara para barril de chope",
+        "body": [
+          "Em bar e casa de chope, a câmara também guarda os barris. Barril bem resfriado na câmara ajuda a chopeira a trabalhar melhor e reduz a espuma no copo.",
+          "Se a chopeira já está com muita espuma, veja <a href=\"/blog/chopeira-com-muita-espuma.html\">chopeira com muita espuma</a>. Para o equipamento em si, a Santos faz <a href=\"/chopeiras.html\">manutenção de chopeira</a>."
+        ]
+      },
+      {
+        "id": "preco",
+        "title": "7. O que define o preço",
+        "body": [
+          "O preço de uma câmara para bebidas depende do tamanho, da espessura dos painéis, do tipo de porta (cega ou de vidro), do piso, do equipamento e da instalação elétrica. Duas câmaras do mesmo tamanho, uma de estoque e outra de exposição, têm custos diferentes.",
+          "Faixas de referência e o que pesa em cada item estão em <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>. Câmara sob medida só tem preço fechado depois da visita técnica."
+        ]
+      }
+    ],
+    "diagnosis": {
+      "title": "O que levantar antes de pedir o orçamento",
+      "intro": "Com estas respostas em mãos, a visita técnica rende e o orçamento sai certo na primeira vez.",
+      "steps": [
+        "Quantas caixas, fardos ou barris precisam estar gelados no pico.",
+        "Quanto de mercadoria entra por dia ou por semana.",
+        "Se a câmara é só estoque ou também vitrine para o cliente.",
+        "Espaço disponível: largura, comprimento, altura e por onde os painéis entram.",
+        "Onde a unidade condensadora pode ficar: local ventilado e com acesso para manutenção.",
+        "Rede elétrica: monofásica ou trifásica."
+      ],
+      "after": "Na visita, o técnico mede o espaço, calcula a carga térmica e devolve o projeto com o preço fechado."
+    },
+    "midCta": {
+      "after": "porta",
+      "text": "Vai montar uma câmara para bebidas? A Santos faz o projeto, a montagem e a instalação da câmara fria no Rio e Grande Rio.",
+      "button": "Pedir projeto de câmara fria"
+    },
+    "cta": {
+      "title": "Quando falar com a Santos",
+      "body": "Fale quando as cervejeiras não dão mais conta do estoque, quando você vai abrir ou ampliar um bar, adega, conveniência ou distribuidora, quando comprou uma câmara e precisa montar, ou quando a câmara atual não segura a temperatura no pico. A Santos Refrigeração faz o levantamento, a visita técnica, o cálculo de carga térmica, o projeto com orçamento fechado, a montagem dos painéis, a instalação do equipamento e, depois, a manutenção. Não vende câmara pronta nem usada. A visita é sem custo em equipamento comercial, no Rio de Janeiro e no Grande Rio."
+    },
+    "conclusion": {
+      "title": "Resumo",
+      "table": {
+        "intro": "Câmara para bebidas é câmara de resfriados com muita mercadoria entrando e, às vezes, porta aberta para o cliente. Nesta tabela estão os sete pontos e o motivo de cada um.",
+        "head": [
+          "Ponto",
+          "O que vale para bebidas",
+          "Por quê"
+        ],
+        "rows": [
+          [
+            "Temperatura",
+            "Acima de zero, definida no projeto",
+            "Bebida congelada estoura a embalagem"
+          ],
+          [
+            "Tamanho",
+            "Calculado pelo estoque no pico",
+            "Sexta e sábado definem a capacidade"
+          ],
+          [
+            "Giro",
+            "Equipamento calculado pela mercadoria que entra quente",
+            "Bebida nova não pode esquentar o estoque"
+          ],
+          [
+            "Porta",
+            "Cega para estoque, de vidro para exposição",
+            "Porta de vidro pede equipamento para aberturas frequentes"
+          ],
+          [
+            "Piso e local",
+            "Piso para carga e condensadora ventilada",
+            "Peso dos fardos e calor do equipamento"
+          ],
+          [
+            "Chope",
+            "Barris resfriados na câmara",
+            "Ajuda a chopeira e reduz espuma"
+          ],
+          [
+            "Preço",
+            "Fechado depois da visita técnica",
+            "Porta, painel e equipamento mudam o custo"
+          ]
+        ]
+      }
+    },
+    "faq": [
+      [
+        "Câmara fria para bebidas é de resfriados ou de congelados?",
+        "De resfriados. Ela trabalha acima de zero; congelar a bebida estraga a embalagem e o produto."
+      ],
+      [
+        "Vale mais a pena uma câmara ou várias cervejeiras?",
+        "Quando o estoque gelado passa da capacidade de duas ou três cervejeiras, a câmara costuma compensar em espaço, organização e consumo. A visita técnica faz essa conta para o seu caso."
+      ],
+      [
+        "Dá para ter porta de vidro para o cliente pegar a bebida?",
+        "Sim. É a câmara de exposição, com porta própria para refrigeração e equipamento dimensionado para as aberturas."
+      ],
+      [
+        "Qual o tamanho de câmara fria para uma distribuidora de bebidas?",
+        "O tamanho sai do estoque máximo no pico e de quanto entra por carga. A medida em metros é só a área: a altura e o espaço para circulação entram na conta do volume útil."
+      ],
+      [
+        "Vocês fazem a manutenção depois?",
+        "Sim. A Santos faz o conserto e a manutenção de câmara fria em todo o Rio e Grande Rio."
+      ]
+    ],
+    "related": [
+      [
+        "Instalação de câmara fria",
+        "/instalacao-de-camara-fria.html",
+        "wrench",
+        "Projeto, montagem e instalação de câmara fria no tamanho da operação."
+      ],
+      [
+        "Manutenção de câmara fria",
+        "/camara-fria.html",
+        "warehouse",
+        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+      ],
+      [
+        "Cervejeira",
+        "/cervejeira.html",
+        "beer",
+        "Conserto de cervejeira em bar, adega e distribuidora."
+      ]
+    ],
+    "waMessage": "Olá! Li o artigo sobre câmara fria para bebidas no site e quero um orçamento de CÂMARA FRIA PARA BEBIDAS."
+  },
   "chopeira-com-muita-espuma": {
     "slug": "chopeira-com-muita-espuma",
     "title": "Chopeira com muita espuma: causas e como resolver",
@@ -2115,7 +2306,7 @@
     "metaDescription": "Quanto custa uma câmara fria: faixas de preço de referência, diferença entre 2x2 e 3x3, resfriados e congelados, e o que muda o valor do orçamento.",
     "category": "Câmara fria",
     "published": "2026-11-25",
-    "updated": "2026-12-02",
+    "updated": "2026-12-12",
     "readMin": 9,
     "cover": "/assets/trab-cfi-1.webp",
     "coverAlt": "Porta de uma câmara fria de produtos refrigerados vista por fora, com o controlador ao lado",
@@ -2148,8 +2339,9 @@
         },
         "body": [
           "A medida em metros é a área do piso. O que define a capacidade é o volume, e a altura entra na conta: uma câmara de 2x2 com 2,5 m de altura tem 10 m³, e uma de 3x3 com a mesma altura tem 22,5 m³, mais que o dobro.",
+          "Na mesma altura de 2,5 m, a conta fica assim: 2x2 = 10 m³; 2x3 = 15 m³; 3x3 = 22,5 m³; 3x4 = 30 m³; 4x4 = 40 m³. É o volume total, antes de descontar corredor, prateleiras e o espaço que o ar precisa para circular.",
           "O volume útil é menor que o total. Corredor, estrado ou prateleira e o afastamento das paredes e do evaporador, que o ar precisa para circular, ficam fora da conta. Por isso o tamanho se escolhe pelo estoque máximo, e não pelo espaço que sobrou no imóvel.",
-          "No preço, o tamanho pesa pela quantidade de painel e pela potência do equipamento. Mas duas câmaras de 2x3, uma para bebida e outra para carne, não levam o mesmo equipamento. O tamanho é só o começo do <a href=\"/instalacao-de-camara-fria.html\">projeto de câmara fria</a>."
+          "No preço, o tamanho pesa pela quantidade de painel e pela potência do equipamento. Mas duas câmaras de 2x3, uma para <a href=\"/blog/camara-fria-para-bebidas.html\">bebidas</a> e outra para carne, não levam o mesmo equipamento. O tamanho é só o começo do <a href=\"/instalacao-de-camara-fria.html\">projeto de câmara fria</a>."
         ]
       },
       {
