@@ -40,6 +40,7 @@ automotivo.
 - [Instalação de ar condicionado](https://www.santosrefricomercial.com.br/instalacao-ar-condicionado.html): split, cassete e piso-teto, com dimensionamento de BTUs
 - [Manutenção de ar condicionado](https://www.santosrefricomercial.com.br/manutencao-ar-condicionado.html): preventiva e corretiva, comercial e residencial
 - [Higienização de ar condicionado](https://www.santosrefricomercial.com.br/higienizacao-ar-condicionado.html): filtros, serpentina, turbina, bandeja e dreno
+- [PMOC](https://www.santosrefricomercial.com.br/pmoc.html): Plano de Manutenção, Operação e Controle para comércio, escritório e clínica com mais de 60.000 BTUs somados; levantamento, plano com responsável técnico, manutenção no prazo e registros
 - [Tubulação de ar condicionado](https://www.santosrefricomercial.com.br/tubulacao-ar-condicionado.html): cobre aparente ou embutida, com dreno no caimento correto
 
 ## Conteúdo técnico

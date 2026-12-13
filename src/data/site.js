@@ -89,6 +89,7 @@ export const GRADE_HOME = [
     ['Manutenção', '/manutencao-ar-condicionado.html'],
     ['Higienização', '/higienizacao-ar-condicionado.html'],
     ['Tubulação', '/tubulacao-ar-condicionado.html'],
+    ['PMOC', '/pmoc.html'],
   ]],
   ['/assets/icon-p-geladeira.webp', 'Geladeira', 'Conserto e manutenção de geladeira e refrigerador comercial, cervejeira, expositor de bebidas e freezer.', '/geladeira-comercial.html', [
     ['Expositor de bebidas', '/expositor-de-bebidas.html'],

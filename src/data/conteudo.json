@@ -803,7 +803,7 @@
     "servicesTitle": "Ar condicionado: qual serviço você precisa",
     "intro": [
       "Ar condicionado é o equipamento com mais tipos de serviço diferentes, e cada um resolve um problema. Aparelho novo pede instalação com dimensionamento de BTUs e infraestrutura. Aparelho que já roda pede manutenção. Aparelho que gela mas cheira mal pede higienização. Obra em andamento pede a tubulação passada antes do acabamento.",
-      "Atendemos os quatro casos, em comércio e residência, no Rio e Grande Rio — split, multi split, cassete, piso-teto e sistemas de maior porte. Abaixo estão os quatro serviços em detalhe; se não tiver certeza de qual é o seu caso, os sinais de alerta mais adiante ajudam a identificar."
+      "Atendemos os quatro casos, em comércio e residência, no Rio e Grande Rio — split, multi split, cassete, piso-teto e sistemas de maior porte. Abaixo estão os quatro serviços em detalhe; se não tiver certeza de qual é o seu caso, os sinais de alerta mais adiante ajudam a identificar. Para empresas, cuidamos também do <a href=\"/pmoc.html\">PMOC</a>, o plano de manutenção obrigatório por lei."
     ],
     "hubTitle": "Serviços de ar condicionado",
     "hubLinks": [
@@ -2465,7 +2465,7 @@
     "intro": [
       "Limpar o filtro é manutenção de usuário e resolve pouco. A sujeira que causa cheiro e reduz o rendimento fica depois dele: na serpentina da evaporadora, nas pás da turbina, na bandeja de condensado e no dreno. Nossa higienização desmonta o conjunto, lava essas partes com produto específico para alumínio e remove o biofilme que se forma na umidade permanente do equipamento.",
       "O processo inclui isolamento da área com bolsa coletora, retirada e lavagem dos filtros, aplicação de químico na serpentina, limpeza mecânica da turbina, desobstrução do dreno, higienização da bandeja e limpeza da condensadora externa. Ao final medimos temperatura de insuflamento e retorno para confirmar o ganho de rendimento.",
-      "Serpentina obstruída reduz a troca térmica: o aparelho gela menos e o compressor fica mais tempo ligado para chegar à mesma temperatura, o que aparece direto na conta de luz. A higienização periódica é, ao mesmo tempo, questão de qualidade do ar e de consumo. Atendemos unidade isolada e parque de equipamentos com visita programada."
+      "Serpentina obstruída reduz a troca térmica: o aparelho gela menos e o compressor fica mais tempo ligado para chegar à mesma temperatura, o que aparece direto na conta de luz. A higienização periódica é, ao mesmo tempo, questão de qualidade do ar e de consumo. Atendemos unidade isolada e parque de equipamentos com visita programada. Em local de uso coletivo, a higienização periódica faz parte do <a href=\"/pmoc.html\">PMOC</a>."
     ],
     "servicesListTitle": "Nossos serviços",
     "services": [
@@ -2972,7 +2972,7 @@
       "O sintoma mais comum — não está gelando — tem pelo menos seis causas possíveis: carga de gás baixa por vazamento, serpentina obstruída, condensadora suja, capacitor com perda de capacidade, placa eletrônica com defeito ou sensor de temperatura descalibrado. Trocar peça sem medir resolve por alguns dias e o problema volta.",
       "Nosso atendimento começa pela medição: pressão de alta e baixa, superaquecimento, sub-resfriamento, corrente do compressor e temperatura de insuflamento e retorno. Com esses números se sabe onde está a falha, e só então apresentamos o diagnóstico com o preço fechado do reparo.",
       "Na preventiva programada fazemos limpeza de filtros, serpentina e turbina, lavagem da condensadora, verificação da carga de gás, desobstrução do dreno, aperto de conexões elétricas e medição de consumo. É o que evita a parada no pior momento — e no Rio, o pior momento é sempre em janeiro.",
-      "Quem procura técnico de ar condicionado ou assistência técnica de ar condicionado split encontra aqui o mesmo serviço: diagnóstico com medição de pressão e corrente e preço fechado antes de aprovar."
+      "Quem procura técnico de ar condicionado ou assistência técnica de ar condicionado split encontra aqui o mesmo serviço: diagnóstico com medição de pressão e corrente e preço fechado antes de aprovar. Para comércio, escritório e clínica com mais de 60.000 BTUs somados, a manutenção segue o <a href=\"/pmoc.html\">PMOC</a>, que também fazemos."
     ],
     "servicesListTitle": "Nossos serviços",
     "services": [
@@ -4652,5 +4652,154 @@
         "/geladeira-comercial.html"
       ]
     ]
+  },
+  "pmoc": {
+    "slug": "pmoc",
+    "title": "PMOC",
+    "icon": "shield-check",
+    "eyebrow": "PMOC · Plano de Manutenção, Operação e Controle",
+    "metaTitle": "PMOC no Rio de Janeiro: plano de manutenção de ar-condicionado",
+    "metaDescription": "PMOC para lojas, escritórios, clínicas e restaurantes no Rio e Grande Rio: levantamento, plano, manutenção no prazo e registros em dia para a fiscalização.",
+    "heroTitle": "PMOC no Rio de Janeiro: o plano de manutenção do seu ar-condicionado",
+    "highlight": "PMOC",
+    "heroLead": "Se a sua loja, escritório ou clínica tem vários aparelhos de ar-condicionado, é bem provável que você precise de um PMOC, e muita gente só descobre isso quando a fiscalização bate na porta. A Santos Refrigeração cuida de tudo: levanta os aparelhos, monta o plano com responsável técnico e faz as manutenções no prazo, com os registros organizados para quando pedirem.",
+    "heroImageLabel": "PMOC de ar-condicionado — Santos Refrigeração",
+    "servicesTitle": "PMOC sem dor de cabeça",
+    "intro": [
+      "PMOC é o Plano de Manutenção, Operação e Controle dos sistemas de ar-condicionado. Na prática, é o documento que diz o que precisa ser limpo e verificado em cada aparelho, de quanto em quanto tempo e quem responde por isso. A Lei 13.589, de 2018, tornou o plano obrigatório para edifícios de uso público e coletivo, com um objetivo simples: cuidar do ar que as pessoas respiram lá dentro.",
+      "Ter o papel não basta. O PMOC precisa ser seguido: as limpezas e verificações têm que acontecer no prazo, e cada visita fica registrada. É aí que muita empresa se enrola, porque o plano foi feito uma vez e ficou na gaveta. A gente cuida das duas partes: monta o plano e faz a manutenção que ele pede, deixando tudo anotado.",
+      "Atendemos desde a loja com três ou quatro splits até o prédio comercial com dezenas de aparelhos, no Rio de Janeiro, em Niterói, em São Gonçalo e na Baixada. Quem já cuida da manutenção do seu ar-condicionado pode ser o mesmo que cuida do PMOC, e isso simplifica bastante a vida."
+    ],
+    "servicesListTitle": "O que entra no nosso PMOC",
+    "services": [
+      "Visita e levantamento de todos os aparelhos",
+      "Soma da capacidade para saber se o PMOC é obrigatório",
+      "Elaboração do plano com cronograma por aparelho",
+      "Responsável técnico habilitado e documento de responsabilidade técnica",
+      "Limpeza de filtros, serpentina, turbina e bandeja",
+      "Verificação e desobstrução de drenos",
+      "Medição de pressão, corrente e temperatura",
+      "Registro de cada manutenção realizada",
+      "Relatório para deixar no local e mostrar à fiscalização",
+      "Contrato de manutenção programada",
+      "Atendimento fora do expediente quando necessário",
+      "Split, cassete, piso-teto e sistemas maiores"
+    ],
+    "sections": [
+      {
+        "title": "Quem é obrigado a ter PMOC",
+        "body": [
+          "A obrigação vale para locais de uso público ou coletivo cujo sistema de climatização passa de 60.000 BTUs, somando todos os aparelhos. Esse é o ponto que pega muita gente de surpresa: não importa se cada aparelho é pequeno, importa a soma. Uma loja com três splits de 24.000 BTUs, por exemplo, já passa do limite.",
+          "Entram nessa conta lojas, salas comerciais e escritórios, clínicas, consultórios e laboratórios, restaurantes, bares e padarias, academias, escolas e cursos, igrejas, salões de festa e auditórios. Residência não precisa. Na dúvida, a gente soma os aparelhos na visita e diz com clareza se o seu caso exige ou não."
+        ]
+      },
+      {
+        "title": "Como funciona com a Santos",
+        "body": [
+          "<strong>1. Visita e levantamento.</strong> Vamos ao local, anotamos cada aparelho, a capacidade, o ambiente que ele atende e quantas pessoas circulam ali. É com esses dados que o plano é feito.",
+          "<strong>2. O plano.</strong> Montamos o cronograma de manutenção de cada equipamento, de acordo com a legislação, com a assinatura de um responsável técnico habilitado e o documento de responsabilidade técnica.",
+          "<strong>3. A manutenção no prazo.</strong> Fazemos as limpezas e verificações que o plano pede: filtros, serpentina, turbina, bandeja, dreno, medições de pressão e corrente.",
+          "<strong>4. Tudo registrado.</strong> Cada visita gera um registro. O plano e os relatórios ficam disponíveis no local, que é exatamente o que a fiscalização pede para ver."
+        ]
+      },
+      {
+        "title": "Por que vale a pena manter o PMOC em dia",
+        "body": [
+          "O motivo mais lembrado é a multa: a falta do PMOC é infração sanitária, e as penalidades previstas na lei podem chegar a valores bem altos. Mas não é o único.",
+          "Aparelho limpo gela mais rápido, fica menos tempo ligado e gasta menos energia, e isso aparece na conta de luz. Também quebra menos, porque a manutenção pega o problema pequeno antes de ele virar compressor queimado no meio do verão. E o ar fica melhor: menos cheiro de mofo, menos poeira e menos queixa de funcionário e cliente com ar pesado ou alergia."
+        ]
+      },
+      {
+        "title": "PMOC e manutenção: a mesma equipe",
+        "body": [
+          "Muitas empresas contratam alguém para fazer o papel e outro para fazer a manutenção, e no fim ninguém sabe ao certo o que foi feito. Com a Santos, quem monta o plano é quem executa, então o que está no PMOC é o que acontece de verdade.",
+          "Se você ainda não tem contrato de manutenção, veja também a nossa página de <a href=\"/manutencao-ar-condicionado.html\">manutenção de ar condicionado</a>. E se os aparelhos estão com cheiro ou gelando pouco, a <a href=\"/higienizacao-ar-condicionado.html\">higienização de ar condicionado</a> costuma ser o primeiro passo."
+        ]
+      }
+    ],
+    "signsTitle": "Sinais de que o seu PMOC precisa de atenção",
+    "signs": [
+      [
+        "alert-triangle",
+        "Nunca fez PMOC",
+        "Local de uso coletivo com mais de 60.000 BTUs somados e nenhum plano."
+      ],
+      [
+        "book-open",
+        "Plano na gaveta",
+        "Existe o documento, mas as manutenções não seguem o cronograma."
+      ],
+      [
+        "clock",
+        "Registros atrasados",
+        "Faltam relatórios das últimas visitas para mostrar à fiscalização."
+      ],
+      [
+        "wind",
+        "Cheiro ou ar pesado",
+        "Queixas de mofo, poeira ou alergia no ambiente climatizado."
+      ],
+      [
+        "zap",
+        "Conta de luz subindo",
+        "Aparelhos sujos ficam mais tempo ligados para gelar."
+      ],
+      [
+        "store",
+        "Abriu ou ampliou o espaço",
+        "Aparelhos novos mudam a soma e o plano precisa ser refeito."
+      ]
+    ],
+    "ctaTitle": "Não sabe se precisa de PMOC? A gente faz a conta para você.",
+    "waMessage": "Olá! Quero saber sobre PMOC para o meu estabelecimento. Tenho ____ aparelhos de ar-condicionado e o local é ____.",
+    "faqTitle": "Dúvidas sobre PMOC",
+    "faq": [
+      [
+        "O que significa PMOC?",
+        "Plano de Manutenção, Operação e Controle. É o documento que organiza a manutenção dos aparelhos de ar-condicionado de um local: o que fazer, de quanto em quanto tempo e quem é o responsável técnico."
+      ],
+      [
+        "Meu comércio é pequeno. Preciso de PMOC?",
+        "Depende da soma dos aparelhos. Se o local é de uso público ou coletivo e a capacidade total passa de 60.000 BTUs, sim. Três splits de 24.000 BTUs, por exemplo, já passam. Na visita a gente faz essa conta."
+      ],
+      [
+        "Residência precisa de PMOC?",
+        "Não. A obrigação é para ambientes de uso público e coletivo, como comércio, escritório, clínica e escola."
+      ],
+      [
+        "De quanto em quanto tempo é a manutenção?",
+        "O próprio plano define. Alguns itens, como os filtros, são verificados com mais frequência; outros, em intervalos maiores. Tudo fica escrito no PMOC do seu local."
+      ],
+      [
+        "O que acontece se eu não tiver PMOC?",
+        "A falta do plano é infração sanitária e pode gerar multa. Além disso, sem manutenção em dia os aparelhos gastam mais energia e quebram mais."
+      ],
+      [
+        "Vocês atendem fora da cidade do Rio?",
+        "Sim. Atendemos o Rio de Janeiro e o Grande Rio, incluindo Niterói, São Gonçalo, Duque de Caxias, Nova Iguaçu e a Baixada."
+      ]
+    ],
+    "gallery": [
+      "/assets/trab-ac-5.webp",
+      "/assets/trab-ac-6.webp",
+      "/assets/trab-ac-7.webp",
+      "/assets/trab-ac-8.webp",
+      "/assets/trab-ac-9.webp",
+      "/assets/trab-ac-10.webp"
+    ],
+    "galleryCols": 3,
+    "galleryFit": "cover",
+    "galleryAspect": "4 / 3",
+    "galleryAlts": [
+      "Turbina de ar condicionado cassete vista por baixo, com sujeira acumulada",
+      "Turbina de ar condicionado cassete removida para lavagem",
+      "Moldura de ar condicionado cassete com sujeira escura antes da higienização",
+      "Moldura de ar condicionado cassete depois da limpeza",
+      "Ar condicionado cassete aberto no teto, sem a turbina, durante a higienização",
+      "Termômetro medindo a temperatura do ar na saída do ar condicionado"
+    ],
+    "galleryTitle": "Manutenção de ar-condicionado que já fizemos",
+    "galleryLead": "Cassete de comércio no Rio: turbina e bandeja antes e depois da limpeza, serpentina lavada e temperatura medida na saída de ar ao final. É esse tipo de serviço que o PMOC programa e registra.",
+    "galleryAlt": "Manutenção de ar-condicionado cassete em comércio pela Santos Refrigeração"
   }
 }
