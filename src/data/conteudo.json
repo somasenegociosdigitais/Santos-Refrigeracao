@@ -4780,26 +4780,26 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-ac-5.webp",
-      "/assets/trab-ac-6.webp",
+      "/assets/trab-ac-1.webp",
+      "/assets/trab-ac-12.webp",
+      "/assets/trab-ac-11.webp",
       "/assets/trab-ac-7.webp",
       "/assets/trab-ac-8.webp",
-      "/assets/trab-ac-9.webp",
-      "/assets/trab-ac-10.webp"
+      "/assets/trab-ac-13.webp"
     ],
     "galleryCols": 3,
     "galleryFit": "cover",
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Turbina de ar condicionado cassete vista por baixo, com sujeira acumulada",
-      "Turbina de ar condicionado cassete removida para lavagem",
+      "Ar condicionado piso teto instalado em hortifruti",
+      "Técnico da Santos Refrigeração na escada fazendo manutenção de ar condicionado no teto",
+      "Ar condicionado cassete aberto, com placa eletrônica e ventilador à mostra",
       "Moldura de ar condicionado cassete com sujeira escura antes da higienização",
       "Moldura de ar condicionado cassete depois da limpeza",
-      "Ar condicionado cassete aberto no teto, sem a turbina, durante a higienização",
-      "Termômetro medindo a temperatura do ar na saída do ar condicionado"
+      "Ar condicionado cassete montado no teto depois da manutenção"
     ],
-    "galleryTitle": "Manutenção de ar-condicionado que já fizemos",
-    "galleryLead": "Cassete de comércio no Rio: turbina e bandeja antes e depois da limpeza, serpentina lavada e temperatura medida na saída de ar ao final. É esse tipo de serviço que o PMOC programa e registra.",
+    "galleryTitle": "Ar condicionado de comércio que cuidamos",
+    "galleryLead": "Piso teto em hortifruti e cassete em loja no Rio: manutenção no local, limpeza com antes e depois e o aparelho montado de volta. É esse tipo de serviço que o PMOC programa e registra.",
     "galleryAlt": "Manutenção de ar-condicionado cassete em comércio pela Santos Refrigeração"
   }
 }
