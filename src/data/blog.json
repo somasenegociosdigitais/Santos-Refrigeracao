@@ -1,4 +1,194 @@
 {
+  "camara-fria-para-acougue": {
+    "slug": "camara-fria-para-acougue",
+    "title": "Câmara fria para açougue: o que levar em conta antes de montar",
+    "metaTitle": "Câmara fria para açougue: temperatura, tamanho, trilho e preço",
+    "metaDescription": "Câmara fria para açougue: resfriados ou congelados, tamanho pelo movimento, trilho para pendurar carne, piso, higiene e o que pesa no preço. Projeto no RJ.",
+    "category": "Câmara fria",
+    "published": "2026-12-25",
+    "updated": "2026-12-25",
+    "readMin": 7,
+    "cover": "/assets/trab-cfi-2.webp",
+    "coverAlt": "Câmara fria vazia vista por dentro, com o evaporador ao fundo",
+    "excerpt": "Carne é o produto mais exigente que existe numa câmara fria. Veja como pensar a câmara do seu açougue: temperatura, tamanho, trilho, piso, porta e o que pesa no preço.",
+    "lead": "Quem tem açougue sabe: carne não perdoa. Um dia de temperatura errada e a peça escurece, solta líquido, perde peso e, no pior caso, vai para o lixo. É por isso que a câmara fria é o coração do açougue, e também por isso que ela não pode ser escolhida no olho. Aqui a gente conta o que costuma conversar com o dono do açougue na visita técnica, antes de desenhar qualquer projeto.",
+    "answer": {
+      "title": "Qual câmara fria um açougue precisa?",
+      "text": "Na maioria dos açougues, a câmara principal é de resfriados, trabalhando perto de zero para manter a carne fresca. Quem também trabalha com congelados costuma precisar de uma segunda câmara, ou de uma câmara dividida. O tamanho sai do volume de carne que entra por semana, e o preço depende do tamanho, do isolamento, do trilho para pendurar peças, da porta e do equipamento."
+    },
+    "summaryTitle": "Os 7 pontos de uma câmara fria para açougue",
+    "sections": [
+      {
+        "id": "resfriados-congelados",
+        "title": "1. Resfriada ou congelada? Às vezes, as duas",
+        "body": [
+          "A carne fresca do dia a dia fica na câmara de resfriados, perto de zero: gelada o bastante para conservar, mas sem congelar. É ela que mantém a cor e o peso da peça.",
+          "Se o açougue também vende congelados, ou compra em volume e congela parte, aí entra a câmara de congelados, bem abaixo de zero. Misturar as duas coisas num espaço só não funciona: uma precisa de uma temperatura, a outra de outra. A diferença entre os dois tipos está em <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">câmara fria de resfriados ou de congelados</a>."
+        ]
+      },
+      {
+        "id": "tamanho",
+        "title": "2. O tamanho vem da sua entrega, não do espaço que sobrou",
+        "body": [
+          "A pergunta que a gente faz primeiro é: quanto de carne chega por semana, e de uma vez só? Açougue que recebe meia carcaça ou quarto de boi precisa de altura e de espaço para pendurar. Quem trabalha mais com caixas de cortes embalados precisa de prateleira e área de chão.",
+          "Também conta o pico: fim de mês, véspera de feriado e fim de ano mudam muito o volume. A câmara tem que dar conta desses dias, não só da terça-feira tranquila."
+        ]
+      },
+      {
+        "id": "trilho",
+        "title": "3. Trilho para pendurar: sim ou não?",
+        "body": [
+          "Para quem recebe carcaça, o trilho aéreo com ganchos faz toda a diferença. A peça fica pendurada, o ar frio circula por todos os lados e ninguém precisa carregar peso no braço dentro da câmara.",
+          "O trilho, porém, muda o projeto: o teto e a estrutura precisam aguentar o peso, e a porta precisa estar alinhada com ele. Por isso é decisão para tomar antes da montagem, não depois."
+        ]
+      },
+      {
+        "id": "umidade",
+        "title": "4. Ar frio sem ressecar a carne",
+        "body": [
+          "Carne exposta ao vento forte e seco perde água, escurece por fora e pesa menos na balança, e peso perdido é dinheiro perdido. Uma câmara bem dimensionada mantém a temperatura sem ressecar a peça.",
+          "Isso depende do evaporador escolhido, da posição dele e de como o ar circula lá dentro. É um dos detalhes que separam uma câmara de açougue de uma câmara qualquer."
+        ]
+      },
+      {
+        "id": "piso-higiene",
+        "title": "5. Piso, limpeza e fiscalização",
+        "body": [
+          "Açougue é lavado todo dia, e a câmara também precisa de limpeza frequente. O piso tem que ser resistente, aguentar peso e carrinho e permitir limpeza fácil. Painel de acabamento liso e cantos sem frestas ajudam a manter tudo em ordem.",
+          "A vigilância sanitária olha a temperatura e a limpeza da câmara. Ter um termômetro visível do lado de fora e um controlador confiável facilita a vida no dia da fiscalização."
+        ]
+      },
+      {
+        "id": "porta",
+        "title": "6. A porta que abre o dia inteiro",
+        "body": [
+          "Em açougue, a porta da câmara abre o tempo todo: para buscar peça, para guardar, para conferir. Cada abertura deixa o frio sair e o calor entrar. O equipamento precisa ser calculado sabendo disso, senão a câmara não segura a temperatura nos horários de mais movimento.",
+          "Cortina de PVC na entrada e uma porta bem vedada ajudam bastante. Borracha gasta é um dos defeitos mais comuns, e um dos mais baratos de resolver."
+        ]
+      },
+      {
+        "id": "preco",
+        "title": "7. E quanto custa?",
+        "body": [
+          "Depende do que o seu açougue precisa. O que mexe no valor é o tamanho, a espessura dos painéis (câmara de congelados pede painel mais grosso), o trilho, o piso, a porta e o equipamento.",
+          "Juntamos faixas de referência em <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>. O preço fechado sai depois da visita, quando a gente vê o local e entende a operação."
+        ]
+      }
+    ],
+    "diagnosis": {
+      "title": "O que separar antes de chamar a gente",
+      "intro": "Com estas respostas, a visita rende muito mais e o orçamento sai certo de primeira:",
+      "steps": [
+        "Quanto de carne chega por semana e de quanto em quanto tempo.",
+        "Se recebe carcaça, meia carcaça ou só cortes embalados.",
+        "Se precisa de congelados além da carne resfriada.",
+        "O espaço disponível: largura, comprimento e altura do teto.",
+        "Onde a unidade condensadora pode ficar, num lugar ventilado.",
+        "A rede elétrica do local: monofásica ou trifásica."
+      ],
+      "after": "Na visita, o técnico mede tudo, faz as contas e volta com o projeto e o preço fechado."
+    },
+    "midCta": {
+      "after": "trilho",
+      "text": "Vai montar ou reformar a câmara do seu açougue? A Santos faz o projeto, a montagem e a instalação no Rio e no Grande Rio.",
+      "button": "Pedir projeto de câmara fria"
+    },
+    "cta": {
+      "title": "Quando falar com a Santos",
+      "body": "Chame a gente quando for abrir ou ampliar o açougue, quando a câmara atual não segurar a temperatura no fim de semana, quando a carne estiver escurecendo ou perdendo peso mais do que devia, ou quando precisar instalar trilho numa câmara que não tem. Fazemos a visita, o cálculo, o projeto com preço fechado, a montagem, a instalação e, depois, a manutenção. Não vendemos câmara pronta nem usada. A visita é sem custo para equipamento comercial, no Rio de Janeiro e no Grande Rio."
+    },
+    "conclusion": {
+      "title": "Resumo",
+      "table": {
+        "intro": "Para guardar: câmara de açougue é a mais exigente de todas, porque carne precisa de frio certo, ar bem distribuído e limpeza fácil.",
+        "head": [
+          "Ponto",
+          "O que vale para açougue",
+          "Por quê"
+        ],
+        "rows": [
+          [
+            "Temperatura",
+            "Resfriados perto de zero; congelados em câmara separada",
+            "Cada produto pede um frio diferente"
+          ],
+          [
+            "Tamanho",
+            "Calculado pela entrega e pelo pico",
+            "Fim de mês e feriado definem a capacidade"
+          ],
+          [
+            "Trilho",
+            "Para quem recebe carcaça",
+            "Ar circula e ninguém carrega peso no braço"
+          ],
+          [
+            "Ar e umidade",
+            "Evaporador que não resseca a carne",
+            "Peça ressecada escurece e perde peso"
+          ],
+          [
+            "Piso e higiene",
+            "Resistente e fácil de lavar",
+            "Limpeza diária e fiscalização"
+          ],
+          [
+            "Porta",
+            "Bem vedada, com cortina de PVC",
+            "Abre o dia todo"
+          ],
+          [
+            "Preço",
+            "Fechado depois da visita",
+            "Trilho, painel e equipamento mudam o custo"
+          ]
+        ]
+      }
+    },
+    "faq": [
+      [
+        "Açougue precisa de câmara de resfriados ou de congelados?",
+        "Para a carne fresca, de resfriados, perto de zero. Se também vende ou guarda congelados, precisa de uma câmara de congelados separada, ou de uma câmara dividida."
+      ],
+      [
+        "Dá para colocar trilho numa câmara que já existe?",
+        "Em muitos casos, sim, mas depende da estrutura e da altura da câmara. Na visita a gente avalia se o teto aguenta e como fica a porta."
+      ],
+      [
+        "Por que a carne escurece dentro da câmara?",
+        "As causas mais comuns são temperatura fora do ponto, ar muito forte e seco em cima da peça e porta mal vedada. Vale chamar um técnico para medir antes de trocar qualquer peça."
+      ],
+      [
+        "Qual a diferença entre a câmara e o balcão refrigerado?",
+        "A câmara guarda o estoque; o balcão expõe a carne para o cliente. Os dois precisam estar regulados. A Santos também faz o <a href=\"/balcao-refrigerado.html\">conserto de balcão refrigerado</a>."
+      ],
+      [
+        "Vocês fazem a manutenção depois?",
+        "Fazemos. A Santos cuida do conserto e da manutenção de câmara fria em todo o Rio e Grande Rio."
+      ]
+    ],
+    "related": [
+      [
+        "Instalação de câmara fria",
+        "/instalacao-de-camara-fria.html",
+        "wrench",
+        "Projeto, montagem e instalação de câmara fria no tamanho da operação."
+      ],
+      [
+        "Manutenção de câmara fria",
+        "/camara-fria.html",
+        "warehouse",
+        "Conserto e manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+      ],
+      [
+        "Balcão refrigerado",
+        "/balcao-refrigerado.html",
+        "store",
+        "Conserto de balcão refrigerado de açougue, padaria e lanchonete."
+      ]
+    ],
+    "waMessage": "Olá! Li o artigo sobre câmara fria para açougue no site e quero um orçamento de CÂMARA FRIA PARA AÇOUGUE."
+  },
   "camara-fria-para-bebidas": {
     "slug": "camara-fria-para-bebidas",
     "title": "Câmara fria para bebidas: temperatura, tamanho e preço",
@@ -72,7 +262,7 @@
         "title": "7. E quanto custa?",
         "body": [
           "Essa é a pergunta que todo mundo faz primeiro, e a resposta honesta é: depende do que você precisa. O que mexe no valor é o tamanho, a espessura dos painéis, a porta (cega ou de vidro), o piso, o equipamento e a parte elétrica. Uma câmara de estoque e uma de exposição, do mesmo tamanho, não custam a mesma coisa.",
-          "Juntamos faixas de referência e explicamos o peso de cada item em <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>. Mas o preço de verdade, fechado, só sai depois que a gente vê o local."
+          "Juntamos faixas de referência e explicamos o peso de cada item em <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>. Mas o preço de verdade, fechado, só sai depois que a gente vê o local. Se o seu negócio é açougue, veja também <a href=\"/blog/camara-fria-para-acougue.html\">câmara fria para açougue</a>."
         ]
       }
     ],
