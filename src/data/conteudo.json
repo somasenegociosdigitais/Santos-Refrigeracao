@@ -61,7 +61,8 @@
         "title": "Manutenção preventiva de câmara fria",
         "body": [
           "A manutenção preventiva ajuda a identificar desgaste, sujeira, perda de eficiência e falhas que podem provocar paradas inesperadas.",
-          "Conforme as condições do equipamento, a inspeção pode incluir:"
+          "Conforme as condições do equipamento, a inspeção pode incluir:",
+          "Para visitas programadas, checklist e contrato, veja a página de <a href=\"/manutencao-de-camara-fria.html\">manutenção de câmara fria</a>."
         ],
         "list": [
           "Limpeza técnica do condensador e verificação da troca térmica.",
@@ -294,7 +295,7 @@
         ]
       },
       {
-        "title": "Do projeto à entrega: como funciona",
+        "title": "Montagem de câmara fria: do projeto à entrega",
         "body": [
           "São seis etapas, nesta ordem:"
         ],
@@ -407,7 +408,7 @@
     ],
     "servicesTitle": "Conserto e manutenção de chopeira: tiragem e temperatura no ponto",
     "intro": [
-      "Atendemos chopeiras de bares, restaurantes, distribuidoras e eventos. Da instalação à manutenção corretiva, deixamos a tiragem no ponto certo e a temperatura ideal para o chopp render.",
+      "A Santos Refrigeração Comercial atende chopeiras de bares, restaurantes, distribuidoras e eventos. Da instalação à manutenção corretiva, deixamos a tiragem no ponto certo e a temperatura ideal para o chopp render.",
       "Trabalhamos em todo o sistema de tiragem: refrigeração da torre e do banho de gelo, regulagem de pressão de CO₂, vazão e temperatura da serpentina, além da assepsia e sanitização periódica das linhas — etapa essencial para preservar o sabor e a qualidade do chopp. Também executamos projetos de instalação, montagem de chopeiras a gelo e de beertrucks, dimensionando o equipamento conforme o volume e o layout do seu ponto de venda.",
       "Para quem trabalha com alto giro, oferecemos contratos de manutenção preventiva e corretiva, inclusive para operações de delivery de chopp, com visitas programadas que evitam paradas no movimento. Você recebe o diagnóstico e o preço fechado antes de começar. Trabalho limpo, rápido e com garantia no serviço.",
       "Quem busca técnico de chopeira ou assistência técnica de chopeira chega ao lugar certo: atendemos bares, restaurantes, distribuidoras e eventos com o mesmo padrão — diagnóstico primeiro, preço fechado depois."
@@ -1407,7 +1408,7 @@
     "icon": "beer",
     "eyebrow": "Cervejeira",
     "metaTitle": "Conserto de Cervejeira no Rio de Janeiro | Santos Refrigeração",
-    "metaDescription": "Cervejeira que não gela? Conserto de cervejeira no Rio e Grande Rio: Metalfrio, Imbera, Fricon e cervejeiras de cervejaria. Medimos antes de trocar peça.",
+    "metaDescription": "Cervejeira que não gela? Conserto de cervejeira no Rio e Grande Rio: Metalfrio, Gelopar, Imbera, Esmaltec e cervejeiras de cervejaria. Medimos antes de trocar peça.",
     "heroTitle": "Conserto de cervejeira no Rio de Janeiro e Grande Rio",
     "highlight": "Conserto de cervejeira",
     "heroLead": "A <strong>cervejeira</strong> trabalha mais gelada que qualquer expositor do salão: cerveja no ponto pede temperatura perto de zero, e é nessa faixa que perda de gás, degelo travado e borracha ressecada aparecem primeiro. Atendemos cervejeira de bar, adega, distribuidora, conveniência e restaurante — Heineken, Brahma, Antarctica, Budweiser, Skol e as fabricantes Metalfrio, Esmaltec, Gelopar e Imbera —, com diagnóstico por medição e preço fechado antes de aprovar.",
@@ -1437,6 +1438,14 @@
         "body": [
           "Manter cerveja perto de zero o dia inteiro, com a porta abrindo a cada minuto e o salão quente, é o serviço mais pesado que um refrigerador de balcão faz. O compressor trabalha por mais tempo, o degelo entra em ação com mais frequência e a vedação sofre com a diferença de temperatura entre o gabinete e o ambiente. É por isso que a cervejeira dá sinal de cansaço antes dos outros equipamentos.",
           "Quando a cerveja começa a sair \"fresca\" em vez de gelada, o técnico afere pressão de alta e baixa, superaquecimento, corrente do compressor e a temperatura real dentro do gabinete. Só com esses números se sabe se o caso é regulagem, carga de gás, degelo, ventilador ou compressor — causas parecidas no sintoma e bem diferentes no custo."
+        ]
+      },
+      {
+        "title": "Conserto de cervejeira Metalfrio, Gelopar, Imbera e Esmaltec",
+        "body": [
+          "São as marcas que mais aparecem nos bares e distribuidoras do Rio, muitas vezes envelopadas com a marca de uma cervejaria por fora. Por dentro, o sistema é o mesmo: compressor, condensador, evaporador, termostato ou controlador e, nas de frost, o degelo.",
+          "Os defeitos que mais consertamos nelas são cerveja saindo fresca no movimento, bloco de gelo no fundo, borracha da porta ressecada, ventilador parado e compressor que não desliga. Em cada caso, a gente mede pressão, temperatura e corrente antes de falar em troca de peça.",
+          "Se a sua cervejeira é de comodato da cervejaria, vale conferir antes se o contrato cobre o conserto. Se não cobrir, ou se a cervejeira for sua, é com a gente."
         ]
       },
       {
@@ -3461,7 +3470,7 @@
     ],
     "sections": [
       {
-        "title": "Conserto e manutenção de câmara fria em Niterói",
+        "title": "Câmara fria em Niterói: conserto, manutenção e instalação",
         "body": [
           "Câmaras frias são indispensáveis para empresas que precisam conservar alimentos, bebidas, carnes, pescados, laticínios e outros produtos sob temperatura controlada.",
           "Realizamos conserto e manutenção de câmara fria em Niterói, tanto em sistemas de resfriamento quanto de congelamento.",
@@ -4801,5 +4810,164 @@
     "galleryTitle": "Ar condicionado de comércio que cuidamos",
     "galleryLead": "Piso teto em hortifruti e cassete em loja no Rio: manutenção no local, limpeza com antes e depois e o aparelho montado de volta. É esse tipo de serviço que o PMOC programa e registra.",
     "galleryAlt": "Manutenção de ar-condicionado cassete em comércio pela Santos Refrigeração"
+  },
+  "manutencao-de-camara-fria": {
+    "slug": "manutencao-de-camara-fria",
+    "title": "Manutenção de câmara fria",
+    "icon": "clock",
+    "eyebrow": "Manutenção de câmara fria · Plano preventivo e contrato",
+    "metaTitle": "Manutenção de Câmara Fria no Rio: plano preventivo e contrato",
+    "metaDescription": "Manutenção de câmara fria no Rio e Grande Rio: visitas programadas, checklist completo, relatório de cada visita e contrato mensal, bimestral ou trimestral.",
+    "heroTitle": "Manutenção de câmara fria no Rio de Janeiro, com plano e visita programada",
+    "highlight": "Manutenção de câmara fria",
+    "heroLead": "Câmara fria não costuma parar de uma hora para outra. Ela vai dando sinal: o compressor trabalha mais, o gelo cresce no evaporador, a porta já não veda como antes. A manutenção serve para pegar isso cedo, antes de virar mercadoria perdida num sábado. A Santos Refrigeração Comercial monta um plano para a sua câmara, vai no dia marcado e deixa um relatório de cada visita.",
+    "heroImageLabel": "Manutenção de câmara fria — Santos Refrigeração Comercial",
+    "servicesTitle": "Manutenção programada, não só quando quebra",
+    "intro": [
+      "Existem dois jeitos de cuidar de uma câmara fria. Um é esperar quebrar e chamar o técnico às pressas. O outro é ter alguém olhando o equipamento de tempos em tempos, com uma lista do que conferir. O segundo sai mais barato quase sempre, porque troca uma gaxeta ou limpa um condensador antes que isso custe um compressor.",
+      "Nesta página falamos do plano de manutenção: as visitas programadas e o contrato. Se a sua câmara já está com defeito agora, o atendimento é o de <a href=\"/camara-fria.html\">conserto de câmara fria</a>, com visita sem custo para equipamento comercial. E se você quer entender o que dá para conferir sozinho entre uma visita e outra, o passo a passo está no <a href=\"/blog/manutencao-preventiva-camara-fria.html\">checklist de manutenção preventiva de câmara fria</a>.",
+      "Atendemos câmaras de resfriados e de congelados em açougue, mercado, restaurante, padaria, distribuidora de bebidas, indústria de alimentos e cozinha industrial, no Rio de Janeiro e no Grande Rio."
+    ],
+    "servicesListTitle": "O que entra em cada visita de manutenção",
+    "services": [
+      "Medição de temperatura e comparação com o que o controlador mostra",
+      "Leitura de pressões e verificação da carga de gás",
+      "Teste de corrente do compressor e dos ventiladores",
+      "Limpeza do condensador e da unidade condensadora",
+      "Limpeza e inspeção do evaporador",
+      "Conferência do degelo: resistência, tempo e frequência",
+      "Teste do dreno e da resistência de dreno",
+      "Inspeção da gaxeta, da porta, das dobradiças e da cortina",
+      "Reaperto de bornes e conferência do quadro de comando",
+      "Ajuste dos parâmetros do controlador digital",
+      "Busca de microvazamentos nas conexões",
+      "Relatório da visita com o que foi feito e o que precisa de atenção"
+    ],
+    "sections": [
+      {
+        "title": "Por que fazer manutenção de câmara fria",
+        "body": [
+          "A conta é simples. Uma câmara com condensador sujo ou gás abaixo do ponto trabalha mais horas por dia para manter a mesma temperatura. Isso aparece na conta de luz e no desgaste do compressor, que é a peça mais cara do sistema.",
+          "O outro lado é o estoque. Quando uma câmara de congelados para durante a noite, o prejuízo raramente fica só no conserto. Carne, pescado, laticínio e sorvete perdidos costumam custar mais do que um ano inteiro de visitas preventivas.",
+          "E tem a vigilância sanitária. Em açougue, restaurante e indústria de alimentos, ter o registro de temperatura e das manutenções feitas ajuda quando a fiscalização aparece. O relatório de cada visita serve para isso."
+        ]
+      },
+      {
+        "title": "Checklist da manutenção de câmara fria",
+        "body": [
+          "Em cada visita a gente segue a mesma lista, para nada ficar de fora:"
+        ],
+        "steps": [
+          "Temperatura real dentro da câmara, medida com termômetro, comparada à do controlador",
+          "Pressões de alta e de baixa e superaquecimento, para saber se a carga de gás está certa",
+          "Condensador: limpeza das aletas e teste do ventilador",
+          "Evaporador: gelo acumulado, ventiladores e aletas",
+          "Degelo: se a resistência aquece, se o tempo está certo e se o gelo sai por completo",
+          "Dreno: se a água escoa e se a resistência do dreno funciona (em câmara de congelados)",
+          "Porta: gaxeta, fechamento, dobradiças, resistência de batente e cortina de PVC",
+          "Quadro elétrico: contatores, relés, reaperto e corrente de cada motor",
+          "Painéis e piso: frestas, umidade e pontos de gelo do lado de fora"
+        ],
+        "after": [
+          "No fim, o relatório diz o que estava bem, o que foi ajustado na hora e o que vale programar. Peça que precisa ser trocada só é trocada com a sua aprovação e preço combinado antes."
+        ]
+      },
+      {
+        "title": "De quanto em quanto tempo fazer a manutenção",
+        "body": [
+          "Depende do uso, e é isso que a gente define na primeira visita. Como referência:",
+          "<strong>Mensal</strong> para câmara de congelados com porta abrindo o dia todo, açougue, peixaria e cozinha industrial, ou câmara em lugar quente e com pouca ventilação na condensadora.",
+          "<strong>Bimestral</strong> para câmara de resfriados com uso diário, como em restaurante, padaria e distribuidora de bebidas.",
+          "<strong>Trimestral</strong> para câmara de uso leve, com pouca abertura de porta e condensadora em lugar limpo e arejado.",
+          "Perto da praia a maresia corrói a condensadora mais rápido, então o intervalo costuma ser menor. Entre uma visita e outra, o próprio estabelecimento cuida do básico: anotar a temperatura, manter a porta fechada e o dreno livre."
+        ]
+      },
+      {
+        "title": "Contrato de manutenção de câmara fria",
+        "body": [
+          "O contrato junta tudo isso num combinado fixo: a frequência das visitas, o que entra em cada uma e como funciona o atendimento se a câmara der problema fora do dia marcado. Você sabe quanto vai gastar por mês e não precisa lembrar de chamar ninguém.",
+          "Ele faz mais sentido para quem tem mais de um equipamento ou depende da câmara para trabalhar todo dia. Dá para incluir no mesmo contrato as chopeiras, cervejeiras, balcões e freezers do estabelecimento.",
+          "Para montar a proposta, a gente visita o local, vê a câmara, o equipamento e a rotina de uso, e passa o valor fechado. A visita é sem custo para equipamento comercial no Rio e no Grande Rio. Se a câmara ainda vai ser montada, veja <a href=\"/instalacao-de-camara-fria.html\">instalação de câmara fria</a>."
+        ]
+      }
+    ],
+    "signsTitle": "Sinais de que a sua câmara fria está pedindo manutenção",
+    "signs": [
+      [
+        "snowflake",
+        "Gelo crescendo no evaporador",
+        "O degelo não está dando conta e o frio começa a cair."
+      ],
+      [
+        "zap",
+        "Compressor sem desligar",
+        "Pode ser gás baixo, condensador sujo ou porta deixando entrar ar quente."
+      ],
+      [
+        "droplets",
+        "Água no chão",
+        "Dreno entupido ou resistência do dreno queimada."
+      ],
+      [
+        "door-open",
+        "Porta que não veda",
+        "Gaxeta rasgada ou ressecada puxa umidade e forma gelo."
+      ],
+      [
+        "thermometer-sun",
+        "Temperatura oscilando",
+        "O controlador mostra uma coisa e o termômetro mostra outra."
+      ],
+      [
+        "gauge",
+        "Conta de luz subindo",
+        "A câmara está trabalhando mais para entregar o mesmo frio."
+      ]
+    ],
+    "ctaTitle": "Quer um plano de manutenção para a sua câmara fria?",
+    "waMessage": "Olá! Quero um plano de manutenção para a minha câmara fria. Ela é de ____ (resfriados/congelados) e fica em ____.",
+    "faqTitle": "Dúvidas sobre manutenção de câmara fria",
+    "faq": [
+      [
+        "Qual a diferença entre manutenção preventiva e corretiva?",
+        "A preventiva é feita com a câmara funcionando, no dia marcado, para encontrar desgaste antes que vire defeito. A corretiva é o conserto, quando algo já parou ou está falhando. A preventiva reduz bastante as chamadas corretivas, mas não zera: peça elétrica, por exemplo, pode falhar sem aviso."
+      ],
+      [
+        "De quanto em quanto tempo devo fazer a manutenção da câmara fria?",
+        "Em geral, de mensal a trimestral. Câmara de congelados com muito uso pede visita todo mês; câmara de resfriados com uso diário, a cada dois meses; câmara de uso leve, a cada três. A gente define o intervalo certo depois de ver o equipamento e a rotina."
+      ],
+      [
+        "Quanto custa a manutenção de câmara fria?",
+        "Depende do tamanho, do tipo de câmara, da frequência e de quantos equipamentos entram no plano. Por isso a gente visita antes e passa o valor fechado por visita ou por mês. A visita de avaliação é sem custo para equipamento comercial no Rio e no Grande Rio."
+      ],
+      [
+        "Vocês atendem câmara fria que outra empresa instalou?",
+        "Sim. A maior parte das câmaras que cuidamos foi montada por outras empresas. Na primeira visita a gente levanta o equipamento, o gás usado e o estado geral, e o plano parte daí."
+      ],
+      [
+        "A manutenção para a câmara por muito tempo?",
+        "Na maior parte das visitas a câmara fica desligada só durante a limpeza e os testes que exigem isso, e a gente combina o melhor horário com você. A mercadoria não precisa sair na manutenção de rotina."
+      ],
+      [
+        "Vocês deixam algum registro da visita?",
+        "Sim. Cada visita gera um relatório com as medições, o que foi feito e o que precisa de atenção. Ele serve para o seu controle e ajuda na fiscalização sanitária."
+      ]
+    ],
+    "gallery": [
+      "/assets/trab-cf-3.webp",
+      "/assets/trab-cf-4.webp",
+      "/assets/trab-cfi-3.webp"
+    ],
+    "galleryCols": 3,
+    "galleryFit": "cover",
+    "galleryAspect": "4 / 3",
+    "galleryAlts": [
+      "Evaporador de quatro ventiladores no teto de câmara fria, com tubulação de dreno",
+      "Evaporador de câmara fria sobre prateleiras com mercadoria estocada",
+      "Quadro de comando de câmara fria com controle de degelo"
+    ],
+    "galleryTitle": "Câmaras frias que cuidamos",
+    "galleryLead": "Evaporador, dreno e quadro de comando: são os pontos que mais conferimos em cada visita de manutenção.",
+    "galleryAlt": "Manutenção de câmara fria pela Santos Refrigeração Comercial"
   }
 }

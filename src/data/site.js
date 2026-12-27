@@ -79,6 +79,7 @@ export const AREA_PAGINAS = {
 export const GRADE_HOME = [
   ['/assets/icon-p-camara.webp', 'Câmara fria', 'Projeto, instalação, conserto e manutenção de câmaras frias para resfriados e congelados.', '/camara-fria.html', [
     ['Projeto e instalação', '/instalacao-de-camara-fria.html'],
+    ['Manutenção', '/manutencao-de-camara-fria.html'],
   ]],
   ['/assets/icon-p-chopeira.webp', 'Chopeiras', 'Instalação, conserto e manutenção de chopeiras comerciais, com assepsia e sanitização das linhas de chopp.', '/chopeiras.html', [
     ['Assepsia', '/assepsia-de-chopeira.html'],
