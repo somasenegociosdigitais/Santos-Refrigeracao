@@ -176,9 +176,9 @@
       ],
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto e manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Balcão refrigerado",
@@ -369,9 +369,9 @@
       ],
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Cervejeira",
@@ -771,9 +771,9 @@
     "related": [
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Instalação de câmara fria",
@@ -1176,9 +1176,9 @@
     "related": [
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Instalação de câmara fria",
@@ -1282,8 +1282,8 @@
         "body": [
           "Com manômetro, o técnico confere as pressões de trabalho do sistema. Pressão fora do esperado indica falta de gás, excesso de carga ou problema de troca de calor. Pontos de óleo nas conexões e soldas costumam marcar microvazamentos.",
           "No controlador, confere os parâmetros de temperatura, diferencial e degelo e testa a resistência de degelo, o sensor de fim de degelo e os alarmes. Programação alterada por alguém da equipe para resolver um problema é comum e costuma criar outro.",
-          "Cada visita deve terminar com um relatório: medições, itens limpos, peças com desgaste e o que precisa ser trocado antes de parar. É o que a Santos entrega na <a href=\"/camara-fria.html\">manutenção de câmara fria</a>.",
-          "Se preferir que alguém faça essa parte técnica por você em dia marcado, a Santos monta um <a href=\"/manutencao-de-camara-fria.html\">plano de manutenção de câmara fria</a> com visitas programadas e relatório."
+          "Cada visita deve terminar com um relatório: medições, itens limpos, peças com desgaste e o que precisa ser trocado antes de parar. É o que a Santos entrega na <a href=\"/manutencao-de-camara-fria.html\">manutenção de câmara fria</a>.",
+          "Se preferir que alguém faça essa parte técnica por você em dia marcado, a Santos monta um plano com visitas programadas e relatório. Se a câmara já parou, o caminho é o <a href=\"/camara-fria.html\">conserto de câmara fria</a>."
         ]
       }
     ],
@@ -1383,9 +1383,9 @@
     "related": [
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Instalação de câmara fria",
@@ -1470,7 +1470,7 @@
         "title": "6. Equipamento e consumo",
         "body": [
           "Para o mesmo volume, a câmara de congelados precisa de um equipamento maior, com compressor e evaporador escolhidos para temperatura negativa. O consumo de energia também é maior. Nos dois casos, a <a href=\"/blog/manutencao-preventiva-camara-fria.html\">manutenção preventiva</a> segue o mesmo checklist.",
-          "O dimensionamento é feito pelo cálculo de carga térmica: volume da câmara, temperatura de trabalho, quanta mercadoria entra por dia e a que temperatura, frequência de abertura de porta e temperatura do local onde fica a condensadora. Depois de instalada, a <a href=\"/camara-fria.html\">manutenção de câmara fria</a> confere se o equipamento continua trabalhando dentro do que foi calculado."
+          "O dimensionamento é feito pelo cálculo de carga térmica: volume da câmara, temperatura de trabalho, quanta mercadoria entra por dia e a que temperatura, frequência de abertura de porta e temperatura do local onde fica a condensadora. Depois de instalada, a <a href=\"/manutencao-de-camara-fria.html\">manutenção de câmara fria</a> confere se o equipamento continua trabalhando dentro do que foi calculado."
         ]
       },
       {
@@ -1583,9 +1583,9 @@
       ],
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Técnico de refrigeração comercial",
@@ -2242,9 +2242,9 @@
     "related": [
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Instalação de câmara fria",
@@ -2479,9 +2479,9 @@
       ],
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Máquina de gelo",
@@ -2712,9 +2712,9 @@
       ],
       [
         "Manutenção de câmara fria",
-        "/camara-fria.html",
+        "/manutencao-de-camara-fria.html",
         "warehouse",
-        "Conserto, manutenção preventiva e corretiva de câmaras de resfriados e congelados."
+        "Visitas programadas, checklist completo e contrato para câmaras de resfriados e congelados."
       ],
       [
         "Técnico em refrigeração comercial",
