@@ -31,7 +31,7 @@
     "Projeto e instalação de câmara fria",
     "Manutenção e conserto de chopeira",
     "Assepsia de chopeira",
-    "Conserto de geladeira residencial, comercial e industrial",
+    "Conserto de geladeira comercial e industrial",
     "Manutenção de balcão refrigerado e expositor de bebidas",
     "Manutenção de cervejeira e gela caneca",
     "Manutenção de ilha de congelados e ultra freezer",
@@ -40,11 +40,12 @@
     "Instalação, manutenção, higienização e tubulação de ar condicionado"
   ],
   "doesNotServe": [
+    "Geladeira e freezer residencial (linha branca)",
     "Ar condicionado automotivo",
     "Venda de peças ou equipamentos avulsos"
   ],
   "policies": {
-    "siteVisit": "Visita sem custo em equipamento comercial e industrial. Geladeira residencial tem visita de diagnóstico de R$ 100.",
+    "siteVisit": "Visita sem custo em equipamento comercial e industrial.",
     "pricing": "Diagnóstico com medição e preço fechado antes da execução.",
     "afterHours": "Para câmara fria e sistemas que não podem parar, atendimento fora do horário comercial."
   },
