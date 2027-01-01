@@ -107,6 +107,7 @@ const sint = ['Não está gelando', 'Não liga', 'Desliga sozinho', 'Vazando ág
 
 <section class="faixa" id="servicos"><div class="w">
 <h2 class="h2">Nossos serviços de refrigeração comercial</h2>
+<p class="esp"><strong>Assistência técnica especializada em refrigeração comercial e industrial.</strong> Instalação, conserto e manutenção de equipamentos para restaurantes, supermercados, hotéis, bares e empresas de alimentação.</p>
 <div class="gs">{grade.map(([ic, t, x, h, subs], i) => (
 <article class={i === 0 ? 'x' : i === 1 ? 'y' : ''}><a href={h}><figure><img src={P + FOTO[h] + '.webp'} alt={t + ', foto de atendimento da Santos Refrigeração'} width="900" height="675" loading="lazy" decoding="async"></figure><h3>{t}</h3></a><p>{x}</p>{subs && (<div class="sub">{subs.map(([l, u]) => (<a href={u}>{l}</a>))}</div>)}</article>
 ))}</div>
@@ -172,6 +173,7 @@ const sint = ['Não está gelando', 'Não liga', 'Desliga sozinho', 'Vazando ág
 .emp{grid-template-columns:1fr 1fr}.emp a:first-child{grid-column:1/-1;min-height:0;padding:44px 18px}.emp a{min-height:250px;padding:18px}.emp h3{font-size:20px}.com figure{min-height:0;height:96vw;max-height:520px}}
 #fped [hidden]{display:none}@media(max-width:860px){#fped .ch{gap:6px}#fped .ch span{padding:9px 11px;font-size:15.5px;min-height:44px}}
 .prova{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;color:#fff}.prova li{padding-left:16px;position:relative}.prova li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;background:var(--laranja)}@media(max-width:860px){.prova{order:2;margin:16px 18px 0}}
+.esp{margin:16px 0 0;max-width:46em;font-size:clamp(17px,1.5vw,20px);line-height:1.5;color:var(--cinza)}.esp strong{color:var(--tinta)}
 </style>
 <script is:inline>
 (function () {

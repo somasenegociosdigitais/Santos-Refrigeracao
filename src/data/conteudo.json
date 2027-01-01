@@ -230,7 +230,7 @@
     ],
     "gallery": [
       "/assets/trab-cf-2.webp",
-      "/assets/trab-cf-7.webp",
+      "/assets/trab-cf-1.webp",
       "/assets/trab-cfi-3.webp"
     ],
     "galleryCols": 3,
@@ -241,7 +241,7 @@
     "galleryAspect": "4 / 3",
     "galleryAlts": [
       "Evaporador de quatro ventiladores no teto de câmara fria com mercadoria estocada",
-      "Evaporador de dois ventiladores no teto de câmara fria",
+      "Câmara fria branca em operação numa loja no Rio de Janeiro",
       "Quadro de comando de câmara fria com controle de degelo"
     ],
     "visitaSemCusto": true
@@ -371,7 +371,6 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-cf-1.webp",
       "/assets/trab-cfi-1.webp",
       "/assets/trab-cfi-2.webp"
     ],
@@ -382,7 +381,6 @@
     "galleryLead": "Câmaras frias montadas pela nossa equipe no Rio, vistas por fora e por dentro.",
     "galleryAlt": "Câmara fria atendida pela Santos Refrigeração no Rio de Janeiro",
     "galleryAlts": [
-      "Câmara fria branca em operação numa loja no Rio de Janeiro",
       "Porta de câmara fria fechada, vista de fora",
       "Câmara fria vazia vista por dentro, com o evaporador ao fundo"
     ],
@@ -403,7 +401,6 @@
       "/assets/opt-d0.webp",
       "/assets/opt-d1.webp",
       "/assets/opt-d2.webp",
-      "/assets/trab-ch-4.webp",
       "/assets/trab-ch-5.webp",
       "/assets/trab-ch-6.webp"
     ],
@@ -541,14 +538,12 @@
       "Torre de chope de três vias em inox com bandeja de escoamento",
       "Torre de chope de duas vias tipo coluna em inox",
       "Chopeira elétrica de duas torneiras em gabinete de inox",
-      "Técnico da Santos instalando chopeira embutida em bancada",
       "Chopeira embutida em bancada, com cuba de inox e torre",
       "Painel da chopeira com entrada de água, entrada de chope e controlador de temperatura"
     ],
     "galleryAspect": "4 / 3",
     "visitaSemCusto": true,
     "galleryPos": [
-      "center 25%",
       "center 25%",
       "center 25%",
       "center 25%",
@@ -635,7 +630,6 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-ch-assepsia-1.webp",
       "/assets/trab-ch-assepsia-2.webp",
       "/assets/trab-ch-assepsia-3.webp"
     ],
@@ -675,7 +669,6 @@
     ],
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Torre de chopeira com bandeja de inox depois da assepsia",
       "Equipamento de assepsia ligado à chopeira com mangueira",
       "Chopeira em processo de assepsia no balcão do bar"
     ],
@@ -695,7 +688,7 @@
     "gallery": [
       "/assets/trab-gc-1.webp",
       "/assets/trab-gc-2.webp",
-      "/assets/trab-gc-4.webp"
+      "/assets/freezer-painel-17.webp"
     ],
     "galleryFit": "cover",
     "galleryTitle": "Aparelhos de gela caneca que já atendemos",
@@ -787,7 +780,7 @@
     "galleryAlts": [
       "Gela caneca de inox com display digital",
       "Gela caneca marcando 15 graus negativos no display",
-      "Gela caneca marcando 18 graus negativos, instalado em bar"
+      "Painel de gela caneca marcando 17 graus negativos"
     ],
     "visitaSemCusto": true
   },
@@ -922,7 +915,7 @@
     "gallery": [
       "/assets/trab-ac-1.webp",
       "/assets/trab-ac-2.webp",
-      "/assets/trab-ac-13.webp"
+      "/assets/trab-ac-9.webp"
     ],
     "galleryTitle": "Ar condicionado: serviços que já executamos",
     "galleryLead": "Aparelhos piso-teto e cassete de clientes no Rio e Grande Rio, durante manutenção, higienização e instalação.",
@@ -933,7 +926,7 @@
     "galleryAlts": [
       "Ar condicionado piso teto instalado em hortifruti",
       "Ar condicionado piso teto acima da seção de legumes",
-      "Ar condicionado cassete montado no teto"
+      "Ar condicionado cassete aberto no teto, sem a turbina, durante a higienização"
     ]
   },
   "geladeira-comercial": {
@@ -1076,10 +1069,8 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-gcom-1.webp",
-      "/assets/trab-gcom-4.webp",
       "/assets/trab-gcom-3.webp",
-      "/assets/blog-geladeira-painel.webp"
+      "/assets/trab-gcom-2.webp"
     ],
     "galleryCols": 2,
     "galleryFit": "cover",
@@ -1089,10 +1080,8 @@
     "galleryAspect": "4 / 3",
     "visitaSemCusto": true,
     "galleryAlts": [
-      "Geladeira comercial de cinco portas de vidro na seção de frios e laticínios de um mercado",
-      "Geladeira comercial de portas de vidro abastecida com frios e laticínios",
       "Geladeira comercial de portas de vidro vista por dentro, com prateleiras aramadas",
-      "Painel digital de temperatura na porta de um refrigerador comercial de inox"
+      "Refrigerador inox de duas portas em restaurante, depois do conserto"
     ]
   },
   "conserto-de-freezer-comercial": {
@@ -1243,8 +1232,9 @@
       ]
     ],
     "gallery": [
-      "/assets/freezer-painel-18.webp",
-      "/assets/freezer-painel-17.webp"
+      "/assets/trab-ilha-1.webp",
+      "/assets/trab-ilha-2.webp",
+      "/assets/trab-ilha-3.webp"
     ],
     "visitaSemCusto": true,
     "emergencyTitle": "Freezer comercial parado",
@@ -1252,11 +1242,12 @@
     "galleryFit": "cover",
     "galleryAspect": "4 / 3",
     "galleryTitle": "Equipamentos de congelados que já atendemos",
-    "galleryLead": "Fotos feitas pela equipe no local do cliente, com a temperatura no painel depois do serviço.",
+    "galleryLead": "Fotos feitas pela equipe no local do cliente.",
     "galleryAlt": "Equipamento de congelados atendido pela Santos Refrigeração",
     "galleryAlts": [
-      "Painel digital de um equipamento de congelados em inox marcando 18 graus negativos",
-      "Painel digital de um equipamento de congelados em inox marcando 17 graus negativos"
+      "Ilha de congelados com tampas de vidro em mercado",
+      "Ilha de congelados no corredor do mercado",
+      "Ilha de congelados com tampa de vidro vista de cima"
     ]
   },
   "expositor-de-bebidas": {
@@ -1271,9 +1262,9 @@
     "heroLead": "É a linha que atendemos em maior volume: <strong>geladeira expositora de bebidas</strong> de bar, mercado, adega, restaurante, padaria, distribuidora e conveniência. Ambev, Metalfrio, Imbera, Fricon, Gelopar, Hussmann e expositores sem marca aparente, com diagnóstico por medição e preço fechado antes de aprovar.",
     "heroImageLabel": "Foto de expositor de bebidas / serviço",
     "gallery": [
-      "/assets/trab-gex-1.webp",
       "/assets/trab-gex-2.webp",
-      "/assets/trab-gex-3.webp"
+      "/assets/trab-gex-3.webp",
+      "/assets/trab-gex-4.webp"
     ],
     "galleryFit": "cover",
     "galleryTitle": "Expositores de bebidas que já atendemos",
@@ -1397,9 +1388,9 @@
     "galleryCols": 3,
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Expositor de bebidas de várias portas em mercado",
       "Dois expositores verticais de bebidas de porta de vidro",
-      "Expositor vertical de bebidas de porta de vidro"
+      "Expositor vertical de bebidas de porta de vidro",
+      "Dois expositores de bebidas de porta de vidro lado a lado"
     ],
     "visitaSemCusto": true
   },
@@ -1415,7 +1406,6 @@
     "heroLead": "A <strong>cervejeira</strong> trabalha mais gelada que qualquer expositor do salão: cerveja no ponto pede temperatura perto de zero, e é nessa faixa que perda de gás, degelo travado e borracha ressecada aparecem primeiro. Atendemos cervejeira de bar, adega, distribuidora, conveniência e restaurante — Heineken, Brahma, Antarctica, Budweiser, Skol e as fabricantes Metalfrio, Esmaltec, Gelopar e Imbera —, com diagnóstico por medição e preço fechado antes de aprovar.",
     "heroImageLabel": "Foto de cervejeira / serviço",
     "gallery": [
-      "/assets/trab-cerv-1.webp",
       "/assets/trab-cerv-2.webp",
       "/assets/trab-cerv-3.webp",
       "/assets/trab-cerv-4.webp",
@@ -1558,7 +1548,6 @@
     "galleryCols": 3,
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Cervejeira preta de porta de vidro com adesivo de marca",
       "Cervejeira azul de porta de vidro",
       "Cervejeira verde de porta de vidro",
       "Cervejeira vermelha de porta de vidro",
@@ -1665,7 +1654,6 @@
     ],
     "gallery": [
       "/assets/trab-balcao-8.webp",
-      "/assets/trab-balcao-3.webp",
       "/assets/trab-balcao-9.webp",
       "/assets/trab-balcao-1.webp",
       "/assets/trab-balcao-10.webp",
@@ -1704,7 +1692,6 @@
     ],
     "galleryAlts": [
       "Balcão refrigerado expositor com vidro curvo e iluminação",
-      "Balcão refrigerado de açougue com carnes expostas",
       "Balcão refrigerado vertical com base de madeira",
       "Balcão refrigerado de saladas com cubas",
       "Vitrine refrigerada de lanchonete com produtos",
@@ -1830,8 +1817,8 @@
       }
     ],
     "gallery": [
-      "/assets/trab-ilha-1.webp",
       "/assets/trab-ilha-2.webp",
+      "/assets/trab-ilha-3.webp",
       "/assets/trab-ilha-4.webp"
     ],
     "galleryCols": 3,
@@ -1841,8 +1828,8 @@
     "galleryAlt": "Ilha de congelados atendida pela Santos Refrigeração",
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Ilha de congelados com tampas de vidro em mercado",
       "Ilha de congelados no corredor do mercado",
+      "Ilha de congelados com tampa de vidro vista de cima",
       "Ilha de congelados com produtos e placas de preço"
     ],
     "visitaSemCusto": true
@@ -1860,7 +1847,6 @@
     "heroImageLabel": "Foto do ultra freezer / serviço",
     "gallery": [
       "/assets/trab-uf-1.webp",
-      "/assets/trab-uf-2.webp",
       "/assets/trab-uf-3.webp"
     ],
     "galleryFit": "cover",
@@ -1961,7 +1947,6 @@
     "galleryTrim": 9,
     "galleryAlts": [
       "Ultracongelador Klimaquip de inox em cozinha comercial",
-      "Painel de ultracongelador Klimaquip marcando 30 graus negativos",
       "Equipamento de inox da Klimaquip com painel digital"
     ],
     "visitaSemCusto": true
@@ -2078,7 +2063,6 @@
     "gallery": [
       "/assets/trab-refr-3.webp",
       "/assets/trab-refr-5.webp",
-      "/assets/trab-refr-2.webp",
       "/assets/trab-refr-1.webp",
       "/assets/trab-refr-6.webp",
       "/assets/trab-refr-4.webp"
@@ -2092,7 +2076,6 @@
     "galleryAlts": [
       "Refresqueira de dois reservatórios",
       "Refresqueira com suco de guaraná e açaí",
-      "Refresqueira com suco nos dois reservatórios",
       "Refresqueira com torneiras verdes no balcão",
       "Refresqueira de dois reservatórios vazia, depois do serviço",
       "Refresqueira vista de lado, com os reservatórios vazios"
@@ -2590,7 +2573,6 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-ac-5.webp",
       "/assets/trab-ac-6.webp",
       "/assets/trab-ac-7.webp",
       "/assets/trab-ac-8.webp",
@@ -2604,7 +2586,6 @@
     "galleryAlt": "Higienização de ar condicionado cassete em comércio pela Santos Refrigeração",
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Turbina de ar condicionado cassete vista por baixo, com sujeira acumulada",
       "Turbina de ar condicionado cassete removida para lavagem",
       "Moldura de ar condicionado cassete com sujeira escura antes da higienização",
       "Moldura de ar condicionado cassete depois da limpeza",
@@ -2737,7 +2718,7 @@
         "Ultra freezer",
         "/ultra-freezer.html",
         "snowflake",
-        "Conserto e manutenção de equipamentos de baixa temperatura."
+        "Conserto e manutenção de ultracongelador de cozinha."
       ],
       [
         "Máquina de gelo",
@@ -3109,9 +3090,8 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-ac-11.webp",
       "/assets/trab-ac-13.webp",
-      "/assets/trab-ac-4.webp"
+      "/assets/trab-ac-9.webp"
     ],
     "galleryCols": 3,
     "galleryAspect": "4 / 3",
@@ -3120,9 +3100,8 @@
     "galleryLead": "Aparelhos cassete e piso-teto de clientes no Rio e Grande Rio, abertos para manutenção durante o atendimento e remontados com teste de temperatura.",
     "galleryAlt": "Manutenção de ar condicionado cassete e piso-teto em comércio pela Santos Refrigeração",
     "galleryAlts": [
-      "Ar condicionado cassete aberto, com placa eletrônica e ventilador à mostra",
-      "Ar condicionado cassete montado no teto depois da manutenção",
-      "Unidade de ar condicionado com a grade de ventilação à mostra"
+      "Ar condicionado cassete montado no teto",
+      "Ar condicionado cassete aberto no teto, sem a turbina, durante a higienização"
     ]
   },
   "conserto-de-geladeira": {
@@ -3267,7 +3246,6 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-gcom-1.webp",
       "/assets/trab-gcom-2.webp",
       "/assets/trab-gcom-3.webp"
     ],
@@ -3278,10 +3256,10 @@
     "galleryFit": "cover",
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Geladeira de cinco portas de vidro na seção de frios e laticínios, depois do conserto",
       "Refrigerador inox de duas portas em restaurante, depois do conserto",
-      "Geladeira de portas de vidro vista por dentro, com prateleiras aramadas"
-    ]
+      "Geladeira comercial de portas de vidro vista por dentro, com prateleiras aramadas"
+    ],
+    "visitaSemCusto": true
   },
   "refrigeracao-cascadura": {
     "slug": "refrigeracao-cascadura",
@@ -3822,7 +3800,6 @@
       "<strong>Precisa de um técnico de refrigeração em São Gonçalo?</strong> Fale com a Santos Refrigeração pelo WhatsApp e informe qual equipamento precisa de atendimento.",
       "O comércio de São Gonçalo reúne mercados, açougues, padarias, bares e restaurantes em áreas movimentadas como Alcântara, Centro e Neves. Nesses estabelecimentos, os equipamentos de refrigeração trabalham por longos períodos e enfrentam aberturas frequentes de portas, reposição de mercadorias e variações de temperatura do ambiente.",
       "A Santos Refrigeração avalia o funcionamento do conjunto, não apenas o sintoma apresentado. Verificamos, conforme o equipamento, compressor, condensador, evaporador, ventilação, vedação, degelo, controles e componentes elétricos.",
-      "Nossos serviços incluem:",
       "A Santos Refrigeração presta serviços técnicos. <strong>Não vendemos equipamentos nem comercializamos peças avulsas.</strong>"
     ],
     "sections": [
@@ -3923,7 +3900,7 @@
       "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em SÃO GONÇALO. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes — refrigeração comercial em São Gonçalo",
+    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em São Gonçalo",
     "faq": [
       [
         "A Santos Refrigeração atende São Gonçalo?",
@@ -4000,7 +3977,6 @@
       "Atendemos Centro, 25 de Agosto, Jardim Primavera, Vila São Luís, Parque Lafaiete, Gramacho, Campos Elíseos, Pilar, Saracuruna, Imbariê, Xerém e outras regiões de Duque de Caxias.",
       "Duque de Caxias reúne operações de comércio, armazenamento, distribuição e indústria. Em depósitos de bebidas, atacados e empresas de alimentos, uma falha de refrigeração pode afetar uma quantidade significativa de mercadorias e comprometer a rotina de recebimento e expedição.",
       "Por isso, a avaliação técnica considera a capacidade do sistema, a frequência de abertura das portas, a entrada de produtos, a ventilação da unidade condensadora e as condições dos componentes.",
-      "A Santos Refrigeração realiza:",
       "Não comercializamos equipamentos nem vendemos peças avulsas. Nosso trabalho é exclusivamente técnico."
     ],
     "sections": [
@@ -4097,7 +4073,7 @@
       "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em DUQUE DE CAXIAS. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes — refrigeração comercial em Duque de Caxias",
+    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em Duque de Caxias",
     "faq": [
       [
         "A Santos Refrigeração atende Duque de Caxias?",
@@ -4175,7 +4151,6 @@
       "Nova Iguaçu concentra comércio, mercados, restaurantes, padarias, açougues e distribuidoras em diferentes bairros. O calor intenso da Baixada Fluminense, especialmente nos períodos mais quentes, aumenta a exigência sobre condensadores e sistemas de refrigeração.",
       "Quando o ar ao redor da unidade condensadora está muito quente ou a ventilação é insuficiente, a troca térmica perde eficiência. O equipamento pode demorar mais para atingir a temperatura, funcionar por períodos prolongados ou desarmar pela proteção térmica.",
       "Por isso, na avaliação técnica verificamos não apenas o compressor, mas também a limpeza do condensador, a ventilação do local, o evaporador, os controles e as condições gerais de instalação.",
-      "Nossos serviços incluem:",
       "A Santos Refrigeração é prestadora de serviços técnicos. Não vendemos equipamentos nem peças avulsas."
     ],
     "sections": [
@@ -4272,7 +4247,7 @@
       "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em NOVA IGUAÇU. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes — refrigeração comercial em Nova Iguaçu",
+    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em Nova Iguaçu",
     "faq": [
       [
         "A Santos Refrigeração atende Nova Iguaçu?",
@@ -4351,7 +4326,6 @@
       "Em lojas de rua e estabelecimentos com espaço reduzido, a posição dos equipamentos pode influenciar diretamente o funcionamento. Condensadores instalados muito próximos de paredes, dentro de depósitos fechados ou ao lado de outras fontes de calor podem ter dificuldade para dissipar o calor.",
       "Esse cenário pode provocar perda de rendimento ao longo do dia, funcionamento contínuo do compressor, superaquecimento e desligamentos por proteção térmica.",
       "Na visita, avaliamos as condições do equipamento e do ambiente. Dependendo do caso, a solução pode envolver manutenção, limpeza técnica, melhoria da ventilação ou adequação do posicionamento da unidade condensadora.",
-      "A Santos Refrigeração realiza:",
       "Não vendemos equipamentos nem peças avulsas. Nosso trabalho é exclusivamente de prestação de serviços técnicos."
     ],
     "sections": [
@@ -4440,7 +4414,7 @@
       "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em SÃO JOÃO DE MERITI. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes — refrigeração comercial em São João de Meriti",
+    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em São João de Meriti",
     "faq": [
       [
         "A Santos Refrigeração atende São João de Meriti?",
@@ -4519,7 +4493,6 @@
       "Bares, restaurantes, quadras e estabelecimentos que trabalham com bebidas precisam de refrigeração confiável, principalmente em períodos de maior movimento, eventos e datas comemorativas.",
       "Quando a chopeira começa a servir bebida quente ou com excesso de espuma, a cervejeira perde rendimento ou a máquina de gelo não acompanha a demanda, a operação pode ser prejudicada.",
       "A Santos Refrigeração atende equipamentos de refrigeração comercial e avalia as condições de funcionamento para identificar a causa do problema.",
-      "Nossos serviços incluem:",
       "A empresa presta serviços técnicos e não comercializa equipamentos nem peças avulsas."
     ],
     "sections": [
@@ -4609,7 +4582,7 @@
       "<strong>Diagnóstico técnico e preço fechado antes de começar.</strong>"
     ],
     "waMessage": "Olá! Preciso de atendimento de refrigeração em NILÓPOLIS. Vou informar o bairro, o equipamento e o que está acontecendo.",
-    "faqTitle": "Perguntas frequentes — refrigeração comercial em Nilópolis",
+    "faqTitle": "Perguntas frequentes sobre refrigeração comercial em Nilópolis",
     "faq": [
       [
         "A Santos Refrigeração atende Nilópolis?",
@@ -4681,7 +4654,7 @@
     "highlight": "PMOC",
     "heroLead": "Se a sua loja, escritório ou clínica tem vários aparelhos de ar condicionado, é bem provável que você precise de um PMOC, e muita gente só descobre isso quando a fiscalização bate na porta. A Santos Refrigeração cuida de tudo: levanta os aparelhos, monta o plano com responsável técnico e faz as manutenções no prazo, com os registros organizados para quando pedirem.",
     "heroImageLabel": "PMOC de ar condicionado — Santos Refrigeração",
-    "servicesTitle": "PMOC sem dor de cabeça",
+    "servicesTitle": "O que é o PMOC e como cuidamos dele",
     "intro": [
       "PMOC é o Plano de Manutenção, Operação e Controle dos sistemas de ar-condicionado. Na prática, é o documento que diz o que precisa ser limpo e verificado em cada aparelho, de quanto em quanto tempo e quem responde por isso. A Lei 13.589, de 2018, tornou o plano obrigatório para edifícios de uso público e coletivo, com um objetivo simples: cuidar do ar que as pessoas respiram lá dentro.",
       "Ter o papel não basta. O PMOC precisa ser seguido: as limpezas e verificações têm que acontecer no prazo, e cada visita fica registrada. É aí que muita empresa se enrola, porque o plano foi feito uma vez e ficou na gaveta. A gente cuida das duas partes: monta o plano e faz a manutenção que ele pede, deixando tudo anotado.",
@@ -4963,21 +4936,20 @@
       ]
     ],
     "gallery": [
-      "/assets/trab-cf-3.webp",
-      "/assets/trab-cf-4.webp",
-      "/assets/trab-cfi-3.webp"
+      "/assets/trab-cfi-3.webp",
+      "/assets/trab-cf-7.webp"
     ],
     "galleryCols": 3,
     "galleryFit": "cover",
     "galleryAspect": "4 / 3",
     "galleryAlts": [
-      "Evaporador de quatro ventiladores no teto de câmara fria, com tubulação de dreno",
-      "Evaporador de câmara fria sobre prateleiras com mercadoria estocada",
-      "Quadro de comando de câmara fria com controle de degelo"
+      "Quadro de comando de câmara fria com controle de degelo",
+      "Evaporador de dois ventiladores no teto de câmara fria"
     ],
     "galleryTitle": "Câmaras frias que cuidamos",
     "galleryLead": "Evaporador, dreno e quadro de comando: são os pontos que mais conferimos em cada visita de manutenção.",
-    "galleryAlt": "Manutenção de câmara fria pela Santos Refrigeração Comercial"
+    "galleryAlt": "Manutenção de câmara fria pela Santos Refrigeração Comercial",
+    "visitaSemCusto": true
   },
   "contrato-de-manutencao-refrigeracao": {
     "slug": "contrato-de-manutencao-refrigeracao",
@@ -5090,19 +5062,19 @@
       "/assets/trab-ilha-1.webp",
       "/assets/trab-cf-2.webp",
       "/assets/trab-balcao-3.webp",
-      "/assets/trab-mg-5.webp"
+      "/assets/trab-ac-2.webp"
     ],
     "galleryCols": 3,
     "galleryTitle": "Equipamentos que a equipe já atendeu",
     "galleryLead": "Fotos de atendimentos da Santos em comércios.",
     "galleryAlt": "Equipamento de refrigeração comercial atendido pela Santos",
     "galleryAlts": [
-      "Geladeiras de frios e laticínios em mercado",
+      "Geladeira comercial de cinco portas de vidro na seção de frios e laticínios de um mercado",
       "Máquina de gelo aberta durante o conserto",
-      "Ilha de congelados em loja",
-      "Evaporador dentro de uma câmara fria",
-      "Balcão refrigerado de açougue com carnes",
-      "Técnico da Santos uniformizado instalando equipamento"
+      "Ilha de congelados com tampas de vidro em mercado",
+      "Evaporador de quatro ventiladores no teto de câmara fria com mercadoria estocada",
+      "Balcão refrigerado de açougue com carnes expostas",
+      "Ar condicionado piso teto acima da seção de legumes"
     ],
     "ctaTitle": "Quer uma proposta de contrato de manutenção?",
     "waMessage": "Olá! Quero uma proposta de contrato de manutenção. Tenho aproximadamente ___ equipamentos em ___ (bairro ou cidade).",
@@ -5190,7 +5162,6 @@
       }
     ],
     "gallery": [
-      "/assets/trab-gcom-1.webp",
       "/assets/trab-balcao-3.webp",
       "/assets/trab-ilha-1.webp",
       "/assets/trab-ilha-4.webp",
@@ -5202,12 +5173,11 @@
     "galleryLead": "Fotos de atendimentos da Santos em mercados e comércios.",
     "galleryAlt": "Equipamento de mercado atendido pela Santos",
     "galleryAlts": [
-      "Geladeiras de frios e laticínios em mercado",
-      "Balcão refrigerado de açougue com carnes",
-      "Ilha de congelados com tampas de vidro",
-      "Ilha de congelados abastecida em mercado",
-      "Ilhas de congelados no corredor da loja",
-      "Evaporador dentro de uma câmara fria"
+      "Balcão refrigerado de açougue com carnes expostas",
+      "Ilha de congelados com tampas de vidro em mercado",
+      "Ilha de congelados com produtos e placas de preço",
+      "Ilha de congelados no corredor do mercado",
+      "Evaporador de quatro ventiladores no teto de câmara fria com mercadoria estocada"
     ],
     "signsTitle": "O que o gerente do supermercado deve observar",
     "signs": [
@@ -5323,24 +5293,24 @@
       }
     ],
     "gallery": [
-      "/assets/trab-mg-5.webp",
       "/assets/trab-mg-2.webp",
-      "/assets/trab-mg-6.webp",
-      "/assets/trab-ch-4.webp",
+      "/assets/trab-mg-7.webp",
+      "/assets/trab-ch-5.webp",
       "/assets/trab-mg-4.webp",
-      "/assets/trab-cf-2.webp"
+      "/assets/trab-cf-2.webp",
+      "/assets/trab-ac-13.webp"
     ],
     "galleryCols": 3,
     "galleryTitle": "Equipamentos que já atendemos",
     "galleryLead": "Fotos de atendimentos da Santos em comércios.",
     "galleryAlt": "Equipamento atendido pela Santos",
     "galleryAlts": [
-      "Técnico da Santos instalando máquina de gelo sob a bancada",
       "Máquina de gelo aberta durante o conserto",
-      "Técnico com máquina de gelo de embutir aberta",
-      "Chopeira instalada em bancada de bar",
-      "Depósito de máquina de gelo com gelo pronto",
-      "Evaporador dentro de uma câmara fria"
+      "Máquina de gelo de embutir em inox antes de entrar no nicho",
+      "Chopeira embutida em bancada, com cuba de inox e torre",
+      "Depósito de gelo de máquina de gelo com gelo pronto",
+      "Evaporador de quatro ventiladores no teto de câmara fria com mercadoria estocada",
+      "Ar condicionado cassete montado no teto"
     ],
     "ctaTitle": "Quer uma proposta para o seu hotel ou pousada?",
     "waMessage": "Olá! Trabalho em um hotel ou pousada em ___ (bairro ou cidade) e quero uma proposta de manutenção dos equipamentos de refrigeração.",

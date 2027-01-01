@@ -120,7 +120,7 @@ const dados = [
 <section class="faixa aco"><div class="w"><div class="cab"><h2 class="h2">{d.galleryTitle || 'Serviços de chopeira que já executamos'}</h2><p>{d.galleryLead || 'Instalações e manutenções reais feitas pela nossa equipe.'}</p></div>
 <div class={'fts n' + n}>
 {d.gallery.map((src, i) => (
-  <a href={'#foto-' + d.slug + '-' + i}><img src={src} srcset={IMG[src] && IMG[src].p ? IMG[src].p + ' 480w, ' + src + ' ' + IMG[src].w + 'w' : undefined} sizes={IMG[src] && IMG[src].p ? '(max-width: 860px) 50vw, 600px' : undefined} width={IMG[src] ? IMG[src].w : 720} height={IMG[src] ? IMG[src].h : 540} alt={(d.galleryAlts && d.galleryAlts[i]) || ((d.galleryAlt || 'Serviço de chopeira realizado pela Santos Refrigeração') + ' ' + (i + 1))} loading="lazy" decoding="async" style={'object-position:' + ((d.galleryPos && d.galleryPos[i]) || 'center')}></a>
+  <a href={'#foto-' + d.slug + '-' + i}><img src={src} srcset={IMG[src] && IMG[src].p ? IMG[src].p + ' 480w, ' + src + ' ' + IMG[src].w + 'w' : undefined} sizes={IMG[src] && IMG[src].p ? (i === 0 && (n === 3 || n === 5) ? '(max-width: 860px) 95vw, 600px' : '(max-width: 860px) 50vw, 600px') : undefined} width={IMG[src] ? IMG[src].w : 720} height={IMG[src] ? IMG[src].h : 540} alt={(d.galleryAlts && d.galleryAlts[i]) || ((d.galleryAlt || 'Serviço de chopeira realizado pela Santos Refrigeração') + ' ' + (i + 1))} loading="lazy" decoding="async" style={'object-position:' + ((d.galleryPos && d.galleryPos[i]) || 'center')}></a>
 ))}
 </div></div></section>
 )}

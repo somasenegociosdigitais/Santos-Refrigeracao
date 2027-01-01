@@ -92,7 +92,7 @@ export const GRADE_HOME = [
     ['Tubulação', '/tubulacao-ar-condicionado.html'],
     ['PMOC', '/pmoc.html'],
   ]],
-  ['/assets/icon-p-geladeira.webp', 'Geladeira comercial', 'Conserto e manutenção de geladeira e refrigerador comercial, cervejeira, expositor de bebidas e freezer.', '/geladeira-comercial.html', [
+  ['/assets/icon-p-geladeira.webp', 'Geladeira comercial', 'Conserto e manutenção de refrigeradores comerciais para restaurantes, mercados, padarias e outros negócios de alimentação.', '/geladeira-comercial.html', [
     ['Expositor de bebidas', '/expositor-de-bebidas.html'],
     ['Cervejeira', '/cervejeira.html'],
     ['Geladeira industrial', '/conserto-de-geladeira.html'],
@@ -102,7 +102,7 @@ export const GRADE_HOME = [
   ['/assets/icon-p-ilha.webp', 'Ilha de congelados', 'Manutenção de ilhas de congelados e expositores usados em mercados e estabelecimentos comerciais.', '/ilha-de-congelados.html'],
   ['/assets/icon-p-ultra-freezer.webp', 'Ultra freezer', 'Conserto e manutenção de ultra freezer de cozinha, também chamado de ultracongelador.', '/ultra-freezer.html'],
   ['/assets/icon-p-refresqueira.webp', 'Refresqueira', 'Conserto e manutenção de refresqueira para lanchonete, comércio e evento.', '/refresqueira.html'],
-  ['/assets/icon-p-maquina-gelo.webp', 'Máquina de gelo', 'Diagnóstico, conserto e manutenção de máquinas de gelo comerciais.', '/maquina-de-gelo.html'],
+  ['/assets/icon-p-maquina-gelo.webp', 'Máquina de gelo', 'Diagnóstico técnico, conserto e manutenção de máquinas de gelo para bares, restaurantes, hotéis e outros comércios.', '/maquina-de-gelo.html'],
   ['/assets/icon-p-adega.webp', 'Adega climatizada de vinhos', 'Manutenção e instalação de adega climatizada de vinhos.', '/adega-vinhos.html'],
 ];
 
