@@ -100,7 +100,7 @@ export const GRADE_HOME = [
   ]],
   ['/assets/icon-balcao-foto.webp', 'Balcão refrigerado', 'Conserto e manutenção de balcões refrigerados, vitrines e balcões de frios, açougue, pescado e alimentos.', '/balcao-refrigerado.html'],
   ['/assets/icon-p-ilha.webp', 'Ilha de congelados', 'Manutenção de ilhas de congelados e expositores usados em mercados e estabelecimentos comerciais.', '/ilha-de-congelados.html'],
-  ['/assets/icon-p-ultra-freezer.webp', 'Ultra freezer', 'Conserto e manutenção de ultra freezer e equipamento de baixa temperatura.', '/ultra-freezer.html'],
+  ['/assets/icon-p-ultra-freezer.webp', 'Ultra freezer', 'Conserto e manutenção de ultra freezer de cozinha, também chamado de ultracongelador.', '/ultra-freezer.html'],
   ['/assets/icon-p-refresqueira.webp', 'Refresqueira', 'Conserto e manutenção de refresqueira para lanchonete, comércio e evento.', '/refresqueira.html'],
   ['/assets/icon-p-maquina-gelo.webp', 'Máquina de gelo', 'Diagnóstico, conserto e manutenção de máquinas de gelo comerciais.', '/maquina-de-gelo.html'],
   ['/assets/icon-p-adega.webp', 'Adega climatizada de vinhos', 'Manutenção e instalação de adega climatizada de vinhos.', '/adega-vinhos.html'],

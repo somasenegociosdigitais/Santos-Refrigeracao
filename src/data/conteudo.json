@@ -1052,7 +1052,7 @@
       ],
       [
         "Vocês consertam freezer comercial?",
-        "Sim. Freezer horizontal e vertical tem página própria: veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. Para equipamento que trabalha abaixo de -40 °C, veja <a href=\"/ultra-freezer.html\">ultra freezer</a>."
+        "Sim. Freezer horizontal e vertical tem página própria: veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. Para ultracongelador de cozinha, veja <a href=\"/ultra-freezer.html\">ultra freezer</a>."
       ],
       [
         "Vale a pena consertar ou é melhor trocar?",
@@ -1108,7 +1108,7 @@
     "servicesTitle": "Conserto de freezer comercial que não congela",
     "intro": [
       "Freezer comercial trabalha abaixo de zero, com referência de −18 °C ou menos para congelados. Quando ele perde rendimento, o produto não derrete de uma vez: amolece, forma cristais de gelo e a perda só aparece dias depois. Por isso o conserto de freezer comercial começa pela medição: temperatura interna, pressão do gás e corrente do compressor.",
-      "Atendemos freezer horizontal de tampa cega e de tampa de vidro, freezer vertical de porta cega e de porta de vidro, conservador de sorvete e de gelo e freezer de dupla ação. Equipamento que trabalha abaixo de −40 °C tem página própria, a de <a href=\"/ultra-freezer.html\">ultra freezer</a>, e o móvel aberto do mercado está em <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>.",
+      "Atendemos freezer horizontal de tampa cega e de tampa de vidro, freezer vertical de porta cega e de porta de vidro, conservador de sorvete e de gelo e freezer de dupla ação. Ultracongelador de cozinha tem página própria, a de <a href=\"/ultra-freezer.html\">ultra freezer</a>, e o móvel aberto do mercado está em <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>.",
       "Os defeitos mais comuns são gelo em excesso, tampa ou porta que não veda, motor que não desliga, compressor que não parte e perda de frio por vazamento de gás. As causas são parecidas com as do guia <a href=\"/blog/geladeira-comercial-nao-gela.html\">geladeira comercial não gela</a>.",
       "Se você procurou por assistência técnica de freezer ou técnico de freezer comercial no Rio de Janeiro, o serviço é este. Para geladeira e refrigerador de duas a seis portas, veja <a href=\"/geladeira-comercial.html\">conserto de geladeira comercial</a>."
     ],
@@ -1825,7 +1825,7 @@
         "title": "Freezers e expositores que atendemos",
         "body": [
           "Freezer também tem subtipos, cada um com temperatura de trabalho e compressor próprios: o de conservação de alimentos, o de congelamento, o freezer horizontal de estoque, o freezer de sorvete e o expositor de sorvete — aquele modelo comum em padarias e mercados, como os usados para produtos Nestlé —, além da cervejeira, o expositor de cerveja desenvolvido para trabalhar em temperatura mais baixa que um refrigerador comum.",
-          "Quem procura técnico de freezer encontra aqui o mesmo serviço da ilha: diagnóstico com medição e preço fechado. Para equipamento de baixa temperatura, abaixo de -40 °C, veja a página de <a href=\"/ultra-freezer.html\">ultra freezer</a>; para o expositor vertical de bebidas, veja a de <a href=\"/expositor-de-bebidas.html\">expositor de bebidas</a>, e para a cervejeira, a de <a href=\"/cervejeira.html\">conserto de cervejeira</a>."
+          "Quem procura técnico de freezer encontra aqui o mesmo serviço da ilha: diagnóstico com medição e preço fechado. Para ultracongelador de cozinha, veja a página de <a href=\"/ultra-freezer.html\">ultra freezer</a>; para o expositor vertical de bebidas, veja a de <a href=\"/expositor-de-bebidas.html\">expositor de bebidas</a>, e para a cervejeira, a de <a href=\"/cervejeira.html\">conserto de cervejeira</a>."
         ]
       }
     ],
@@ -1853,10 +1853,10 @@
     "icon": "thermometer-snowflake",
     "eyebrow": "Ultra freezer",
     "metaTitle": "Conserto de ultra freezer no Rio de Janeiro",
-    "metaDescription": "Conserto e manutenção de ultra freezer e equipamento de baixa temperatura no Rio e Grande Rio, abaixo de -40 °C. Diagnóstico com medição.",
+    "metaDescription": "Conserto e manutenção de ultra freezer e ultracongelador de cozinha no Rio e Grande Rio. Diagnóstico com medição e preço antes do serviço.",
     "heroTitle": "Conserto e manutenção de ultra freezer no Rio e Grande Rio",
     "highlight": "ultra freezer",
-    "heroLead": "Ultra freezer exige precisão de temperatura e confiabilidade total — não há margem para oscilação com o seu conteúdo. Fazemos manutenção preventiva e corretiva e conserto especializado de ultra freezers e equipamentos de baixa temperatura de laboratórios, clínicas, indústrias e comércios em todo o Rio e Grande Rio.",
+    "heroLead": "A Santos Refrigeração faz conserto e manutenção de ultra freezer de cozinha, também chamado de ultracongelador, no Rio de Janeiro e Grande Rio. Atendemos restaurantes, padarias, confeitarias, sorveterias, hotéis e cozinhas industriais.",
     "heroImageLabel": "Foto do ultra freezer / serviço",
     "gallery": [
       "/assets/trab-uf-1.webp",
@@ -1864,88 +1864,92 @@
       "/assets/trab-uf-3.webp"
     ],
     "galleryFit": "cover",
-    "galleryTitle": "Equipamentos de ultra freezer que já atendemos",
-    "galleryLead": "Equipamentos de clientes no Rio e Grande Rio, com a temperatura conferida no painel depois do serviço.",
-    "galleryAlt": "Ultra freezer atendido pela Santos Refrigeração",
-    "servicesTitle": "Manutenção de ultra freezer abaixo de -40 °C",
+    "galleryTitle": "Equipamentos que já atendemos",
+    "galleryLead": "Fotos feitas pela equipe no local do cliente.",
+    "galleryAlt": "Equipamento atendido pela Santos Refrigeração",
+    "servicesTitle": "Conserto de ultracongelador: o que o técnico verifica",
     "intro": [
-      "O ultra freezer opera em temperaturas muito baixas (frequentemente abaixo de -40 °C) e protege conteúdos sensíveis e de alto valor. Isso exige compressores em cascata, isolamento reforçado e controle eletrônico preciso — qualquer oscilação pode comprometer todo o conteúdo, por isso o acompanhamento técnico é essencial.",
-      "Na manutenção preventiva verificamos a carga de gás e microvazamentos, testamos os estágios de compressão, o controle eletrônico e os alarmes, limpamos o condensador e inspecionamos a vedação. Monitoramos a estabilidade da temperatura para garantir que o equipamento se mantenha na faixa programada.",
-      "Na corretiva atuamos com urgência: equipamento que não atinge a temperatura, oscilações, alarme disparado, excesso de gelo ou ruído — com troca de compressor, recarga de gás, reparo de controle eletrônico, vedação e parte elétrica. Diagnóstico e preço fechado antes de começar, com garantia no reparo e prioridade no atendimento.",
-      "Se você procurou técnico de ultra freezer ou assistência técnica de freezer de baixa temperatura, é este o serviço — e, como o conteúdo pode se perder, avaliamos também o atendimento fora do horário comercial. Se o seu equipamento é um freezer de comércio comum, de −18 °C, veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. Para estoque de congelados em temperatura comum, veja também a <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>; para volume maior, a <a href=\"/camara-fria.html\">câmara fria</a>."
+      "O ultracongelador baixa a temperatura do alimento muito depressa, com ar bem frio e ventilação forte. Congelar rápido ajuda a manter a textura e a qualidade do alimento depois de descongelado. Por isso ele é usado para congelar pão, massa, doce, sorvete, carne e comida pronta.",
+      "Quando o ciclo começa a demorar mais do que o normal, a causa pode ser gelo no evaporador, ventilador fraco, condensador sujo, porta que não veda, sensor com defeito ou vazamento de gás. O técnico mede temperatura, pressão e corrente elétrica para encontrar a causa antes de trocar qualquer peça.",
+      "Na manutenção preventiva, limpamos o condensador, conferimos ventiladores, degelo, sensores e vedação da porta e testamos o ciclo. No conserto, você recebe o diagnóstico e o preço fechado antes de começar, e o serviço tem garantia.",
+      "O ultracongelador serve para congelar rápido, e não para guardar estoque. Para guardar os produtos depois de congelados, veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>, <a href=\"/ilha-de-congelados.html\">ilha de congelados</a> ou <a href=\"/camara-fria.html\">câmara fria</a>."
     ],
     "servicesListTitle": "Nossos serviços",
     "services": [
       "Manutenção preventiva programada",
-      "Manutenção corretiva de emergência",
-      "Diagnóstico de baixa temperatura e estabilidade",
-      "Troca de compressor (sistema em cascata)",
-      "Recarga e reparo de vazamento de gás",
-      "Reparo de controle eletrônico e alarmes",
+      "Conserto de ultra freezer de cozinha",
+      "Conserto de ultracongelador",
+      "Diagnóstico do ciclo de congelamento",
+      "Troca de compressor",
+      "Localização de vazamento e recarga de gás",
+      "Reparo de painel e controle eletrônico",
+      "Troca de sensor de temperatura",
       "Limpeza técnica do condensador",
-      "Substituição de vedação e componentes",
-      "Reparo de parte elétrica",
-      "Ajuste e calibração de temperatura",
-      "Monitoramento de desempenho",
-      "Contrato de manutenção regular"
+      "Reparo de ventilador e sistema de degelo",
+      "Troca de borracha da porta",
+      "Contrato de manutenção"
     ],
     "signsTitle": "Sinais de que o ultra freezer precisa de atenção",
     "signs": [
       [
         "thermometer-sun",
-        "Não atinge a temperatura",
-        "O equipamento não chega à baixa temperatura programada."
+        "Ciclo demorando mais",
+        "O alimento leva mais tempo do que antes para congelar."
       ],
       [
         "alert-triangle",
-        "Alarme ou oscilação",
-        "Variações de temperatura colocam o conteúdo em risco."
+        "Alarme ou erro no painel",
+        "Pode ser sensor, porta aberta ou temperatura fora do programado."
       ],
       [
         "snowflake",
-        "Excesso de gelo",
-        "Acúmulo de gelo compromete o desempenho e o espaço."
+        "Gelo em excesso",
+        "Gelo no evaporador atrapalha a passagem do ar frio."
       ],
       [
         "volume-2",
-        "Ruído ou vibração",
-        "Barulho fora do normal indica desgaste de componentes."
+        "Barulho fora do normal",
+        "Ventilador ou compressor pode estar com desgaste."
       ],
       [
         "zap",
-        "Consumo elevado",
-        "Aumento no consumo aponta perda de eficiência do sistema."
+        "Conta de luz subindo",
+        "Condensador sujo ou porta mal vedada faz o motor trabalhar mais."
       ],
       [
         "power",
-        "Desarma sozinho",
-        "Desligamentos comprometem conteúdo de alto valor."
+        "Desliga sozinho",
+        "Pode ser superaquecimento, falta de ventilação ou problema elétrico."
       ]
     ],
     "ctaTitle": "Ultra freezer com problema? Fale conosco agora.",
     "waMessage": "Olá! Preciso de atendimento para ULTRA FREEZER. Vou descrever o que está acontecendo com o equipamento e gostaria de agendar o diagnóstico.",
     "faqTitle": "Dúvidas sobre ultra freezer",
-    "emergency": "Ultra freezer parado gera prejuízo por hora — mercadoria em risco e operação travada. Quando o equipamento não pode ficar parado, avaliamos o atendimento também fora do horário comercial. Ligue para confirmar a disponibilidade.",
+    "emergency": "Ultracongelador sem funcionar pode parar a produção da cozinha. Quando o equipamento não pode ficar parado, avaliamos o atendimento também fora do horário comercial. Ligue para confirmar a disponibilidade.",
     "faq": [
       [
-        "Vocês atendem fora do horário comercial?",
-        "Avaliamos, sim, quando o equipamento não pode ficar parado, como câmara fria, ultra freezer e ilha de congelados. Ligue para explicar o caso e confirmar a disponibilidade."
+        "Qual a diferença entre ultra freezer e freezer comum?",
+        "O ultra freezer de cozinha, ou ultracongelador, congela o alimento rápido, com ar muito frio e ventilação forte. O freezer comum serve para guardar o que já está congelado."
       ],
       [
-        "O ultra freezer parou de atingir a temperatura. O que fazer?",
-        "Como o conteúdo costuma ser sensível, tratamos como urgência. As causas mais comuns são gás baixo por vazamento, falha em um dos estágios de compressão, controle eletrônico desregulado ou condensador sujo. Fazemos o diagnóstico completo para restabelecer a faixa correta."
+        "Por que o ultracongelador demora para congelar?",
+        "As causas mais comuns são gelo no evaporador, ventilador fraco, condensador sujo, porta mal vedada e vazamento de gás. Alimento quente demais ou em quantidade acima da capacidade também aumenta o tempo do ciclo."
+      ],
+      [
+        "O alarme do ultracongelador disparou. O que fazer?",
+        "Veja se a porta está bem fechada e anote o que aparece no painel. Se o alarme continuar, mande a foto do painel e o modelo do equipamento pelo WhatsApp para agendar o diagnóstico."
       ],
       [
         "Com que frequência fazer manutenção preventiva?",
-        "Por se tratar de equipamento crítico, recomendamos manutenção preventiva periódica e, quando possível, monitoramento da estabilidade da temperatura. A preventiva reduz o risco de perda do conteúdo."
+        "Depende do uso. Equipamento que funciona todos os dias, em cozinha quente ou com farinha e gordura no ar, precisa de limpeza com mais frequência. O intervalo é definido depois da primeira visita."
       ],
       [
-        "Vocês atendem laboratórios e clínicas?",
-        "Sim. Atendemos ultra freezers e equipamentos de baixa temperatura de laboratórios, clínicas, indústrias e comércios, com diagnóstico técnico e garantia no serviço."
+        "Vocês atendem ultra freezer de laboratório?",
+        "Esse é outro tipo de equipamento, feito para temperaturas ainda mais baixas. Envie marca, modelo e temperatura de trabalho pelo WhatsApp, e confirmamos se conseguimos atender."
       ],
       [
-        "O alarme do equipamento disparou. É grave?",
-        "O alarme sinaliza oscilação fora da faixa segura e deve ser tratado imediatamente. Atendemos com prioridade para identificar a causa — gás, compressão, controle ou vedação — e estabilizar a temperatura."
+        "Vocês atendem fora do horário comercial?",
+        "Avaliamos, sim, quando o equipamento não pode ficar parado, como câmara fria, ultra freezer e ilha de congelados. Ligue para explicar o caso e confirmar a disponibilidade."
       ],
       [
         "Vocês cobram pela visita?",
@@ -1956,9 +1960,9 @@
     "galleryAspect": "4 / 3",
     "galleryTrim": 9,
     "galleryAlts": [
-      "Ultra freezer de inox em cozinha comercial",
-      "Display de ultra freezer marcando 30 graus negativos",
-      "Ultra freezer de inox com display digital"
+      "Ultracongelador Klimaquip de inox em cozinha comercial",
+      "Painel de ultracongelador Klimaquip marcando 30 graus negativos",
+      "Equipamento de inox da Klimaquip com painel digital"
     ],
     "visitaSemCusto": true
   },
@@ -3259,7 +3263,7 @@
       ],
       [
         "Vocês consertam freezer também?",
-        "Sim. Para freezer vertical e horizontal de uso comercial, veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. Para operações que trabalham abaixo de -40 °C, veja <a href=\"/ultra-freezer.html\">ultra freezer</a>."
+        "Sim. Para freezer vertical e horizontal de uso comercial, veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. Para ultracongelador de cozinha, veja <a href=\"/ultra-freezer.html\">ultra freezer</a>."
       ]
     ],
     "gallery": [
