@@ -47,11 +47,10 @@ const jsonld = [
 .blog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .blog-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);overflow:hidden;text-decoration:none;transition:transform var(--dur-base) var(--ease-out),box-shadow var(--dur-base) var(--ease-out)}
 .blog-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);text-decoration:none}
-.blog-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.blog-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
 @media (max-width:960px){.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.blog-grid{grid-template-columns:1fr}}
 .blog-grid{gap:40px 24px}.blog-card{background:none;border:0;border-radius:0}.blog-card:hover{transform:none}.blog-card:hover h2{text-decoration:underline;text-underline-offset:5px}.blog-card img{border-radius:4px}
-.blog-card:first-child{grid-column:span 2}.blog-card:first-child img{aspect-ratio:16/8.6}@media(max-width:560px){.blog-card:first-child{grid-column:auto}.blog-card:first-child img{aspect-ratio:4/3}}
 </style>
 
 </Base>
