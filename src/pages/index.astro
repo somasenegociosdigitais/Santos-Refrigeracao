@@ -182,8 +182,7 @@ const sint = ['Não está gelando', 'Não liga', 'Desliga sozinho', 'Vazando ág
     var m = { conserto: 'Olá! Tenho ' + e + ' com problema: ' + s.toLowerCase() + '. Podem me atender?', manutencao: 'Olá! Preciso de manutenção em ' + e + '. Podem me atender?', instalacao: 'Olá! Quero instalar ' + e + '. Podem me atender?', contrato: 'Olá! Quero uma proposta de contrato de manutenção. Tenho ' + e + ' e outros equipamentos.', avaliacao: 'Olá! Tenho ' + e + ' e preciso da avaliação de um técnico. Podem me atender?' }[p];
     tx.textContent = m; ir.setAttribute('data-pedido', m); ir.href = 'https://wa.me/5521967826279?text=' + encodeURIComponent(m);
   }
-  var zf = document.querySelector('[data-origem="flutuante"]') || document.querySelector('.zap-flutuante');
-  if (zf && window.IntersectionObserver) new IntersectionObserver(function (v) { zf.style.visibility = v[0].isIntersecting ? 'hidden' : ''; }).observe(document.querySelector('.msg'));
+  if (window.IntersectionObserver) new IntersectionObserver(function (v) { var z = document.querySelector('[data-origem="flutuante"]'); if (z) z.style.visibility = v[0].isIntersecting ? 'hidden' : ''; }).observe(document.querySelector('.msg'));
   fm.addEventListener('change', monta); fm.addEventListener('submit', function (e) { e.preventDefault(); }); monta();
 })();
 </script>
