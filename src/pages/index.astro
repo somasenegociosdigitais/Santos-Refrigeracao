@@ -90,6 +90,7 @@ const sint = ['Não está gelando', 'Não liga', 'Desliga sozinho', 'Vazando ág
 <h1>Refrigeração comercial no Rio de Janeiro e Grande Rio</h1>
 <p class="lead">A <strong>Santos Refrigeração Comercial</strong> instala, conserta e faz manutenção para bares, restaurantes, mercados, açougues, padarias, distribuidoras e cozinhas profissionais. O técnico avalia o equipamento, explica a causa do defeito e informa o preço antes de começar.</p>
 <div class="bts"><a class="b" href="#pedido"><Icone nome="message-circle" tam={20} />Pedir atendimento</a></div>
+<ul class="prova"><li>12 anos de mercado</li><li>Visita sem custo para empresas</li><li>Oficina em Cascadura</li></ul>
 <div class="esc-t"><p id="leg" aria-live="polite"><b>{temps[0][1]}</b>Temperatura no momento da foto, feita pela equipe durante um atendimento.</p>
 <div class="reg" role="group" aria-label="Escolha a temperatura">{temps.map(([f, l, r, x], i) => (<button type="button" style={'left:' + x + '%'} aria-pressed={i === 0 ? 'true' : 'false'} data-l={l}>{r}</button>))}</div></div>
 </div><figure id="fotos">{temps.map(([f, l, r, x, alt, pos], i) => (<img class={i === 0 ? 'on' : ''} src={P + f + '.webp'} alt={alt} width="1200" height="900" style={'object-position:' + pos} loading={i ? 'lazy' : 'eager'} fetchpriority={i ? 'low' : 'high'}>))}</figure></section>
@@ -170,6 +171,7 @@ const sint = ['Não está gelando', 'Não liga', 'Desliga sozinho', 'Vazando ág
 .ped,.com{grid-template-columns:minmax(0,1fr)}.gs{gap:28px 14px}.gs article{grid-column:span 6}.gs .x,.gs .y{grid-column:1/-1}.gs figure{height:185px}.gs .x figure,.gs .y figure{height:280px}.gs h3{font-size:19px}
 .emp{grid-template-columns:1fr 1fr}.emp a:first-child{grid-column:1/-1;min-height:0;padding:44px 18px}.emp a{min-height:250px;padding:18px}.emp h3{font-size:20px}.com figure{min-height:0;height:96vw;max-height:520px}}
 #fped [hidden]{display:none}@media(max-width:860px){#fped .ch{gap:6px}#fped .ch span{padding:9px 11px;font-size:15.5px;min-height:44px}}
+.prova{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;color:#fff}.prova li{padding-left:16px;position:relative}.prova li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;background:var(--laranja)}@media(max-width:860px){.prova{order:2;margin:16px 18px 0}}
 </style>
 <script is:inline>
 (function () {

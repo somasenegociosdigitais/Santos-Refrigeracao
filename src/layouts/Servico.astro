@@ -61,6 +61,8 @@ const TERMO_SERVICO = { 'camara-fria': 'c\u00e2mara fria', 'instalacao-de-camara
 const termoCidade = TERMO_SERVICO[d.slug];
 const paragrafoCidades = termoCidade ? 'Atendimento de ' + termoCidade + ' tamb\u00e9m em ' + CIDADES.map(([c, sl], i) => (i === CIDADES.length - 1 ? 'e ' : '') + '<a href="/' + sl + '.html" style="' + estiloElo + '">' + c + '</a>').join(', ').replace(', e ', ' e ') + '.' : '';
 const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', ') + ' e ' + elos[elos.length - 1]) + '.';
+// Páginas para empresas fecham com foto de atendimento no lugar do mascote.
+const FOTO_FIM = { 'contrato-de-manutencao-refrigeracao': ['/assets/premium/tecnico.webp', 'Técnico da Santos uniformizado durante um atendimento'], 'refrigeracao-para-supermercados': ['/assets/premium/tecnico.webp', 'Técnico da Santos uniformizado durante um atendimento'], 'refrigeracao-para-hoteis': ['/assets/trab-mg-6.webp', 'Técnico com máquina de gelo de embutir aberta'] };
 const an = ANIMACOES[d.slug];
 const capa = CAPAS[d.slug] || (d.gallery && d.gallery[0]) || '/assets/premium/tecnico.webp';
 const capaAlt = ALTS[capa] || (d.gallery && d.galleryAlts && d.galleryAlts[d.gallery.indexOf(capa)]) || d.title + ', atendimento da Santos Refrigeração';
@@ -143,5 +145,5 @@ const dados = [
 {d.faq && d.faq.length > 0 && (
 <section class="faixa"><div class="w duv"><h2 class="h2">{d.faqTitle || ('Dúvidas sobre ' + d.title)}</h2><Faq itens={d.faq} /></div></section>
 )}
-<Fim titulo={d.ctaTitle} href={zap} corpo={d.ctaBody || [d.visitaSemCusto ? 'Visita sem custo em equipamento comercial e industrial. Orçamento fechado antes da execução. Atendimento no Rio e Grande Rio.' : 'Orçamento sem compromisso. Atendimento no Rio e Grande Rio.']} />
+<Fim titulo={d.ctaTitle} foto={FOTO_FIM[d.slug]} href={zap} corpo={d.ctaBody || [d.visitaSemCusto ? 'Visita sem custo em equipamento comercial e industrial. Orçamento fechado antes da execução. Atendimento no Rio e Grande Rio.' : 'Orçamento sem compromisso. Atendimento no Rio e Grande Rio.']} />
 </Base>
