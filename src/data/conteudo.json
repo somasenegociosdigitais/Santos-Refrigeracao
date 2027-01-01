@@ -2181,9 +2181,36 @@
           "A adega de compressor mantém a temperatura independente do ambiente e é a única opção viável em operação comercial ou em capacidade acima de trinta garrafas. Vibra mais, e é por isso que o amortecimento e o nivelamento importam na instalação.",
           "<strong>Não vendemos adega.</strong> Instalamos, fazemos manutenção e consertamos os dois tipos — inclusive a troca de módulo termoelétrico, que muita assistência recusa."
         ]
+      },
+      {
+        "title": "Adega embutida ou embaixo da escada: o que conferir",
+        "body": [
+          "Adega feita sob medida esconde o equipamento atrás da marcenaria. Fica bonita, mas o calor que sai do sistema precisa de caminho. Por isso a ventilação é a primeira coisa a olhar quando ela para de gelar."
+        ],
+        "list": [
+          "<strong>Grelhas livres:</strong> tapete, caixa ou poeira na frente da grelha prende o ar quente.",
+          "<strong>Porta e vidro:</strong> fresta ou borracha gasta deixa entrar calor e umidade.",
+          "<strong>Controlador:</strong> compare o número do visor com um termômetro dentro da adega.",
+          "<strong>Acesso ao equipamento:</strong> a marcenaria precisa permitir a limpeza e o conserto sem quebrar nada."
+        ],
+        "after": [
+          "Se o visor estiver acima da temperatura que você programou e não baixar, chame um técnico. Mande uma foto do visor e da adega pelo WhatsApp: já ajuda a entender o caso."
+        ]
       }
     ],
-    "visitaSemCusto": true
+    "visitaSemCusto": true,
+    "gallery": [
+      "/assets/trab-adega-1.webp",
+      "/assets/trab-adega-2.webp",
+      "/assets/trab-adega-3.webp"
+    ],
+    "galleryAlts": [
+      "Adega climatizada embaixo de uma escada, com porta de vidro e grelhas de ventilação no rodapé",
+      "Adega climatizada vista de frente, com garrafas deitadas, caixas de vinho e controlador acima da porta",
+      "Interior da adega climatizada visto pelo vidro, com garrafas em suportes e caixas de madeira"
+    ],
+    "galleryTitle": "Uma adega sob medida, embaixo da escada",
+    "galleryLead": "Madeira, vidro e garrafas deitadas num espaço que costuma ficar sem uso. Atendimento da Santos."
   },
   "maquina-de-gelo": {
     "slug": "maquina-de-gelo",

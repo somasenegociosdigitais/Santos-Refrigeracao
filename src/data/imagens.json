@@ -323,5 +323,20 @@
   "w": 1200,
   "h": 900,
   "p": "/assets/trab-gcom-3-480.webp"
+ },
+ "/assets/trab-adega-1.webp": {
+  "w": 1200,
+  "h": 900,
+  "p": "/assets/trab-adega-1-480.webp"
+ },
+ "/assets/trab-adega-2.webp": {
+  "w": 960,
+  "h": 1280,
+  "p": "/assets/trab-adega-2-480.webp"
+ },
+ "/assets/trab-adega-3.webp": {
+  "w": 720,
+  "h": 1280,
+  "p": "/assets/trab-adega-3-480.webp"
  }
 }
