@@ -136,7 +136,7 @@ const dados = [
 )}
 
 {d.emergency && (
-<section class="faixa aco"><div class="w duo"><div><h2 class="h2">{d.emergencyTitle || 'Equipamento parado não espera horário comercial'}</h2><div class="txt"><p>{d.emergency}</p></div></div>
+<section class="faixa aco"><div class="w duo"><div><h2 class="h2">{d.emergencyTitle || 'Equipamento parado fora do horário comercial?'}</h2><div class="txt"><p>{d.emergency}</p></div></div>
 <div class="bts" style="align-self:end"><a class="b" href={zap} target="_blank" rel="noopener nofollow"><Icone nome="message-circle" tam={20} />Chamar no WhatsApp</a><a class="b l" href={'tel:' + NEGOCIO.telefoneE164} style="color:var(--tinta)">{NEGOCIO.telefone}</a></div></div></section>
 )}
 

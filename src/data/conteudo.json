@@ -4985,7 +4985,7 @@
     "icon": "shield-check",
     "eyebrow": "Contrato de manutenção para empresas",
     "metaTitle": "Contrato de Manutenção de Refrigeração no Rio | Santos",
-    "metaDescription": "Contrato de manutenção para empresas com vários equipamentos de refrigeração no Rio e Grande Rio. Levantamento no local, visitas programadas e relatório.",
+    "metaDescription": "Contrato de manutenção para empresas com vários equipamentos de refrigeração no Rio e Grande Rio. Levantamento no local e visitas programadas.",
     "heroTitle": "Contrato de manutenção de refrigeração comercial no Rio de Janeiro",
     "highlight": "Contrato de manutenção",
     "heroLead": "Para empresas com vários equipamentos de refrigeração. A Santos vai ao local, faz a lista dos equipamentos e monta um plano de visitas para reduzir as paradas.",
@@ -5005,7 +5005,7 @@
       "Conferência de gaxetas, portas e drenos",
       "Revisão da parte elétrica e dos controladores",
       "Conserto quando um equipamento para",
-      "Relatório do que foi verificado e feito"
+      "Orientação sobre o que precisa de atenção"
     ],
     "sections": [
       {
@@ -5018,7 +5018,7 @@
           "Proposta: você recebe a lista do que entra no contrato, a frequência das visitas e o valor.",
           "Teste, se preferir: em empresa com várias unidades, dá para começar por uma e ampliar depois.",
           "Visitas programadas: a equipe segue o plano combinado para cada equipamento.",
-          "Relatório: você recebe o registro do que foi feito, do que foi medido e do que precisa de atenção."
+          "Retorno: você recebe o resumo do que foi feito, do que foi medido e do que precisa de atenção."
         ],
         "after": [
           "Serviço ou peça fora do combinado só é feito com a sua aprovação."
