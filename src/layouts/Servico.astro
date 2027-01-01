@@ -67,7 +67,7 @@ const capaAlt = ALTS[capa] || (d.gallery && d.galleryAlts && d.galleryAlts[d.gal
 const n = d.gallery ? d.gallery.length : 0;
 const dados = [
   ['Região', d.cidade ? d.cidade + ' e Grande Rio' : 'Rio de Janeiro e Grande Rio'],
-  ['Visita', d.visitaSemCusto ? 'Sem custo em equipamento comercial' : 'Combinada no contato'],
+  ['Visita', d.visitaSemCusto ? 'Sem custo em equipamento comercial' : /ar-condicionado|pmoc/.test(d.slug) ? 'Sem custo para empresas' : 'Combinada no contato'],
   ['Preço', 'Fechado antes de começar'],
   ['Horário', 'Seg a sex, 8h às 18h. Sáb, 8h às 13h'],
 ];
