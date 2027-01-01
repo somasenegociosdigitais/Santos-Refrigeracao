@@ -106,7 +106,7 @@ const sint = ['Não está gelando', 'Não liga', 'Desliga sozinho', 'Vazando ág
 </div></section>
 
 <section class="faixa" id="servicos"><div class="w">
-<div class="cab"><h2 class="h2">Nossos serviços de refrigeração comercial</h2><p>As fotos são de atendimentos da própria equipe. Toque no equipamento para ver sinais de defeito, serviços e dúvidas comuns.</p></div>
+<h2 class="h2">Nossos serviços de refrigeração comercial</h2>
 <div class="gs">{grade.map(([ic, t, x, h, subs], i) => (
 <article class={i === 0 ? 'x' : i === 1 ? 'y' : ''}><a href={h}><figure><img src={P + FOTO[h] + '.webp'} alt={t + ', foto de atendimento da Santos Refrigeração'} width="900" height="675" loading="lazy" decoding="async"></figure><h3>{t}</h3></a><p>{x}</p>{subs && (<div class="sub">{subs.map(([l, u]) => (<a href={u}>{l}</a>))}</div>)}</article>
 ))}</div>
