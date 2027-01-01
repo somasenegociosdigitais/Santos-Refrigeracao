@@ -93,3 +93,33 @@ h1,h2,h3{font-weight:750;letter-spacing:-.02em;text-wrap:balance}
 @media(max-width:460px){.topo .b{width:46px;padding:0;font-size:0;gap:0}}
 @media(max-width:860px){.ab.peq figure{height:52vw}}
 .rev{font-size:15px;color:var(--cinza);margin-top:22px}
+/* desenhos animados */
+.ani{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px clamp(32px,6vw,90px);align-items:center}.ani .h2{margin-bottom:18px}
+.an{position:relative}.an svg{display:block;width:100%;height:auto;overflow:hidden;font:600 20px Schib,system-ui,sans-serif}
+.an-p{position:absolute;opacity:0;width:1px;height:1px}.an label{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font-size:15px;color:var(--cinza);text-decoration:underline;text-underline-offset:4px}.an .co{display:none}
+.an-p:checked~label .co{display:inline}.an-p:checked~label .pa{display:none}.an-p:checked~svg *{animation-play-state:paused!important}.an-p:focus-visible~label{outline:3px solid var(--laranja);outline-offset:2px}
+.an-fl{stroke-dasharray:12 14;animation:anfl 1.100s linear infinite}@keyframes anfl{to{stroke-dashoffset:-26}}
+.an-gira{animation:angi 1.400s linear infinite}@keyframes angi{to{transform:rotate(360deg)}}
+.an-pulsa{animation:angi 1s linear infinite}
+.an-tres{animation:an3 7.500s infinite}.an-tres.t0,.an-tres.t1{opacity:0}.an-tres.t1{animation-delay:-5s}.an-tres.t2{animation-delay:-2.500s}@keyframes an3{0%,33%{opacity:1}33.1%,100%{opacity:0}}
+.an-sobe{animation:ansb 7s infinite both}@keyframes ansb{0%{transform:translateY(-40px);opacity:0}8%,86%{transform:none;opacity:1}94%,100%{opacity:0}}
+.an-enche{animation:anen 6s ease-out infinite}@keyframes anen{0%{transform:translateY(150px)}55%,92%{transform:none}100%{transform:translateY(150px)}}
+.an-fio{animation:anfi 6s infinite}@keyframes anfi{0%,52%{opacity:1}56%,96%{opacity:0}100%{opacity:1}}
+.an-some{opacity:.35;animation:anso 7s infinite}@keyframes anso{0%,14%{opacity:1;transform:none}34%,90%{opacity:0;transform:translateX(50px)}100%{opacity:1;transform:none}}
+.an-passa{animation:anpa 7s infinite}@keyframes anpa{0%{transform:translateX(-500px)}30%,80%{transform:none}100%{transform:translateX(500px)}}
+.an-cubo{animation:ancu 5s infinite;transform-box:fill-box;transform-origin:center}@keyframes ancu{0%{transform:scale(0)}62%{transform:scale(1);opacity:1}80%{transform:translateY(160px);opacity:1}84%,100%{transform:translateY(165px);opacity:0}}
+.an-geada{animation:ange 6s infinite}@keyframes ange{0%,8%{opacity:0}60%,90%{opacity:1}100%{opacity:0}}
+.an-abre{animation:anab 6s ease-in-out infinite}@keyframes anab{0%,15%{transform:none}35%,65%{transform:translateX(200px)}85%,100%{transform:none}}
+.an-quente{opacity:.25;animation:anfl 1.100s linear infinite,anqu 6s infinite}@keyframes anqu{0%,22%{opacity:0}36%,64%{opacity:1}78%,100%{opacity:0}}
+.an-onda{animation:anon 1.800s ease-in-out infinite alternate}@keyframes anon{to{transform:translateY(7px)}}
+.an-po{opacity:.3;animation:anpo 7s infinite;clip-path:inset(60% 0 0 0)}@keyframes anpo{0%,12%{clip-path:inset(0 0 0 0);opacity:1}60%,92%{clip-path:inset(100% 0 0 0);opacity:1}93%{clip-path:inset(100% 0 0 0);opacity:0}94%{clip-path:inset(0 0 0 0);opacity:0}100%{clip-path:inset(0 0 0 0);opacity:1}}
+.an-desce{transform:translateY(190px);animation:ande 7s infinite}@keyframes ande{0%,12%{transform:translateY(30px)}60%,92%{transform:translateY(330px)}93%,100%{transform:translateY(30px)}}
+.an-cai{transform:translateY(60px);animation:anca 1.500s linear infinite}@keyframes anca{from{transform:none}to{transform:translateY(136px)}}
+.an-ok{animation:anok 8s infinite both}@keyframes anok{0%{transform:scale(0)}6%{transform:scale(1.200)}9%,88%{transform:scale(1)}94%,100%{transform:scale(0)}}
+.an-andar{opacity:.5;animation:anan 8s infinite both}@keyframes anan{0%{opacity:0}5%,18%{opacity:1}26%,100%{opacity:0}}
+.an-van{offset-path:path("M80 292C200 292 170 130 290 130S380 84 470 84");offset-rotate:0deg;offset-distance:48%;animation:anva 6s ease-in-out infinite}@keyframes anva{0%{offset-distance:4%}70%,90%{offset-distance:88%}100%{offset-distance:88%}}
+.an-pino{transform-origin:470px 86px;animation:anpi 6s infinite}@keyframes anpi{0%,66%{transform:none}74%{transform:scale(1.180)}82%,100%{transform:none}}
+.art-an{margin:0;background:var(--aco);border-radius:6px;padding:20px}.art-an figcaption{font-size:16px;color:var(--slate-700)}
+@media(max-width:860px){.ani{grid-template-columns:minmax(0,1fr)}.an svg{font-size:23px}}
+.fim img{object-position:50% 100%}
+@media(max-width:860px){.fim figure{min-height:0;aspect-ratio:1000/781}}

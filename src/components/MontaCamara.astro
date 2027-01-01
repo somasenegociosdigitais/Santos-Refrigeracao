@@ -1,0 +1,59 @@
+---
+/** Simulador: desenha a câmara nas medidas escolhidas e monta o pedido para o WhatsApp. */
+import Icone from './Icone.astro';
+const usos = [['Carne resfriada', 2, '0 a 4 °C'], ['Congelados', -18, '−18 °C ou menos'], ['Bebidas', 3, '2 a 6 °C'], ['Gelo', -10, '−10 °C ou menos'], ['Hortifrúti', 7, '5 a 10 °C']];
+---
+<section class="faixa aco" id="monte"><div class="w mc">
+<div><h2 class="h2">Monte a sua câmara fria</h2><p class="mc-i">Escolha o que vai guardar e arraste as medidas do espaço. O desenho acompanha, e o pedido chega pronto para a Santos.</p>
+<form id="mcf"><fieldset><legend>O que vai guardar</legend><div class="ch">{usos.map(([n, t, f], i) => (<label><input type="radio" name="u" value={n} data-t={t} data-f={f} checked={i === 0}><span>{n}</span></label>))}</div></fieldset>
+<label class="rg">Largura <output id="ol">2,5 m</output><input type="range" name="l" min="1.5" max="6" step=".1" value="2.5"></label>
+<label class="rg">Comprimento <output id="oc">3,0 m</output><input type="range" name="c" min="1.5" max="8" step=".1" value="3"></label>
+<label class="rg">Altura <output id="oa">2,5 m</output><input type="range" name="a" min="2.2" max="3.5" step=".1" value="2.5"></label></form></div>
+<div><svg id="mcs" viewBox="0 0 640 480" role="img" aria-label="Desenho da câmara fria nas medidas escolhidas"></svg>
+<div class="mc-r"><b id="mct">2 °C</b><p aria-live="polite"><strong id="mcv"></strong><br><span id="mcx"></span></p></div>
+<a class="b" id="mci" href="https://wa.me/5521967826279" data-origem="monta-camara" target="_blank" rel="noopener nofollow"><Icone nome="message-circle" tam={20} />Pedir orçamento desta câmara</a>
+<p class="mc-n">O desenho serve para começar a conversa. Painel, potência e temperatura exata saem da visita técnica.</p></div>
+</div></section>
+<style is:global>
+.mc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:34px clamp(32px,6vw,90px);align-items:center}.mc-i{margin-top:16px;max-width:46ch}.mc svg#mcs{display:block;width:100%;height:auto}
+.mc fieldset{border:0;padding:0;margin:26px 0 20px;min-width:0}.mc legend{font-weight:700;margin-bottom:12px;padding:0;color:var(--tinta)}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch label{position:relative}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.ch span{display:flex;align-items:center;min-height:46px;padding:0 17px;background:#fff;color:var(--tinta);border:1.5px solid var(--linha);border-radius:6px}
+.ch input:hover+span{border-color:var(--azul)}.ch input:checked+span{background:var(--azul);border-color:var(--azul);color:#fff;font-weight:600}.ch input:focus-visible+span{outline:3px solid var(--laranja);outline-offset:2px}
+.rg{display:grid;grid-template-columns:1fr auto;font-weight:600;color:var(--tinta);padding-top:10px}.rg input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--azul);cursor:pointer}.rg output{font-weight:750}
+.mc-r{display:flex;align-items:center;gap:18px;margin:6px 0 18px}.mc-r b{background:var(--tinta);color:#fff;border-radius:6px;font-size:32px;line-height:1;padding:14px 18px;min-width:132px;text-align:center;white-space:nowrap}.mc-r p{color:var(--slate-700);line-height:1.4}.mc-r strong{color:var(--tinta);font-size:20px}.mc-n{font-size:15px;color:var(--cinza);margin-top:14px;max-width:56ch}
+#mcs .s{fill:#fff;stroke:#14203a;stroke-width:2.5;stroke-linejoin:round}#mcs .e{fill:#cfdae5}#mcs .t{fill:#eef3f8}#mcs .j{fill:none;stroke:#8d9bb0;stroke-width:1.5}#mcs .p{fill:#9fc9e6}#mcs .q{fill:#1d3a73}#mcs .g{fill:#f07a12}
+#mcs.sobe .pn{animation:mcsobe .7s both;animation-delay:calc(var(--i)*.14s)}@keyframes mcsobe{from{transform:translateY(-46px);opacity:0}}
+@media(max-width:860px){.mc{grid-template-columns:minmax(0,1fr)}.mc .b{width:100%}}
+</style>
+<script is:inline>
+(function () {
+  var $ = function (i) { return document.getElementById(i); }, f = $('mcf'), s = $('mcs'), R = .866, at = 25, al = 2, q = 0, calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function n(v) { return v.toFixed(1).replace('.', ','); }
+  function visor() { at += (al - at) * .08; if (Math.abs(al - at) < .3) at = al; $('mct').textContent = String(Math.round(at)).replace('-', '−') + ' °C'; q = at === al ? 0 : requestAnimationFrame(visor); }
+  function desenha() {
+    var L = +f.l.value, C = +f.c.value, A = +f.a.value, u = f.querySelector('[name=u]:checked'), k = Math.min(540 / ((L + C) * R), 410 / ((L + C) * .42 + A));
+    var bx = 320 + (C - L) * R * k / 2, by = 455 - (430 - ((L + C) * .42 + A) * k) / 2, i = 0;
+    // x cresce para a direita-fundo; y para a esquerda-fundo. A quina (0,0) fica na frente.
+    function P(x, y, z) { return (bx + (x - y) * R * k).toFixed(1) + ',' + (by - (x + y) * .42 * k - z * k).toFixed(1); }
+    function poly(c, p) { return '<polygon class="s ' + c + '" points="' + p.join(' ') + '"/>'; }
+    function pn(h) { return '<g class="pn" style="--i:' + i++ + '">' + h + '</g>'; }
+    var h = '', w = 1.12, a, b;
+    for (a = C; a > .01; a = b) { b = Math.max(0, Math.ceil(a / w - 1.001) * w); h += pn(poly('e', [P(0, b, 0), P(0, a, 0), P(0, a, A), P(0, b, A)])); }
+    for (a = 0; a < L - .01; a = b) { b = Math.min(L, a + w); h += pn(poly('', [P(a, 0, 0), P(b, 0, 0), P(b, 0, A), P(a, 0, A)])); }
+    h += pn(poly('t', [P(0, 0, A), P(L, 0, A), P(L, C, A), P(0, C, A)]));
+    var m = L / 2, d = Math.min(.9, L - .4) / 2;
+    h += pn(poly('p', [P(m - d, 0, .04), P(m + d, 0, .04), P(m + d, 0, 2), P(m - d, 0, 2)]) + poly('q', [P(m + d - .2, 0, .9), P(m + d - .1, 0, .9), P(m + d - .1, 0, 1.25), P(m + d - .2, 0, 1.25)]));
+    var c1 = C * .5 - .45, c2 = C * .5 + .45, x1 = L * .5 - .35, x2 = L * .5 + .35;
+    h += pn(poly('e', [P(x1, c1, A), P(x1, c2, A), P(x1, c2, A + .5), P(x1, c1, A + .5)]) + poly('', [P(x1, c1, A), P(x2, c1, A), P(x2, c1, A + .5), P(x1, c1, A + .5)]) + poly('t', [P(x1, c1, A + .5), P(x2, c1, A + .5), P(x2, c2, A + .5), P(x1, c2, A + .5)]));
+    var g = P(L + .25, -.55, 0).split(','), z = 1.75 * k / 175;
+    h += '<g class="g" transform="translate(' + Math.min(610, g[0]) + ' ' + Math.min(470, g[1]) + ') scale(' + z + ')"><circle cy="-163" r="12"/><path d="M-19-146q19-8 38 0l4 62h-9l-3-34-2 118H-9l-2-118-3 34h-9z"/></g>';
+    s.innerHTML = h;
+    $('ol').textContent = n(L) + ' m'; $('oc').textContent = n(C) + ' m'; $('oa').textContent = n(A) + ' m';
+    $('mcv').textContent = n(L * C * A) + ' m³ por fora, ' + n(L * C) + ' m² de piso'; $('mcx').textContent = u.value + ': ' + u.dataset.f;
+    al = +u.dataset.t; if (calmo) { at = al; visor(); } else if (!q) q = requestAnimationFrame(visor);
+    $('mci').setAttribute('data-pedido', 'Olá! Quero orçamento de uma câmara fria. Vou guardar: ' + u.value.toLowerCase() + '. Medidas: ' + n(L) + ' m de largura, ' + n(C) + ' m de comprimento e ' + n(A) + ' m de altura.');
+  }
+  desenha(); f.addEventListener('input', function () { s.classList.remove('sobe'); desenha(); });
+  if (!calmo && 'IntersectionObserver' in window) new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { s.classList.add('sobe'); o.disconnect(); } }, { threshold: .35 }).observe(s);
+})();
+</script>

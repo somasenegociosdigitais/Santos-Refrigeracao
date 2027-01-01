@@ -6,6 +6,9 @@ import Faq from '../components/Faq.astro';
 import { NEGOCIO, EMPRESA_SCHEMA, wa } from '../data/site.js';
 import IMG from '../data/imagens.json';
 import fs from 'node:fs';
+import MontaCamara from '../components/MontaCamara.astro';
+import Animacao from '../components/Animacao.astro';
+import { ANIMACOES } from '../data/animacoes.js';
 import Fim from '../components/Fim.astro';
 import { CAPAS, ALTS } from '../data/capas.js';
 
@@ -58,6 +61,7 @@ const TERMO_SERVICO = { 'camara-fria': 'c\u00e2mara fria', 'instalacao-de-camara
 const termoCidade = TERMO_SERVICO[d.slug];
 const paragrafoCidades = termoCidade ? 'Atendimento de ' + termoCidade + ' tamb\u00e9m no Grande Rio: ' + CIDADES.map(([c, sl], i) => (i === CIDADES.length - 1 ? 'e ' : '') + '<a href="/' + sl + '.html" style="' + estiloElo + '">' + termoCidade + ' em ' + c + '</a>').join(', ').replace(', e ', ' e ') + '.' : '';
 const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', ') + ' e ' + elos[elos.length - 1]) + ', no Rio e Grande Rio.';
+const an = ANIMACOES[d.slug];
 const capa = CAPAS[d.slug] || (d.gallery && d.gallery[0]) || '/assets/premium/tecnico.webp';
 const capaAlt = ALTS[capa] || (d.gallery && d.galleryAlts && d.galleryAlts[d.gallery.indexOf(capa)]) || d.title + ', atendimento da Santos Refrigeração';
 const n = d.gallery ? d.gallery.length : 0;
@@ -86,6 +90,11 @@ const dados = [
 </div>{lm && (<p class="rev">Página revisada pela Santos Refrigeração em <time datetime={lm}>{lmBr}</time>.</p>)}</div>
 <div><h3>{d.servicesListTitle}</h3><ul class="lista">{d.services.map((s) => (<li>{s}</li>))}</ul></div>
 </div></section>
+
+{d.slug === 'instalacao-de-camara-fria' && <MontaCamara />}
+{an && (
+<section class={'faixa' + (d.slug === 'instalacao-de-camara-fria' ? '' : ' aco')}><div class="w ani"><Animacao cena={an.cena} nome={an.nome} rotulo={'Desenho animado: ' + an.titulo.charAt(0).toLowerCase() + an.titulo.slice(1)} /><div><h2 class="h2">{an.titulo}</h2><div class="txt"><p>{an.texto}</p></div></div></div></section>
+)}
 
 {d.signs && d.signs.length > 0 && (
 <section class="faixa esc"><div class="w"><h2 class="h2">{d.signsTitle}</h2><p class="sub">Notou algum destes sintomas? É hora de chamar um técnico antes que o prejuízo aumente.</p>

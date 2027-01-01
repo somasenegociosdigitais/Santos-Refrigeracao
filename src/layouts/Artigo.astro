@@ -4,6 +4,8 @@
  *  BreadcrumbList e FAQPage. Sumário e índice saem dos títulos das seções.
  *  Campo opcional `answer` {title, text}: bloco de resposta direta no topo. */
 import Base from './Base.astro';
+import Animacao from '../components/Animacao.astro';
+import { NO_BLOG, LEGENDA } from '../data/animacoes.js';
 import Icone from '../components/Icone.astro';
 import Faq from '../components/Faq.astro';
 import { NEGOCIO, EMPRESA_SCHEMA, wa } from '../data/site.js';
@@ -69,6 +71,8 @@ if (d.faq && d.faq.length) {
 {causas.map(([id, t]) => (<li><a href={'#' + id}>{t}</a></li>))}
 </ol>
 </nav>
+
+{NO_BLOG[d.slug] && (<figure class="art-an"><Animacao cena={NO_BLOG[d.slug]} rotulo={'Desenho animado. ' + LEGENDA[NO_BLOG[d.slug]]} /><figcaption>{LEGENDA[NO_BLOG[d.slug]]}</figcaption></figure>)}
 
 {d.sections.map((s) => (
   <Fragment>

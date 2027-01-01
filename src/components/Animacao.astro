@@ -1,0 +1,8 @@
+---
+/** Desenho animado explicativo. Só SVG e CSS; o botão de pausa é um checkbox. */
+import { CENAS } from '../data/animacoes.js';
+const { cena, nome = '', rotulo } = Astro.props;
+const c = CENAS[cena];
+const id = 'an-' + cena;
+---
+<div class="an"><input type="checkbox" id={id} class="an-p"><svg viewBox="0 0 560 380" role="img" aria-label={rotulo}><Fragment set:html={typeof c === 'function' ? c(nome) : c} /></svg><label for={id}><span class="pa">Pausar animação</span><span class="co">Continuar animação</span></label></div>
