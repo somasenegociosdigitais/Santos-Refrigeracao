@@ -803,6 +803,15 @@
     "coverAlt": "Reservatório de máquina de gelo em cubo aberto, com pouco gelo no fundo",
     "excerpt": "Máquina de gelo que não faz gelo quase sempre avisa antes: a produção cai, o gelo sai mole ou turvo. Veja as sete causas mais comuns e o que conferir.",
     "lead": "Máquina de gelo que não faz gelo raramente para de uma vez. Antes, a produção cai, o gelo sai mole, oco ou turvo, ou a máquina fica ligada sem encher o reservatório. Como ela depende de água, de refrigeração e do ciclo de colheita, a causa pode estar em qualquer um dos três. Este guia lista as sete causas mais comuns e mostra o que o próprio estabelecimento consegue conferir antes de chamar o técnico.",
+    "topCta": {
+      "title": "Sua máquina de gelo parou no Rio ou no Grande Rio?",
+      "text": "A Santos vai até o local, mede a máquina e passa o preço fechado antes do serviço. Visita sem custo em equipamento comercial.",
+      "button": "Chamar técnico de máquina de gelo",
+      "link": [
+        "Conserto de máquina de gelo",
+        "/maquina-de-gelo.html"
+      ]
+    },
     "summaryTitle": "As 7 causas mais comuns de máquina de gelo que não faz gelo",
     "sections": [
       {
@@ -1006,6 +1015,15 @@
     "coverAlt": "Quadro de comando de câmara fria com controlador, disjuntores e contatores",
     "excerpt": "Câmara fria que desliga sozinha pode estar só em degelo, ou pode ser tensão baixa, condensadora suja, falta de gás ou peça elétrica. Veja as sete causas e o que conferir.",
     "lead": "Câmara fria que desliga sozinha nem sempre está com defeito: durante o degelo, a refrigeração para por alguns minutos e volta. Quando a parada acontece fora do degelo, a causa mais comum é uma proteção desarmando o compressor por tensão baixa, superaquecimento, pressão errada ou peça elétrica gasta. Este guia lista as sete causas mais comuns, explica o que cada proteção indica e mostra o que o próprio estabelecimento consegue conferir antes de chamar o técnico.",
+    "topCta": {
+      "title": "Câmara fria desligando no Rio ou no Grande Rio?",
+      "text": "A Santos mede a parte elétrica e a refrigeração e acha a causa antes de trocar peça. Preço fechado antes do serviço.",
+      "button": "Chamar técnico de câmara fria",
+      "link": [
+        "Manutenção de câmara fria",
+        "/manutencao-de-camara-fria.html"
+      ]
+    },
     "summaryTitle": "As 7 causas mais comuns de câmara fria que desliga sozinha",
     "sections": [
       {
@@ -1609,6 +1627,15 @@
     "coverAlt": "Balcão refrigerado tipo vitrine, com vidro curvo e prateleiras aramadas, depois do atendimento técnico",
     "excerpt": "Balcão que oscila de temperatura dá prejuízo antes de parar. Veja as sete causas mais comuns, três delas você mesmo confere em minutos.",
     "lead": "Balcão refrigerado que não gela direito custa caro antes de parar de vez. Em açougue, a carne escurece na vitrine e a perda começa dias antes de alguém desconfiar do equipamento. Em padaria e mercado, o frio irregular resseca o produto e encurta a validade sem que nada pareça errado. Na maioria dos atendimentos a causa não é o compressor — é algo mais simples, e três das sete causas abaixo você confere sozinho em poucos minutos.",
+    "topCta": {
+      "title": "Balcão perdendo temperatura no Rio ou no Grande Rio?",
+      "text": "Não espere a mercadoria estragar. A Santos mede o balcão no local e passa o preço fechado antes do serviço.",
+      "button": "Chamar técnico de balcão",
+      "link": [
+        "Conserto de balcão refrigerado",
+        "/balcao-refrigerado.html"
+      ]
+    },
     "summaryTitle": "As 7 causas mais comuns de balcão refrigerado que não gela",
     "sections": [
       {
@@ -1893,7 +1920,7 @@
         "body": [
           "O circuito de refrigeração é fechado. Se falta gás, existe um vazamento em algum ponto, e só recarregar faz o problema voltar em pouco tempo. O sinal mais comum é a perda de rendimento aos poucos: a geladeira gela um pouco menos a cada semana e o motor passa a funcionar sem descanso.",
           "Quando o compressor não parte, a geladeira fica ligada, com luz acesa, e não gela nada. A causa pode ser o próprio compressor ou os componentes elétricos de partida, e isso só se define com medição.",
-          "<strong>Como conferir:</strong> não há teste seguro sem instrumento. O técnico mede pressão e corrente, localiza o vazamento, corrige, faz vácuo e recarrega na quantidade correta. Esse serviço faz parte do <a href=\"/conserto-de-geladeira.html\">conserto de geladeira</a>, refrigerador e freezer, feito no local."
+          "<strong>Como conferir:</strong> não há teste seguro sem instrumento. O técnico mede pressão e corrente, localiza o vazamento, corrige, faz vácuo e recarrega na quantidade correta. Esse serviço faz parte do <a href=\"/geladeira-comercial.html\">conserto de geladeira comercial</a>, feito no local."
         ]
       }
     ],
@@ -2018,10 +2045,10 @@
         "Conserto e manutenção de geladeira e refrigerador comercial de duas a seis portas."
       ],
       [
-        "Conserto de geladeira",
+        "Conserto de geladeira industrial",
         "/conserto-de-geladeira.html",
         "refrigerator",
-        "Conserto no local de geladeira, refrigerador, freezer e frigobar, com diagnóstico antes do serviço."
+        "Refrigerador de várias portas e frigobar de hotel, com diagnóstico antes do serviço."
       ],
       [
         "Balcão refrigerado",
@@ -2509,6 +2536,15 @@
       "title": "Quanto custa uma câmara fria?",
       "text": "Não existe preço único. Como referência, em novembro de 2026 as mini câmaras prontas apareciam no varejo de cerca de R$ 5,5 mil (700 litros) a R$ 27 mil (3.750 litros), e anúncios de câmara modular pequena, nova, partiam de R$ 10 mil a R$ 20 mil. O valor final depende do tamanho, da temperatura, do painel, do piso, da porta, do equipamento e da instalação no local."
     },
+    "topCta": {
+      "title": "Vai montar uma câmara fria no Rio ou no Grande Rio?",
+      "text": "Diga o tamanho do espaço e o que vai guardar. A Santos faz a visita, calcula o equipamento e fecha o valor antes de começar.",
+      "button": "Pedir orçamento",
+      "link": [
+        "Instalação de câmara fria",
+        "/instalacao-de-camara-fria.html"
+      ]
+    },
     "summaryTitle": "Os 8 pontos que formam o preço de uma câmara fria",
     "sections": [
       {
@@ -2741,6 +2777,15 @@
     "answer": {
       "title": "Por que a cervejeira não gela?",
       "text": "As causas mais comuns de cervejeira que não gela são sete: condensador sujo, porta que não veda, ventilador interno parado, bloco de gelo no evaporador, controlador ou sensor desregulado, carga quente ou local sem ventilação e falta de gás ou compressor sem partida. Quatro delas a equipe confere sem ferramenta. Quando a cervejeira congela a cerveja, uma das possibilidades é falha no controlador de temperatura ou no sensor."
+    },
+    "topCta": {
+      "title": "Cervejeira sem gelar no Rio ou no Grande Rio?",
+      "text": "A Santos avalia a cervejeira no local e passa o preço fechado antes do serviço. Visita sem custo em equipamento comercial.",
+      "button": "Chamar técnico de cervejeira",
+      "link": [
+        "Conserto de cervejeira",
+        "/cervejeira.html"
+      ]
     },
     "summaryTitle": "As 7 causas mais comuns de cervejeira que não gela",
     "sections": [

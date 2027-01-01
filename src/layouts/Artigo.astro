@@ -74,6 +74,13 @@ if (d.faq && d.faq.length) {
   </section>
 )}
 
+{d.topCta && (
+  <aside class="art-filete" aria-label="Atendimento no Rio e Grande Rio">
+  <p><strong class="art-filete__tit">{d.topCta.title}</strong>{d.topCta.text} <a class="art-filete__elo" href={d.topCta.link[1]}>{d.topCta.link[0]}</a></p>
+  <a class="art-filete__bt" href={zap} target="_blank" rel="noopener nofollow" data-origem="artigo-topo"><Icone nome="message-circle" tam={18} />{d.topCta.button}</a>
+  </aside>
+)}
+
 <nav aria-labelledby="resumo" class="art-resumo">
 <h2 id="resumo" style="font-size:var(--fs-h4);margin:0">{d.summaryTitle}</h2>
 <ol>
@@ -212,6 +219,8 @@ if (d.faq && d.faq.length) {
 .art-diag li span:last-child{padding-top:3px}
 .art-filete{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--blue-900);border-radius:var(--radius-lg);padding:18px 22px}
 .art-filete p{margin:0;flex:1 1 280px;color:var(--white);font-size:var(--fs-base);line-height:var(--lh-normal);font-weight:600}
+.art-filete .art-filete__tit{display:block;font-family:var(--font-display);font-size:var(--fs-h4);margin-bottom:6px;color:var(--white)}
+.art-filete p a.art-filete__elo{display:inline;background:none;padding:0;border-radius:0;color:var(--white);text-decoration:underline;text-underline-offset:3px;white-space:normal}
 .art-filete a{display:inline-flex;align-items:center;gap:8px;background:var(--color-whatsapp);color:var(--white);font-weight:700;padding:12px 20px;border-radius:var(--radius-md);text-decoration:none;white-space:nowrap}
 .art-tab{overflow-x:auto;border:1px solid var(--border-subtle);border-radius:var(--radius-lg);background:var(--white)}
 .art-tab table{width:100%;min-width:620px;border-collapse:collapse;font-size:var(--fs-sm);line-height:var(--lh-normal)}
@@ -230,6 +239,8 @@ if (d.faq && d.faq.length) {
 .art-rel strong{font-family:var(--font-display);color:var(--text-strong);font-size:var(--fs-base)}
 .art-rel a span span{font-size:var(--fs-sm);color:var(--text-muted);line-height:var(--lh-normal)}
 .art-rel__ic{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:var(--radius-md);background:var(--blue-100);color:var(--color-primary)}
+.art-filete a.art-filete__bt{max-width:100%;box-sizing:border-box;white-space:normal}
+@media (max-width:480px){.art-filete a.art-filete__bt{width:100%;justify-content:center;padding-inline:12px}}
 @media (max-width:860px){.art-hero{grid-template-columns:1fr}.art-capa{max-width:420px;aspect-ratio:4/3}.art-rel{grid-template-columns:1fr}}
 </style>
 

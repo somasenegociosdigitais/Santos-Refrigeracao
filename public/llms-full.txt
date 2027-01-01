@@ -22,13 +22,13 @@ Cascadura.
 
 O diagnóstico é feito com medição, não por estimativa, e o preço é fechado
 antes da execução. Em equipamento comercial e industrial a visita é sem custo:
-o técnico vai ao local, avalia e passa o preço antes de executar. Para geladeira
-residencial há visita de diagnóstico de R$ 100.
+o técnico vai ao local, avalia e passa o preço antes de executar. A Santos não
+atende geladeira nem freezer residencial (linha branca).
 
 Para câmara fria e sistemas que não podem parar, a Santos atende fora do
 horário comercial.
 
-O que a Santos não faz: ar condicionado automotivo, venda de peças avulsas e
+O que a Santos não faz: geladeira e freezer residencial, ar condicionado automotivo, venda de peças avulsas e
 venda de equipamentos.
 
 ---
@@ -380,7 +380,7 @@ temperatura e reparo de vazamento.
 Chopeira — manutenção e conserto de chopeira elétrica e a gelo, com assepsia de
 linha e serpentina em contrato de 15, 30 ou 45 dias.
 
-Geladeira — residencial, comercial e industrial. Geladeira que não gela,
+Geladeira — comercial e industrial. Geladeira que não gela,
 formação de gelo, ruído, vazamento, troca de compressor, termostato e placa.
 
 Balcão refrigerado e expositor de bebidas — balcão que não gela, porta

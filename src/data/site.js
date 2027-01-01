@@ -95,7 +95,7 @@ export const GRADE_HOME = [
   ['/assets/icon-p-geladeira.webp', 'Geladeira', 'Conserto e manutenção de geladeira e refrigerador comercial, cervejeira, expositor de bebidas e freezer.', '/geladeira-comercial.html', [
     ['Expositor de bebidas', '/expositor-de-bebidas.html'],
     ['Cervejeira', '/cervejeira.html'],
-    ['Conserto de geladeira', '/conserto-de-geladeira.html'],
+    ['Geladeira industrial', '/conserto-de-geladeira.html'],
     ['Freezer comercial', '/conserto-de-freezer-comercial.html'],
   ]],
   ['/assets/icon-balcao-foto.webp', 'Balcão refrigerado', 'Conserto e manutenção de balcões refrigerados, vitrines e balcões de frios, açougue, pescado e alimentos.', '/balcao-refrigerado.html'],
