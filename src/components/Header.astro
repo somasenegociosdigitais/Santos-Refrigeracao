@@ -1,53 +1,18 @@
 ---
-/** Barra superior + navegação. O menu mobile abre por checkbox + :checked,
- *  sem JavaScript. O estado "scrolled" com blur foi retirado na migração:
- *  dependia de listener de scroll no React e vale menos que o JS que custa. */
+/** Topo. O menu do celular abre por checkbox + :checked, sem JavaScript. */
 import Icone from './Icone.astro';
-import Logo from './Logo.astro';
-import { NEGOCIO, MENU } from '../data/site.js';
-// Blog entra antes de Contato. Fica aqui, e não no site.js, para a entrega não
-// precisar mexer no site.js.
-const ITENS = [...MENU.slice(0, -1), { label: 'Blog', href: '/blog.html' }, MENU[MENU.length - 1]];
+import { NEGOCIO } from '../data/site.js';
+const ITENS = [['Serviços','/#servicos'],['Contratos','/contrato-de-manutencao-refrigeracao.html'],['Quem somos','/#about'],['Regiões','/#area'],['Blog','/blog.html'],['Contato','/contato.html']];
+const zap = 'https://wa.me/' + NEGOCIO.whatsapp;
 ---
-<header id="top" style="position:sticky;top:0;z-index:50">
-<div style="background:var(--blue-950);color:rgba(255,255,255,0.88);font-size:var(--fs-sm)">
-<div class="ds-container" style="display:flex;align-items:center;justify-content:space-between;height:40px;gap:16px">
-<div style="display:flex;align-items:center;gap:20px">
-<a href={'tel:' + NEGOCIO.telefoneE164} data-origem="cabecalho-telefone" style="display:inline-flex;align-items:center;gap:7px;color:inherit;text-decoration:none"><Icone nome="phone" tam={15} cor="var(--cyan-300)" /> {NEGOCIO.telefone}</a>
-<span class="hide-sm" style="display:inline-flex;align-items:center;gap:7px"><Icone nome="clock" tam={15} cor="var(--cyan-300)" /> {NEGOCIO.horario}</span>
-</div>
-<div style="display:flex;align-items:center;gap:14px">
-<span class="hide-sm" style="display:inline-flex;align-items:center;gap:7px"><Icone nome="map-pin" tam={15} cor="var(--cyan-300)" /> Rio de Janeiro · Grande Rio</span>
-<a href={'https://wa.me/' + NEGOCIO.whatsapp} target="_blank" rel="noopener nofollow" aria-label="Falar no WhatsApp" style="display:inline-flex"><Icone nome="message-circle" tam={16} cor="var(--cyan-300)" /><span class="ancora-oculta">Falar no WhatsApp</span></a>
-</div>
-</div>
-</div>
-<div style="background:var(--white);border-bottom:1px solid var(--border-subtle)">
+<header id="top" class="topo">
 <input type="checkbox" id="menu-mobile" class="menu-toggle" aria-hidden="true">
-<div class="ds-container" style="display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px">
-<a href="/" aria-label="Santos Refrigeração — início"><Logo tam={36} /></a>
-<nav class="nav-links" style="display:flex;align-items:center;gap:26px">
-{ITENS.map((l) => (
-  <a href={l.href} style="font-family:var(--font-body);font-weight:600;font-size:var(--fs-sm);color:var(--text-body);white-space:nowrap;text-decoration:none">{l.label}</a>
-))}
-</nav>
-<div style="display:flex;align-items:center;gap:10px">
-<a class="header-cta" href={'https://wa.me/' + NEGOCIO.whatsapp} target="_blank" rel="noopener nofollow" style="display:inline-flex;align-items:center;gap:8px;background:var(--color-whatsapp);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:var(--fs-sm);padding:10px 18px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="message-circle" tam={18} />WhatsApp</a>
-<a class="mobile-action" href={'tel:' + NEGOCIO.telefoneE164} aria-label="Ligar" style="display:none;align-items:center;justify-content:center;width:42px;height:42px;border-radius:var(--radius-md);background:var(--blue-100);color:var(--color-primary)"><Icone nome="phone" tam={20} /></a>
-<a class="mobile-action" href={'https://wa.me/' + NEGOCIO.whatsapp} target="_blank" rel="noopener nofollow" aria-label="WhatsApp" style="display:none;align-items:center;justify-content:center;width:42px;height:42px;border-radius:var(--radius-md);background:var(--color-whatsapp);color:var(--white)"><Icone nome="message-circle" tam={20} /><span class="ancora-oculta">WhatsApp</span></a>
-<label class="menu-btn" for="menu-mobile" style="cursor:pointer;color:var(--text-strong);padding:4px">
-<span class="ancora-oculta">Menu</span>
-<span class="icone-abrir" style="display:inline-flex"><Icone nome="menu" tam={26} /></span>
-<span class="icone-fechar"><Icone nome="x" tam={26} /></span>
-</label>
+<div class="w ds-container" style="max-width:1240px">
+<a class="marca" href="/"><img src="/assets/premium/logo.webp" alt="" width="44" height="44"><span>Santos<br>Refrigeração</span></a>
+<nav aria-label="Principal">{ITENS.map(([l, h]) => (<a href={h}>{l}</a>))}</nav>
+<a class="tel" href={'tel:' + NEGOCIO.telefoneE164} data-origem="cabecalho-telefone">{NEGOCIO.telefone}</a>
+<a class="b" href={zap} target="_blank" rel="noopener nofollow"><Icone nome="message-circle" tam={18} />WhatsApp</a>
+<label class="menu-btn" for="menu-mobile"><span class="ancora-oculta">Menu</span><span class="icone-abrir" style="display:inline-flex"><Icone nome="menu" tam={26} /></span><span class="icone-fechar"><Icone nome="x" tam={26} /></span></label>
 </div>
-</div>
-<div class="mobile-menu">
-<div class="ds-container" style="display:flex;flex-direction:column;gap:4px">
-{ITENS.map((l) => (
-  <a href={l.href} style="font-family:var(--font-body);font-weight:600;color:var(--text-body);padding:10px 4px;text-decoration:none">{l.label}</a>
-))}
-</div>
-</div>
-</div>
+<div class="mobile-menu"><div class="w">{ITENS.map(([l, h]) => (<a href={h}>{l}</a>))}<a href={'tel:' + NEGOCIO.telefoneE164} data-origem="cabecalho-telefone">Ligar: {NEGOCIO.telefone}</a></div></div>
 </header>

@@ -33,12 +33,13 @@ import { NEGOCIO } from '../data/site.js';
 <script is:inline>
 (function () {
   var sr = window.sr;
-  var dlg = document.getElementById('modal-zap'), form = document.getElementById('form-zap'), erro = document.getElementById('modal-zap-erro'), origemAtual = '';
+  var dlg = document.getElementById('modal-zap'), form = document.getElementById('form-zap'), erro = document.getElementById('modal-zap-erro'), origemAtual = '', textoAtual = '';
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a || a.hasAttribute('data-sr-direto') || !/wa\.me|api\.whatsapp\.com/.test(a.getAttribute('href'))) return;
     e.preventDefault();
     origemAtual = sr.origem(a);
+    textoAtual = a.getAttribute('data-pedido') || '';
     sr.evento('whatsapp_click', { cta_source: origemAtual });
     erro.style.display = 'none';
     if (dlg.showModal) dlg.showModal(); else sr.abrir('Olá, vim pelo site e gostaria de um orçamento.');
@@ -52,7 +53,7 @@ import { NEGOCIO } from '../data/site.js';
     var codigo = sr.codigo();
     sr.evento('whatsapp_lead', { lead_code: codigo, cta_source: origemAtual, lead_tipo: 'sem_dados' });
     sr.planilha({ tipo: 'WhatsApp (sem dados)', codigo: codigo, origem: origemAtual });
-    sr.abrir('Olá, vim pelo site e gostaria de um orçamento.\n\nCódigo do site: ' + codigo);
+    sr.abrir((textoAtual || 'Olá, vim pelo site e gostaria de um orçamento.') + '\n\nCódigo do site: ' + codigo);
     form.reset(); dlg.close();
   });
   form.addEventListener('submit', function (e) {
@@ -62,7 +63,7 @@ import { NEGOCIO } from '../data/site.js';
     var codigo = sr.codigo();
     sr.evento('whatsapp_lead', { lead_code: codigo, cta_source: origemAtual });
     sr.planilha({ tipo: 'WhatsApp', codigo: codigo, nome: nome, telefone: tel, origem: origemAtual });
-    sr.abrir('Olá, vim pelo site e gostaria de um orçamento. Nome: ' + nome + '. Telefone: ' + tel + '.\n\nCódigo do site: ' + codigo);
+    sr.abrir((textoAtual || 'Olá, vim pelo site e gostaria de um orçamento.') + ' Nome: ' + nome + '. Telefone: ' + tel + '.\n\nCódigo do site: ' + codigo);
     form.reset(); dlg.close();
   });
 })();

@@ -1,0 +1,10 @@
+---
+import Icone from './Icone.astro';
+import { NEGOCIO, wa } from '../data/site.js';
+const { titulo, corpo = [], href = wa('Olá! Vim pelo site e preciso de atendimento em refrigeração comercial.') } = Astro.props;
+---
+<section class="fim"><div>
+<h2 class="h2">{titulo}</h2>
+{corpo.map((p) => (<p set:html={p}></p>))}
+<div class="bts"><a class="b" href={href} target="_blank" rel="noopener nofollow"><Icone nome="message-circle" tam={20} />Falar no WhatsApp</a><a class="b l" href={'tel:' + NEGOCIO.telefoneE164}>{NEGOCIO.telefone}</a></div>
+</div><figure><img src="/assets/premium/gelinho.webp" alt="Gelinho, mascote da Santos Refrigeração" loading="lazy" width="1000" height="672"></figure></section>

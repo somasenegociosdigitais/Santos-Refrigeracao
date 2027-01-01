@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icone from '../components/Icone.astro';
 import { NEGOCIO, AREAS, AREA_PAGINAS, GRADE_HOME, EMPRESA_SCHEMA, wa } from '../data/site.js';
 import conteudo from '../data/conteudo.json';
+import Fim from '../components/Fim.astro';
 import Faq from '../components/Faq.astro';
 import fs from 'node:fs';
 
@@ -68,6 +69,14 @@ const confia = [
   ['map-pin', 'No local ou na oficina', 'Atendemos no seu endereço ou na nossa oficina, bem localizada no Rio.'],
   ['badge-check', 'Técnicos especializados', 'Equipe experiente, peças de qualidade e garantia no serviço.'],
 ];
+const P = '/assets/premium/';
+const FOTO = { '/camara-fria.html': 'camara2', '/maquina-de-gelo.html': 'gelo', '/chopeiras.html': 'chopeira', '/balcao-refrigerado.html': 'balcao', '/geladeira-comercial.html': 'geladeira', '/ilha-de-congelados.html': 'ilha', '/ultra-freezer.html': 'ultra', '/refresqueira.html': 'refresqueira', '/ar-condicionado.html': 'ar', '/gela-caneca.html': 'caneca' };
+const ORDEM = ['/camara-fria.html', '/maquina-de-gelo.html'];
+const grade = [...GRADE_HOME].filter((g) => FOTO[g[3]]).sort((a, b) => (ORDEM.indexOf(a[3]) + 1 || 9) - (ORDEM.indexOf(b[3]) + 1 || 9));
+const adega = GRADE_HOME.find((g) => g[3] === '/adega-vinhos.html');
+const temps = [['t30', 'Ultra freezer a −30 °C', '−30°', 10, 'Painel de um ultra freezer marcando 30 graus negativos', '40% 12%'], ['t18', 'Gela caneca a −18 °C', '−18°', 46, 'Painel de um gela caneca marcando 18 graus negativos', '82% 50%'], ['t8', 'Cervejeira a −7,9 °C', '−7,9°', 76, 'Termostato de uma cervejeira marcando 7,9 graus negativos', '66% 50%']];
+const equip = [['Câmara fria', 'uma câmara fria'], ['Máquina de gelo', 'uma máquina de gelo'], ['Chopeira', 'uma chopeira'], ['Cervejeira', 'uma cervejeira'], ['Balcão refrigerado', 'um balcão refrigerado'], ['Geladeira comercial', 'uma geladeira comercial'], ['Ilha de congelados', 'uma ilha de congelados'], ['Ar-condicionado', 'um ar-condicionado'], ['Outro', 'um equipamento de refrigeração']];
+const sint = ['Não está gelando', 'Não liga', 'Vazando água', 'Fazendo barulho', 'Quero instalar', 'Quero um contrato'];
 ---
 <Base
   titulo="Refrigeração Comercial no Rio de Janeiro | Santos Refrigeração"
@@ -76,192 +85,100 @@ const confia = [
   caminho="/"
   jsonld={jsonld}
 >
+<section class="ab inicio"><div>
+<h1>Refrigeração comercial no Rio de Janeiro e Grande Rio</h1>
+<p class="lead">A <strong>Santos Refrigeração Comercial</strong> instala, conserta e faz manutenção para bares, restaurantes, mercados, açougues, padarias, distribuidoras e cozinhas profissionais. O técnico mede, mostra o problema e fecha o preço antes de começar.</p>
+<div class="bts"><a class="b" href="#pedido"><Icone nome="message-circle" tam={20} />Pedir atendimento</a></div>
+<div class="esc-t"><p id="leg" aria-live="polite"><b>{temps[0][1]}</b>Foto de painel feita pela equipe em atendimento.</p>
+<div class="reg" role="group" aria-label="Escolha a temperatura">{temps.map(([f, l, r, x], i) => (<button type="button" style={'left:' + x + '%'} aria-pressed={i === 0 ? 'true' : 'false'} data-l={l}>{r}</button>))}</div></div>
+</div><figure id="fotos">{temps.map(([f, l, r, x, alt, pos], i) => (<img class={i === 0 ? 'on' : ''} src={P + f + '.webp'} alt={alt} width="1200" height="900" style={'object-position:' + pos} loading={i ? 'lazy' : 'eager'} fetchpriority={i ? 'low' : 'high'}>))}</figure></section>
 
-<section style="background:linear-gradient(135deg,var(--blue-900) 0%,var(--blue-700) 60%,var(--blue-600) 100%);position:relative;overflow:hidden;color:var(--white)">
-<div style="position:absolute;top:-120px;right:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(32,190,220,0.22),transparent 70%)"></div>
-<div class="ds-container" style="position:relative;padding-block:clamp(56px,9vw,96px)">
-<div style="display:flex;flex-direction:column;gap:24px;align-items:center;text-align:center;max-width:780px;margin-inline:auto">
-<span style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.18);padding:7px 14px;border-radius:var(--radius-pill);font-size:var(--fs-sm);font-weight:700"><Icone nome="snowflake" tam={16} cor="var(--cyan-300)" /> Refrigeração comercial</span>
-<h1 style="font-size:clamp(2.15rem,1.1rem + 4.4vw,3.4rem);line-height:1.05;color:var(--white);margin:0;text-wrap:balance"><span style="color:var(--cyan-300)">Refrigeração comercial</span> no Rio de Janeiro e Grande Rio</h1>
-<p style="font-size:var(--fs-lg);color:rgba(255,255,255,0.88);margin:0;line-height:var(--lh-normal);text-wrap:pretty">A <strong>Santos Refrigeração Comercial</strong> é especializada em instalação, conserto e manutenção preventiva e corretiva de equipamentos de refrigeração para empresas no Rio de Janeiro e Grande Rio. Atendemos bares, restaurantes, mercados, açougues, padarias, distribuidoras, cozinhas profissionais e indústrias que precisam manter seus equipamentos funcionando com segurança e eficiência.</p>
-<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:6px">
-<a href="/contato.html" style="display:inline-flex;align-items:center;gap:10px;background:var(--color-whatsapp);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:var(--fs-base);padding:14px 24px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="message-circle" tam={20} />Peça seu orçamento</a>
-<a href="#servicos" style="display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.3);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:var(--fs-base);padding:14px 24px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="arrow-down" tam={18} />Ver serviços</a>
-</div>
-<div style="display:flex;gap:22px;flex-wrap:wrap;justify-content:center;margin-top:12px">
-{[['shield-check','Orçamento sem compromisso'],['truck','Atendemos no local'],['badge-check','Preço fechado antes']].map(([ic, tx]) => (
-  <span style="display:inline-flex;align-items:center;gap:8px;font-size:var(--fs-sm);font-weight:600;color:rgba(255,255,255,0.9)"><Icone nome={ic} tam={18} cor="var(--cyan-300)" /> {tx}</span>
-))}
-</div>
-</div>
-</div>
-</section>
+<section class="faixa aco" id="pedido"><div class="w ped">
+<form id="fped"><h2 class="h2">O que parou de gelar?</h2>
+<fieldset><legend>Equipamento</legend><div class="ch">{equip.map(([t, a], i) => (<label><input type="radio" name="e" value={a} checked={i === 1}><span>{t}</span></label>))}</div></fieldset>
+<fieldset><legend>O que está acontecendo</legend><div class="ch">{sint.map((t, i) => (<label><input type="radio" name="s" value={t} checked={i === 0}><span>{t}</span></label>))}</div></fieldset></form>
+<div class="msg"><h3>Sua mensagem está pronta</h3><p id="tx">Olá! Tenho uma máquina de gelo com problema: não está gelando. Podem me atender?</p>
+<a class="b" id="ir" href={wa('Olá! Tenho uma máquina de gelo com problema: não está gelando. Podem me atender?')} data-origem="monta-pedido" data-pedido="Olá! Tenho uma máquina de gelo com problema: não está gelando. Podem me atender?" target="_blank" rel="noopener nofollow"><Icone nome="message-circle" tam={20} />Enviar pelo WhatsApp</a>
+<small>Segunda a sexta, das 8h às 18h. Sábado, das 8h às 13h.</small></div>
+</div></section>
 
-<div class="ds-container" style="margin-top:-44px;position:relative;z-index:2">
-<div class="trust-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
-{confia.map(([ic, titulo, txt]) => (
-  <div style="background:var(--white);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);padding:24px;display:flex;gap:16px;align-items:flex-start">
-  <span style="display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;flex:0 0 auto;border-radius:var(--radius-md);background:linear-gradient(150deg,var(--blue-600),var(--blue-800));color:var(--white)"><Icone nome={ic} tam={24} /></span>
-  <div>
-  <h3 style="font-size:var(--fs-h4);margin:0 0 4px">{titulo}</h3>
-  <p style="font-size:var(--fs-sm);color:var(--text-muted);margin:0;line-height:var(--lh-normal)">{txt}</p>
-  </div>
-  </div>
-))}
-</div>
-</div>
+<section class="faixa" id="servicos"><div class="w">
+<div class="cab"><h2 class="h2">Nossos serviços de refrigeração comercial</h2><p>As fotos são de atendimentos da própria equipe. Toque no equipamento para ver sinais de defeito, serviços e dúvidas comuns.</p></div>
+<div class="gs">{grade.map(([ic, t, x, h, subs], i) => (
+<article class={i === 0 ? 'x' : i === 1 ? 'y' : ''}><a href={h}><figure><img src={P + FOTO[h] + '.webp'} alt={t + ', foto de atendimento da Santos Refrigeração'} width="900" height="675" loading="lazy" decoding="async"></figure><h3>{t}</h3></a><p>{x}</p>{subs && (<div class="sub">{subs.map(([l, u]) => (<a href={u}>{l}</a>))}</div>)}</article>
+))}</div>
+<p class="mais">Também cuidamos de <a href={adega[3]}>adega climatizada de vinhos</a>. Não encontrou seu equipamento? <a href={zapOutro} target="_blank" rel="noopener nofollow">Pergunte pelo WhatsApp</a>.</p>
+</div></section>
 
-<section style="background:var(--surface-page);padding-block:clamp(56px,8.5vw,92px)">
-<div class="ds-container">
-<div class="split-grid" style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:clamp(32px,5vw,56px);align-items:flex-start">
-<div style="display:flex;flex-direction:column;gap:18px">
-<span class="ds-eyebrow">O que fazemos</span>
-<h2 style="font-size:var(--fs-h2);margin:0;text-wrap:balance">Assistência técnica em refrigeração comercial</h2>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">Realizamos serviços em <a href="/camara-fria.html">câmara fria</a>, <a href="/chopeiras.html">chopeira</a>, <a href="/geladeira-comercial.html">geladeira comercial</a>, <a href="/conserto-de-freezer-comercial.html">freezer comercial</a>, <a href="/cervejeira.html">cervejeira</a>, <a href="/expositor-de-bebidas.html">expositor de bebidas</a>, <a href="/balcao-refrigerado.html">balcão refrigerado</a>, <a href="/ilha-de-congelados.html">ilha de congelados</a>, <a href="/ultra-freezer.html">ultra freezer</a>, <a href="/maquina-de-gelo.html">máquina de gelo</a>, <a href="/refresqueira.html">refresqueira</a> e outros equipamentos comerciais.</p>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">Nosso atendimento é baseado em avaliação técnica, medições e transparência. Você recebe o diagnóstico e o <strong>preço fechado antes da execução</strong>. Nenhum serviço é realizado sem sua aprovação.</p>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">Um equipamento de refrigeração parado pode comprometer alimentos, bebidas, estoque e a operação de uma empresa. Por isso, o diagnóstico precisa identificar a causa real do problema, em vez de apenas substituir componentes sem verificar o sistema.</p>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">A Santos Refrigeração realiza atendimento técnico no endereço do cliente e, quando aplicável, serviços em oficina. Nossa equipe avalia o equipamento, verifica os componentes envolvidos e apresenta a solução indicada.</p>
-<p style="font-size:var(--fs-base);color:var(--text-strong);margin:0;line-height:var(--lh-relaxed)"><strong>Santos Refrigeração: assistência técnica em refrigeração comercial no Rio de Janeiro, Niterói e Grande Rio.</strong></p>
-</div>
-<div style="background:var(--surface-card);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:14px">
-<h3 style="font-size:var(--fs-h4);margin:0">Atendemos</h3>
-<ul style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:9px;color:var(--text-body);line-height:var(--lh-normal)">
-{atendemos.map((x) => (<li>{x}</li>))}
-</ul>
-</div>
-</div>
-</div>
-</section>
+<section class="emp"><a href="/contrato-de-manutencao-refrigeracao.html"><h2 class="h2">Muitos equipamentos? Um contrato cuida de todos.</h2><p>Levantamento no local, visitas programadas e relatório do que foi feito.</p></a>
+<a href="/refrigeracao-para-supermercados.html"><img src="/assets/trab-gcom-1.webp" alt="" loading="lazy" width="900" height="1200"><h3>Supermercados e mercados</h3></a>
+<a href="/refrigeracao-para-hoteis.html"><img src="/assets/trab-mg-5.webp" alt="" loading="lazy" width="900" height="1200"><h3>Hotéis e pousadas</h3></a></section>
 
-<section id="servicos" style="background:var(--surface-subtle);padding-block:clamp(56px,8.5vw,92px)">
-<div class="ds-container">
-<div style="display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;max-width:680px;margin-inline:auto;margin-bottom:clamp(32px,5vw,48px)">
-<span class="ds-eyebrow">Nossos serviços</span>
-<h2 style="font-size:var(--fs-h2);margin:0;text-wrap:balance">Nossos serviços de <span style="color:var(--color-primary)">refrigeração comercial</span></h2>
-<p style="font-size:var(--fs-lg);color:var(--text-muted);margin:0;line-height:var(--lh-normal)">Câmara fria, chopeira, geladeira comercial, balcão refrigerado e os demais equipamentos que atendemos. Clique para ver cada serviço.</p>
-</div>
-<ul class="cards-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:0;padding:0">
-{GRADE_HOME.map(([icone, titulo, txt, href, subs]) => (
-  <li class="card-equip">
-  <span style="display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:var(--radius-md);background:var(--blue-100)"><img src={icone} alt={titulo} loading="lazy" decoding="async" width="48" height="48" style="width:48px;height:48px;object-fit:contain;display:block"></span>
-  <h3 style="font-family:var(--font-display);font-weight:700;font-size:var(--fs-h4);margin:0"><a class="card-cobre" href={href} style="color:var(--text-strong)">{titulo}</a></h3>
-  <p style="font-family:var(--font-body);font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-normal)">{txt}</p>
-  {subs && (
-    <ul class="card-subs" style="display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;padding:0;list-style:none">
-    {subs.map(([label, sh]) => (
-      <li style="display:flex"><a href={sh} style="display:inline-flex;background:var(--blue-100);color:var(--color-primary);font-family:var(--font-body);font-weight:600;font-size:var(--fs-sm);padding:5px 11px;border-radius:var(--radius-pill);white-space:nowrap;text-decoration:none">{label}</a></li>
-    ))}
-    </ul>
-  )}
-  <a class="card-saiba" href={href} style="display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:10px;font-family:var(--font-body);font-weight:700;font-size:var(--fs-sm);color:var(--color-primary)">Saiba mais <Icone nome="arrow-right" tam={15} /></a>
-  </li>
-))}
-</ul>
-<p style="text-align:center;font-size:var(--fs-base);color:var(--text-muted);margin:36px auto 0;max-width:640px;line-height:var(--lh-normal)"><strong>Não encontrou seu equipamento?</strong> Entre em contato e informe o tipo, a marca e o problema apresentado para verificarmos a possibilidade de atendimento.</p>
-<div style="display:flex;justify-content:center;margin-top:18px">
-<a href={zapOutro} target="_blank" rel="noopener nofollow" style="display:inline-flex;align-items:center;gap:10px;background:var(--color-whatsapp);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:var(--fs-base);padding:14px 24px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="message-circle" tam={20} />Não achou seu equipamento? Fale conosco</a>
-</div>
-</div>
-</section>
+<section class="faixa"><div class="w duo"><div><h2 class="h2">Assistência técnica em refrigeração comercial</h2><div class="txt">
+<p>Realizamos serviços em <a href="/camara-fria.html">câmara fria</a>, <a href="/chopeiras.html">chopeira</a>, <a href="/geladeira-comercial.html">geladeira comercial</a>, <a href="/conserto-de-freezer-comercial.html">freezer comercial</a>, <a href="/cervejeira.html">cervejeira</a>, <a href="/expositor-de-bebidas.html">expositor de bebidas</a>, <a href="/balcao-refrigerado.html">balcão refrigerado</a>, <a href="/ilha-de-congelados.html">ilha de congelados</a>, <a href="/ultra-freezer.html">ultra freezer</a>, <a href="/maquina-de-gelo.html">máquina de gelo</a>, <a href="/refresqueira.html">refresqueira</a> e outros equipamentos comerciais.</p>
+<p>Nosso atendimento é baseado em avaliação técnica, medições e transparência. Você recebe o diagnóstico e o <strong>preço fechado antes da execução</strong>. Nenhum serviço é realizado sem sua aprovação.</p>
+<p>Um equipamento de refrigeração parado pode comprometer alimentos, bebidas, estoque e a operação de uma empresa. Por isso, o diagnóstico precisa identificar a causa real do problema, em vez de apenas substituir componentes sem verificar o sistema.</p>
+<p>A Santos Refrigeração realiza atendimento técnico no endereço do cliente e, quando aplicável, serviços em oficina. Nossa equipe avalia o equipamento, verifica os componentes envolvidos e apresenta a solução indicada.</p>
+<p><strong>Santos Refrigeração: assistência técnica em refrigeração comercial no Rio de Janeiro, Niterói e Grande Rio.</strong></p>
+</div></div><div><h3>Atendemos</h3><ul class="lista">{atendemos.map((x) => (<li>{x}</li>))}</ul></div></div></section>
 
-<section style="background:var(--surface-page);padding-block:clamp(56px,8.5vw,92px)">
-<div class="ds-container">
-<div style="max-width:900px;margin-inline:auto;display:flex;flex-direction:column;gap:18px">
-<span class="ds-eyebrow" style="align-self:center">Atendimento</span>
-<h2 style="font-size:var(--fs-h2);margin:0;text-align:center;text-wrap:balance">Como funciona nosso atendimento</h2>
-<ol style="list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:12px">
-{passos.map(([tit, txt], i) => (
-  <li style="display:flex;gap:14px;align-items:flex-start;background:var(--white);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:14px 18px">
-  <span style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:var(--radius-pill);background:var(--color-primary);color:var(--white);font-family:var(--font-display);font-weight:700;font-size:var(--fs-sm)">{i + 1}</span>
-  <span style="font-size:var(--fs-base);color:var(--text-body);line-height:var(--lh-normal);padding-top:3px"><strong>{tit}:</strong> {txt}</span>
-  </li>
-))}
-</ol>
-</div>
-</div>
-</section>
+<section class="com esc"><figure><img src={P + 'tecnico.webp'} alt="Técnico da Santos uniformizado durante a instalação de um equipamento" loading="lazy" width="900" height="1200"></figure>
+<div><h2 class="h2">Como funciona nosso atendimento</h2><ol>{passos.map(([t, x], i) => (<li><b>{i + 1}</b><div><h3>{t}</h3><p>{x.charAt(0).toUpperCase() + x.slice(1)}</p></div></li>))}</ol></div></section>
 
-<section id="sobre" style="background:var(--surface-page);padding-block:clamp(56px,8.5vw,92px)">
-<span id="about"></span>
-<div class="ds-container">
-<div class="split-grid" style="display:grid;grid-template-columns:0.95fr 1.05fr;gap:56px;align-items:center">
-<div class="about-head-mobile" style="display:none;flex-direction:column;gap:12px">
-<span class="ds-eyebrow">Quem somos</span>
-<p style="font-family:var(--font-display);font-weight:700;color:var(--text-strong);font-size:var(--fs-h2);line-height:1.15;margin:0;text-wrap:balance">Por que contratar a <span style="color:var(--color-accent-strong)">Santos Refrigeração</span>?</p>
-</div>
-<div>
-<div style="border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-md)">
-<img src="/assets/equipe-mascote.webp" alt="Técnico da Santos Refrigeração ao lado do mascote, um cubo de gelo com boné da empresa" width="1200" height="807" style="width:100%;height:auto;display:block;background:var(--blue-100)">
-</div>
-<div style="display:flex;align-items:center;gap:14px;background:var(--color-cta);color:var(--ink);border-radius:var(--radius-lg);padding:14px 20px;box-shadow:var(--shadow-cta);margin-top:16px">
-<strong style="font-family:var(--font-display);font-weight:800;font-size:30px;line-height:1;flex:0 0 auto">12 anos</strong>
-<span style="font-size:var(--fs-sm);font-weight:600;line-height:1.35">cuidando da refrigeração do seu negócio</span>
-</div>
-</div>
-<div style="display:flex;flex-direction:column;gap:22px">
-<div class="about-head-desktop" style="display:flex;flex-direction:column;gap:12px">
-<span class="ds-eyebrow">Quem somos</span>
-<h2 style="font-size:var(--fs-h2);margin:0;text-wrap:balance">Por que contratar a <span style="color:var(--color-accent-strong)">Santos Refrigeração</span>?</h2>
-</div>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">Há 12 anos atendendo bares, mercados, restaurantes e padarias no Rio, a Santos Refrigeração constrói sua atuação com foco em diagnóstico técnico, transparência e compromisso com o serviço executado.</p>
-<p style="font-size:var(--fs-base);color:var(--text-strong);margin:0;font-weight:700">Nossos princípios de atendimento:</p>
-<ul style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;color:var(--text-body);line-height:var(--lh-normal)">
-{principios.map((x) => (<li>{x}</li>))}
-</ul>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">A Santos Refrigeração é uma prestadora de serviços técnicos de <a href="/tecnico-refrigeracao-comercial.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">assistência técnica em refrigeração comercial</a>. <strong>Não vendemos equipamentos nem peças avulsas.</strong></p>
-<div style="margin-top:10px">
-<a href={zap} target="_blank" rel="noopener nofollow" style="display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:var(--color-whatsapp);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:var(--fs-base);padding:14px 24px;border-radius:var(--radius-md);text-decoration:none;width:fit-content"><Icone nome="message-circle" tam={20} />Solicitar atendimento</a>
-</div>
-</div>
-</div>
-</div>
-</section>
+<section class="faixa" id="sobre"><span id="about"></span><div class="w duo">
+<div><h2 class="h2">Por que contratar a Santos Refrigeração?</h2><div class="txt">
+<p>Há 12 anos atendendo bares, mercados, restaurantes e padarias no Rio, a Santos Refrigeração constrói sua atuação com foco em diagnóstico técnico, transparência e compromisso com o serviço executado.</p>
+<p>A Santos Refrigeração é uma prestadora de serviços técnicos de <a href="/tecnico-refrigeracao-comercial.html">assistência técnica em refrigeração comercial</a>. <strong>Não vendemos equipamentos nem peças avulsas.</strong></p></div></div>
+<div><h3>Nossos princípios de atendimento</h3><ul class="lista">{principios.map((x) => (<li>{x}</li>))}</ul></div></div></section>
 
-<section id="area" style="background:var(--surface-section);padding-block:clamp(56px,8.5vw,92px)">
-<div class="ds-container">
-<div class="split-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center">
-<div style="display:flex;flex-direction:column;gap:18px">
-<span class="ds-eyebrow">Área de atendimento</span>
-<h2 style="font-size:var(--fs-h2);margin:0;text-wrap:balance">Onde atendemos</h2>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">Nossa <a href="/refrigeracao-cascadura.html">oficina fica em Cascadura</a>, na Zona Norte do Rio de Janeiro. A partir dessa estrutura, realizamos atendimentos no endereço de clientes em diferentes regiões da capital e do Grande Rio.</p>
-<p style="font-size:var(--fs-base);color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)" set:html={'Atendemos Rio de Janeiro, Zona Norte, Zona Sul, Zona Oeste, Centro, ' + listaCidades + ', além de outras localidades mediante consulta e agendamento. Consulte as páginas de atendimento local para conhecer os serviços disponíveis em cada região.'}></p>
-<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:4px">
-{AREAS.map((a) => AREA_PAGINAS[a] ? (
-  <a href={AREA_PAGINAS[a]} style="display:inline-flex;align-items:center;gap:6px;background:var(--white);border:1px solid var(--blue-200);border-radius:var(--radius-pill);padding:7px 14px;font-family:var(--font-body);font-size:var(--fs-sm);font-weight:700;color:var(--color-primary);text-decoration:none"><Icone nome="map-pin" tam={14} cor="var(--color-primary)" /> {a}</a>
-) : (
-  <span style="display:inline-flex;align-items:center;gap:6px;background:var(--white);border:1px solid var(--border-subtle);border-radius:var(--radius-pill);padding:7px 14px;font-family:var(--font-body);font-size:var(--fs-sm);font-weight:600;color:var(--text-body)"><Icone nome="map-pin" tam={14} cor="var(--color-primary)" /> {a}</span>
-))}
-</div>
-<a href="/refrigeracao-cascadura.html" style="display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:12px;background:var(--color-primary);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:var(--fs-base);padding:13px 22px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="map-pin" tam={18} />Refrigeração em Cascadura e Zona Norte<Icone nome="arrow-right" tam={16} /></a>
-</div>
-<div style="border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-md);border:1px solid var(--border-subtle);aspect-ratio:4 / 3.2;background:var(--blue-100)">
-<img src="/assets/opt-s1.webp" alt="Rio de Janeiro — área de atendimento da Santos Refrigeração" loading="lazy" decoding="async" width="800" height="640" style="width:100%;height:100%;object-fit:cover;display:block">
-</div>
-</div>
-</div>
-</section>
+<section class="faixa aco" id="area"><div class="w duv"><div><h2 class="h2">Onde atendemos no Rio e Grande Rio</h2><div class="txt" style="margin-top:20px"><p>Nossa <a href="/refrigeracao-cascadura.html">oficina fica em Cascadura</a>, na Zona Norte do Rio de Janeiro. A partir dela, atendemos no endereço do cliente na capital e no Grande Rio. Outras localidades, mediante consulta.</p></div></div>
+<ul class="reg-l">{AREAS.map((a) => (<li>{AREA_PAGINAS[a] ? <a href={AREA_PAGINAS[a]}>{a}</a> : <span>{a}</span>}</li>))}</ul></div></section>
 
-<section style="background:var(--surface-page);padding-block:clamp(56px,8.5vw,92px)">
-<div class="ds-container">
-<div style="display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;max-width:680px;margin-inline:auto;margin-bottom:clamp(32px,5vw,48px)">
-<span class="ds-eyebrow">Perguntas frequentes</span>
-<h2 style="font-size:var(--fs-h2);margin:0;text-wrap:balance">Perguntas frequentes — Santos Refrigeração</h2>
-</div>
-<Faq itens={faqHome} />
-</div>
-</section>
+<section class="faixa"><div class="w duv"><h2 class="h2">Perguntas frequentes</h2><Faq itens={faqHome} /></div></section>
+<Fim titulo="Precisa de assistência técnica em refrigeração comercial?" href={zap} corpo={['Informe qual equipamento precisa de atendimento e onde ele está. Nossa equipe verifica a disponibilidade para a avaliação técnica. Se preferir, use a <a href="/contato.html">página de contato</a>.']} />
 
-<section style="background:linear-gradient(135deg,var(--blue-900),var(--blue-700));padding-block:clamp(48px,7vw,64px)">
-<div class="ds-container" style="display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap">
-<div style="max-width:640px">
-<h2 style="font-size:var(--fs-h2);color:var(--white);margin:0 0 8px;text-wrap:balance">Precisa de assistência técnica em refrigeração comercial?</h2>
-<p style="font-size:var(--fs-lg);color:rgba(255,255,255,0.82);margin:0">Fale com a Santos Refrigeração. Informe qual equipamento precisa de atendimento e onde está localizado. Nossa equipe verificará a solicitação e a disponibilidade para avaliação técnica.</p>
-</div>
-<div style="display:flex;gap:12px;flex-wrap:wrap">
-<a href={zap} target="_blank" rel="noopener nofollow" style="display:inline-flex;align-items:center;gap:10px;background:var(--color-whatsapp);color:var(--white);font-family:var(--font-body);font-weight:700;padding:14px 24px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="message-circle" tam={20} />Falar no WhatsApp</a>
-<a href="/contato.html" style="display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.3);color:var(--white);font-family:var(--font-body);font-weight:700;padding:14px 24px;border-radius:var(--radius-md);text-decoration:none"><Icone nome="arrow-right" tam={18} />Página de contato</a>
-</div>
-</div>
-</section>
-
+<style>
+.inicio figure img{opacity:0;transition:opacity .45s}.inicio figure img.on{opacity:1}
+.inicio h1{font-size:clamp(36px,4.700vw,62px)}
+.esc-t{padding-top:14px}.esc-t p{color:#e3eaf7;font-size:16px;margin-bottom:10px}.esc-t b{display:block;color:#fff;font-size:20px}
+.reg{position:relative;height:72px;border-top:2px solid #fff;background:repeating-linear-gradient(90deg,#8fa5cf 0 1px,transparent 1px 3.3333%) 0 0/100% 10px no-repeat}
+.reg button{position:absolute;top:-2px;transform:translateX(-50%);background:none;border:0;color:#fff;font:700 clamp(20px,2.300vw,28px)/1 Schib,sans-serif;padding:26px 8px 12px;min-width:64px;min-height:64px;cursor:pointer;white-space:nowrap}
+.reg button::before{content:"";position:absolute;left:50%;top:0;width:3px;height:18px;background:#fff;transform:translateX(-50%);transition:.3s}
+.reg button[aria-pressed=true]{color:var(--laranja)}.reg button[aria-pressed=true]::before{background:var(--laranja);width:9px}
+.ped{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:end}
+.ped fieldset{border:0;padding:0;margin:26px 0 0;min-width:0}.ped legend{font-weight:700;padding:0;margin-bottom:12px;color:var(--tinta)}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch label{position:relative}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ch span{display:flex;align-items:center;min-height:46px;padding:0 17px;background:#fff;color:var(--tinta);border:1.500px solid var(--linha);border-radius:6px}
+.ch input:hover+span{border-color:var(--azul)}.ch input:checked+span{background:var(--azul);border-color:var(--azul);color:#fff;font-weight:600}.ch input:focus-visible+span{outline:3px solid var(--laranja);outline-offset:2px}
+.msg{background:#fff;border-radius:6px;padding:26px;display:grid;gap:18px}.msg h3{font-size:22px}.msg p{background:#dcf5d3;color:var(--tinta);border-radius:12px 12px 2px 12px;padding:14px 16px;min-height:7.500em}.msg small{font-size:15px;color:var(--cinza)}
+.gs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:34px 20px;margin-top:36px}.gs article{grid-column:span 3}.gs .x{grid-column:span 7}.gs .y{grid-column:span 5}
+.gs figure{margin:0 0 14px;height:250px;overflow:hidden;border-radius:4px;background:var(--aco)}.gs .x figure,.gs .y figure{height:420px}.gs img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gs a:hover img{transform:scale(1.03)}
+.gs h3{font-size:22px;line-height:1.2}.gs a:hover h3{text-decoration:underline;text-underline-offset:5px}.gs p{font-size:16px;color:var(--cinza);margin-top:5px}
+.sub{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:2px}.sub a{color:var(--text-link);text-decoration:underline;text-underline-offset:4px;font-size:16px;font-weight:600;padding:8px 0}
+.mais{margin-top:34px;padding-top:20px;border-top:1px solid var(--linha)}.mais a{color:var(--text-link);text-decoration:underline;font-weight:600}
+.emp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);background:var(--azul)}
+.emp a{position:relative;color:#fff;min-height:400px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:30px;text-decoration:none;overflow:hidden}
+.emp a:first-child{padding-left:max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px));justify-content:center}.emp h2,.emp h3{color:#fff;position:relative}.emp h3{font-size:26px}.emp a:hover h2,.emp a:hover h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.emp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.emp a+a::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(12,26,55,.92))}.emp a+a h3{z-index:1}.emp p{color:#e3eaf7;font-size:18px}
+.com{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.com figure{margin:0;position:relative;min-height:560px}.com figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.com>div{padding:clamp(44px,6vw,92px) max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px)) clamp(44px,6vw,92px) clamp(18px,6vw,84px)}.com ol{list-style:none;margin:30px 0 0;padding:0}
+.com li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:16px 0;border-top:1px solid #43588a}.com li>b{font-size:24px;color:var(--laranja);line-height:1.2}.com h3{color:#fff;font-size:21px;line-height:1.25}.com p{color:#d5def0;margin-top:3px}
+.reg-l{list-style:none;margin:0;padding:0;columns:2;column-gap:36px}.reg-l li{break-inside:avoid;border-bottom:1px solid #b3bfcb;font-size:clamp(18px,2.200vw,25px);font-weight:650}.reg-l a,.reg-l span{display:block;padding:13px 0;color:var(--tinta)}.reg-l a{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#8d9bb0}
+@media(max-width:860px){.inicio>div{display:contents}.inicio h1,.inicio .lead,.inicio .bts,.esc-t{margin-inline:18px}.inicio h1{padding-top:28px;order:0}.inicio .lead{order:1;padding-top:16px}.inicio .bts{order:2;padding-top:20px}.inicio figure{order:3;height:70vw;margin-top:26px}.esc-t{order:4;padding-block:18px 8px}
+.ped,.com{grid-template-columns:minmax(0,1fr)}.gs{gap:28px 14px}.gs article{grid-column:span 6}.gs .x,.gs .y{grid-column:1/-1}.gs figure{height:185px}.gs .x figure,.gs .y figure{height:280px}.gs h3{font-size:19px}
+.emp{grid-template-columns:1fr 1fr}.emp a:first-child{grid-column:1/-1;min-height:0;padding:44px 18px}.emp a{min-height:250px;padding:18px}.emp h3{font-size:20px}.com figure{min-height:0;height:96vw;max-height:520px}}
+</style>
+<script is:inline>
+(function () {
+  var b = document.querySelectorAll('.reg button'), f = document.querySelectorAll('#fotos img'), l = document.querySelector('#leg b');
+  b.forEach(function (x, i) { x.addEventListener('click', function () { b.forEach(function (y) { y.setAttribute('aria-pressed', y === x); }); f.forEach(function (y, j) { y.classList.toggle('on', i === j); }); l.textContent = x.dataset.l; }); });
+  var fm = document.getElementById('fped'), tx = document.getElementById('tx'), ir = document.getElementById('ir');
+  function monta() {
+    var d = new FormData(fm), e = d.get('e'), s = d.get('s');
+    var m = s === 'Quero instalar' ? 'Olá! Quero instalar ' + e + '. Podem me atender?' : s === 'Quero um contrato' ? 'Olá! Quero uma proposta de contrato de manutenção para ' + e + ' e outros equipamentos.' : 'Olá! Tenho ' + e + ' com problema: ' + s.toLowerCase() + '. Podem me atender?';
+    tx.textContent = m; ir.setAttribute('data-pedido', m); ir.href = 'https://wa.me/5521967826279?text=' + encodeURIComponent(m);
+  }
+  fm.addEventListener('change', monta); fm.addEventListener('submit', function (e) { e.preventDefault(); }); monta();
+})();
+</script>
 </Base>

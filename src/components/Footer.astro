@@ -1,41 +1,22 @@
 ---
-/** Rodapé. A lista de serviços sai do conteudo.json — página nova aparece
- *  aqui sozinha, sem editar este arquivo (mas NÃO aparece na grade da home,
- *  que é fixa em src/data/site.js). */
-import Icone from './Icone.astro';
-import Logo from './Logo.astro';
+/** Rodapé. As listas saem do conteudo.json: página nova aparece sozinha. */
 import { NEGOCIO } from '../data/site.js';
 import conteudo from '../data/conteudo.json';
-const servicos = Object.values(conteudo).filter((s) => !s.hideFromNav).map((s) => [s.title, '/' + s.slug + '.html']);
+const todas = Object.values(conteudo).filter((s) => !s.hideFromNav);
+const regiao = (s) => /^refrigeracao-(comercial|cascadura)/.test(s.slug);
+const empresa = (s) => /^(contrato|refrigeracao-para)/.test(s.slug);
+const grupos = [['Serviços', todas.filter((s) => !regiao(s) && !empresa(s))], ['Para empresas', todas.filter(empresa)], ['Regiões', todas.filter(regiao)]];
 ---
-<footer style="background:var(--blue-950);color:rgba(255,255,255,0.78);padding-top:64px">
-<div class="ds-container">
-<div class="footer-grid" style="display:grid;grid-template-columns:1.1fr 1.6fr 1fr;gap:48px;padding-bottom:48px">
-<div style="display:flex;flex-direction:column;gap:16px;max-width:340px">
-<Logo tam={38} tone="light" />
-<p style="font-size:var(--fs-sm);line-height:var(--lh-relaxed);margin:0">Refrigeração comercial no Rio de Janeiro e Grande Rio. Instalação, manutenção preventiva e corretiva com técnicos especializados.</p>
-<div style="display:flex;gap:12px;margin-top:4px">
-<a href={'https://wa.me/' + NEGOCIO.whatsapp} target="_blank" rel="noopener nofollow" aria-label="Falar no WhatsApp" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:var(--radius-md);background:rgba(37,211,102,0.16);color:var(--color-whatsapp)"><Icone nome="message-circle" tam={18} /><span class="ancora-oculta">Falar no WhatsApp</span></a>
-<a href={'tel:' + NEGOCIO.telefoneE164} aria-label="Ligar para a Santos Refrigeração" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:var(--radius-md);background:rgba(255,255,255,0.08);color:var(--cyan-300)"><Icone nome="phone" tam={18} /></a>
+<footer class="pe"><div class="w">
+<div class="gr">
+<div><a class="marca" href="/"><img src="/assets/premium/logo.webp" alt="" width="44" height="44"><span>Santos<br>Refrigeração</span></a>
+<address>
+<a href={'tel:' + NEGOCIO.telefoneE164}>{NEGOCIO.telefone}</a>
+<span>{NEGOCIO.endereco.rua}, {NEGOCIO.endereco.cidade} - {NEGOCIO.endereco.estado}, {NEGOCIO.endereco.cep}</span>
+<a href={NEGOCIO.google.maps} target="_blank" rel="noopener" style="text-decoration:underline">Ver no Google Maps</a>
+<span>Segunda a sexta, das 8h às 18h. Sábado, das 8h às 13h.</span>
+</address></div>
+<div class="cols">{grupos.map(([t, l]) => (<div><h2>{t}</h2><ul>{l.map((s) => (<li><a href={'/' + s.slug + '.html'}>{s.title}</a></li>))}</ul></div>))}</div>
 </div>
-</div>
-<div>
-<p style="font-family:var(--font-display);font-weight:600;color:var(--white);font-size:var(--fs-base);margin:0 0 16px">Serviços</p>
-<ul style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 20px;font-size:var(--fs-sm)">
-{servicos.map(([label, href]) => (<li><a href={href} style="color:rgba(255,255,255,0.78)">{label}</a></li>))}
-</ul>
-</div>
-<div>
-<p style="font-family:var(--font-display);font-weight:600;color:var(--white);font-size:var(--fs-base);margin:0 0 16px">Contato</p>
-<ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:var(--fs-sm)">
-<li style="display:flex;gap:10px;align-items:flex-start"><Icone nome="phone" tam={17} cor="var(--cyan-300)" /> {NEGOCIO.telefone}</li>
-<li style="display:flex;gap:10px;align-items:flex-start"><Icone nome="map-pin" tam={17} cor="var(--cyan-300)" estilo="margin-top:2px" /> <span>{NEGOCIO.endereco.rua.replace(' - ', ' — ')}, {NEGOCIO.endereco.cidade} - {NEGOCIO.endereco.estado}, {NEGOCIO.endereco.cep}<br><a href={NEGOCIO.google.maps} target="_blank" rel="noopener" style="color:var(--cyan-300);font-weight:600">Ver no Google Maps</a></span></li>
-<li style="display:flex;gap:10px;align-items:flex-start"><Icone nome="clock" tam={17} cor="var(--cyan-300)" /> {NEGOCIO.horario}</li>
-</ul>
-</div>
-</div>
-<div style="border-top:1px solid rgba(255,255,255,0.1);padding-block:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:var(--fs-xs)">
-<span>© 2026 {NEGOCIO.nome}. CNPJ {NEGOCIO.cnpj}. Todos os direitos reservados.</span>
-</div>
-</div>
-</footer>
+<div class="fx">© {new Date().getFullYear()} {NEGOCIO.nome}. CNPJ {NEGOCIO.cnpj}.</div>
+</div></footer>

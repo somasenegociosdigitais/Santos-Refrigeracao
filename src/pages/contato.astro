@@ -14,13 +14,12 @@ const zap = wa('Olá! Vim pelo site e gostaria de um orçamento.');
 ---
 <Base titulo="Contato Santos Refrigeração | (21) 96782-6279 | Cascadura" descricao="Fale com a Santos Refrigeração Comercial: (21) 96782-6279 e WhatsApp. Oficina na Av. Dom Hélder Câmara, 10229, Cascadura. Seg a sex 8h-18h, sáb 8h-13h." caminho="/contato.html">
 
-<section style="background:var(--surface-subtle);padding-block:72px">
+<section style="background:var(--aco);padding-block:clamp(40px,6vw,80px)">
 <div class="ds-container">
 <div class="split-grid" style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px;align-items:start">
 <div style="display:flex;flex-direction:column;gap:26px">
 <div style="display:flex;flex-direction:column;gap:12px">
-<span class="ds-eyebrow">Contato</span>
-<h1 style="font-size:var(--fs-h2);margin:0;text-wrap:balance">Fale conosco e peça seu orçamento</h1>
+<h1 style="font-size:clamp(34px,4.4vw,56px);line-height:1.05;margin:0;text-wrap:balance">Fale conosco e peça seu orçamento</h1>
 <p style="color:var(--text-muted);margin:0;line-height:var(--lh-relaxed)">Preencha o formulário ou chame direto no WhatsApp. Orçamento sem compromisso, com resposta rápida.</p>
 </div>
 <div style="display:flex;flex-direction:column;gap:14px">
@@ -28,7 +27,7 @@ const zap = wa('Olá! Vim pelo site e gostaria de um orçamento.');
   <div style="display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:16px 18px;box-shadow:var(--shadow-xs)">
   <span style="display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;flex:0 0 auto;border-radius:var(--radius-md);background:var(--blue-100);color:var(--color-primary)"><Icone nome={ic} tam={22} /></span>
   <div style="display:flex;flex-direction:column;line-height:1.35">
-  <span style="font-size:var(--fs-xs);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted)">{rotulo}</span>
+  <span style="font-size:var(--fs-xs);font-weight:700;color:var(--text-muted)">{rotulo}</span>
   {href
     ? <a href={href} style="font-family:var(--font-display);font-weight:600;font-size:var(--fs-lg);color:var(--text-strong)">{valor}</a>
     : <span style="font-family:var(--font-display);font-weight:600;font-size:var(--fs-lg);color:var(--text-strong)">{valor}</span>}

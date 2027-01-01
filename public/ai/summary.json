@@ -21,7 +21,10 @@
     "addressCountry": "BR",
     "postalCode": "21380-002"
   },
-  "openingHours": ["Mo-Fr 08:00-18:00", "Sa 08:00-13:00"],
+  "openingHours": [
+    "Mo-Fr 08:00-18:00",
+    "Sa 08:00-13:00"
+  ],
   "areaServed": [
     "Rio de Janeiro",
     "Grande Rio"
@@ -37,7 +40,10 @@
     "Manutenção de ilha de congelados e ultra freezer",
     "Manutenção de refresqueira e máquina de gelo",
     "Manutenção de adega climatizada de vinhos",
-    "Instalação, manutenção, higienização e tubulação de ar condicionado"
+    "Instalação, manutenção, higienização e tubulação de ar condicionado",
+    "Contrato de manutenção para empresas com vários equipamentos",
+    "Manutenção de refrigeração para supermercados",
+    "Manutenção de refrigeração para hotéis e pousadas"
   ],
   "doesNotServe": [
     "Geladeira e freezer residencial (linha branca)",
