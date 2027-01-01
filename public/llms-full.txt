@@ -375,32 +375,32 @@ vende equipamento nem peça.
 
 Fonte: https://www.santosrefricomercial.com.br/contrato-de-manutencao-refrigeracao.html
 
-Quem tem dez, trinta ou cem equipamentos não pode tratar cada defeito como um caso novo. A Santos vai ao local, levanta tudo o que existe e monta um plano de visitas para manter a operação gelando.
+Para empresas com vários equipamentos de refrigeração. A Santos vai ao local, faz a lista dos equipamentos e monta um plano de visitas para reduzir as paradas.
 
-O conserto avulso resolve o equipamento que parou hoje. O contrato olha o conjunto: o que está bem, o que dá sinal de desgaste e o que não pode parar de jeito nenhum. Com isso a empresa sabe o que será feito e em que semana.
+O conserto avulso resolve o equipamento que parou hoje. O contrato de manutenção cuida de todos: mostra quais estão em bom estado, quais têm desgaste e quais precisam de prioridade. A empresa sabe o que será feito em cada visita e quando.
 
-Atendemos negócio de um endereço só e empresa com várias unidades, no Rio de Janeiro e no Grande Rio. Veja também como trabalhamos com refrigeração para supermercados e com refrigeração para hotéis e pousadas.
+Atendemos empresas com um endereço ou com várias unidades, no Rio de Janeiro e no Grande Rio. Veja também como trabalhamos com refrigeração para supermercados e com refrigeração para hotéis e pousadas.
 
-Para quem tem apenas câmara fria, existe um plano próprio de manutenção de câmara fria. Se o foco é o ar-condicionado do prédio, o caminho é o PMOC.
+Para quem tem apenas câmara fria, existe um plano próprio de manutenção de câmara fria. Se o foco é o ar-condicionado do prédio, veja o PMOC.
 
 ### Como funciona o contrato de manutenção
 
-O valor só sai depois de ver os equipamentos. Dois freezers iguais podem pedir cuidados diferentes se um fica na cozinha quente e o outro no estoque.
+O valor é definido depois que o técnico vê os equipamentos. Dois freezers iguais podem pedir cuidados diferentes se um fica na cozinha quente e o outro no estoque.
 
 - Levantamento: o técnico visita o local e anota cada equipamento, o estado dele e o que é urgente.
 - Proposta: você recebe a lista do que entra no contrato, a frequência das visitas e o valor.
 - Teste, se preferir: em empresa com várias unidades, dá para começar por uma e ampliar depois.
 - Visitas programadas: a equipe segue o plano combinado para cada equipamento.
-- Relatório: fica registrado o que foi feito, o que foi medido e o que precisa de atenção.
+- Relatório: você recebe o registro do que foi feito, do que foi medido e do que precisa de atenção.
 
-### Para que tipo de empresa o contrato faz sentido
+### Para quais empresas o contrato é indicado
 
 Costuma compensar quando há muitos equipamentos ou quando uma parada estraga mercadoria:
 
 - Supermercados, mercados e açougues, com balcão, ilha, expositor e câmara na mesma loja.
 - Hotéis e pousadas, com máquina de gelo, frigobar, cozinha e bar.
 - Restaurantes e lanchonetes, com uma ou mais unidades.
-- Clubes, que somam bar, cozinha, salão e ar-condicionado.
+- Clubes, com bar, cozinha, salão e ar-condicionado.
 - Escolas e universidades, com cantina, refeitório e salas climatizadas.
 - Cozinhas industriais e distribuidoras, que dependem da câmara fria.
 
@@ -425,38 +425,38 @@ Depende do equipamento, do uso e do lugar. Câmara que abre o dia inteiro e máq
 
 Fonte: https://www.santosrefricomercial.com.br/refrigeracao-para-supermercados.html
 
-No supermercado, um balcão que perde temperatura de madrugada vira mercadoria no lixo de manhã. A Santos cuida da loja inteira, da câmara do estoque à ilha do corredor.
+Quando um balcão perde temperatura de madrugada, o supermercado pode perder mercadoria. A Santos conserta e faz a manutenção de balcões, ilhas, expositores, câmaras frias e máquinas de gelo.
 
-Um supermercado tem frio em quase todo setor, e cada um falha de um jeito. Ter a mesma equipe olhando tudo ajuda a descobrir a causa: às vezes o problema do balcão está na porta da loja, na grade tampada por mercadoria ou no condensador que ninguém limpou.
+Quase todos os setores do supermercado usam refrigeração, e cada equipamento tem defeitos próprios. Quando a mesma equipe cuida de todos, fica mais fácil descobrir a causa: às vezes o problema do balcão está na porta da loja, na grade tampada por mercadoria ou no condensador que ninguém limpou.
 
-Consertamos o equipamento que parou e fazemos manutenção com data marcada. Para juntar tudo num plano só, veja o contrato de manutenção de refrigeração.
+Consertamos o equipamento que parou e fazemos manutenção com data marcada. Para reunir todos os equipamentos em um plano, veja o contrato de manutenção de refrigeração.
 
 ### O que costuma dar problema em cada setor
 
-Cada setor da loja castiga o equipamento de uma forma:
+Os defeitos mais comuns em cada setor:
 
-- Açougue: balcão refrigerado com vidro suando, dreno entupido ou carne escurecendo antes da hora.
+- Açougue: balcão refrigerado com vidro suando, dreno entupido ou carne escurecendo antes do esperado.
 - Frios e laticínios: expositor que gela embaixo e esquenta em cima, quase sempre com a saída de ar tampada.
 - Congelados: ilha com gelo nas bordas, tampa que não fecha ou degelo que falha.
 - Bebidas: cervejeira e expositor que não recuperam a temperatura depois da reposição.
 - Estoque: câmara fria com porta que não veda e gelo no evaporador.
 - Peixaria e hortifruti: máquina de gelo em escama com produção baixa.
 
-### Como fazer a manutenção sem atrapalhar a loja
+### Manutenção sem atrapalhar as vendas
 
-A visita é combinada com a gerência, setor por setor, longe do horário de maior movimento. Quando é preciso esvaziar um balcão ou uma ilha, avisamos antes, para a equipe da loja separar espaço na câmara.
+A visita é combinada com a gerência, setor por setor, fora do horário de maior movimento. Quando é preciso esvaziar um balcão ou uma ilha, avisamos antes, para a equipe da loja separar espaço na câmara.
 
-Se a loja tem dois equipamentos do mesmo tipo, a manutenção começa por um deles. Assim o setor continua vendendo.
+Se a loja tem dois equipamentos do mesmo tipo, a manutenção começa por um deles. Assim o setor tem mais chance de continuar vendendo.
 
 
 ### Rede de supermercados: comece por uma loja
 
-Quem tem várias lojas não precisa decidir tudo de uma vez. Uma loja serve de teste: fazemos o levantamento, seguimos o plano e a rede vê na prática como ficou. Depois, o mesmo modelo vai para as outras unidades, com ajuste para o que cada uma tem.
+Quem tem várias lojas não precisa decidir tudo de uma vez. Uma loja serve de teste: fazemos o levantamento, seguimos o plano e a rede avalia o resultado. Depois, o mesmo modelo vai para as outras unidades, com os ajustes que cada uma precisar.
 
 
 ### Dúvidas
 
-**Dá para consertar sem esvaziar o balcão?** Muitas vezes sim. Quando for preciso esvaziar, avisamos antes para a loja se organizar.
+**Dá para consertar sem esvaziar o balcão?** Depende do defeito e da parte que precisa ser acessada. Quando for preciso retirar os produtos, avisamos antes para a loja se organizar.
 
 **Vocês atendem uma rede com várias lojas?** Sim, no Rio de Janeiro e no Grande Rio. Dá para começar por uma loja e ampliar para as outras.
 
@@ -468,17 +468,17 @@ Quem tem várias lojas não precisa decidir tudo de uma vez. Uma loja serve de t
 
 Fonte: https://www.santosrefricomercial.com.br/refrigeracao-para-hoteis.html
 
-Hotel tem frio espalhado pelo prédio todo: gelo nos andares, frigobar nos quartos, câmara na cozinha, chopeira no bar. A Santos levanta tudo e cuida em um contrato só.
+Um hotel tem equipamentos de refrigeração em vários lugares: máquina de gelo nos andares, frigobar nos quartos, câmara fria na cozinha e chopeira no bar. A Santos cuida de todos, com conserto avulso ou contrato de manutenção.
 
-No hotel, o defeito chega primeiro ao hóspede: a máquina do andar sem gelo, o frigobar quente, a bebida morna no bar. A manutenção programada serve para achar o problema antes dele.
+No hotel, quem percebe o defeito primeiro costuma ser o hóspede: a máquina do andar está sem gelo, o frigobar não gela ou a bebida do bar sai quente. A manutenção programada ajuda a encontrar o problema antes disso.
 
 Atendemos hotel, pousada e hostel no Rio de Janeiro e no Grande Rio, com conserto avulso ou com contrato de manutenção para todos os equipamentos.
 
-### Onde está o frio do hotel
+### Equipamentos que atendemos em cada área do hotel
 
-O levantamento é feito por área, porque cada uma tem um ritmo:
+Cada área do hotel tem equipamentos e horários de uso diferentes:
 
-- Andares: máquina de gelo usada por todo mundo, a qualquer hora.
+- Andares: máquina de gelo de uso dos hóspedes.
 - Quartos: frigobar e ar-condicionado.
 - Cozinha: câmara fria, geladeira e freezer.
 - Bar e piscina: chopeira, cervejeira e expositor de bebidas.
@@ -487,12 +487,12 @@ O levantamento é feito por área, porque cada uma tem um ritmo:
 
 A máquina tira calor da água e joga esse calor no ambiente. Quando a copa do andar está quente ou o condensador está coberto de poeira, ela demora mais em cada ciclo e entrega menos gelo no dia, bem na época em que o hóspede mais pede.
 
-Filtro vencido e incrustação na placa pioram a conta: o gelo sai turvo, oco ou quebrado. Por isso a visita junta limpeza do condensador, higienização do circuito de água e conferência do ciclo.
+Filtro vencido e crosta de calcário na placa também atrapalham: o gelo sai turvo, oco ou quebrado. Por isso a visita inclui a limpeza do condensador, a higienização do circuito de água e o teste da produção de gelo.
 
 
 ### Manutenção sem incomodar o hóspede
 
-Quartos são feitos em lotes, de acordo com a ocupação. Cozinha e bar entram nos intervalos entre os serviços. Tudo é combinado antes com a manutenção ou a governança do hotel.
+Os quartos são atendidos aos poucos, conforme a ocupação. Na cozinha e no bar, a equipe trabalha nos intervalos de menor movimento. Tudo é combinado antes com a manutenção ou a governança do hotel.
 
 O melhor momento para revisar é antes da alta temporada. Verão, Réveillon e Carnaval são os períodos em que uma máquina parada faz mais falta.
 

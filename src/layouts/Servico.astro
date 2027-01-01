@@ -51,7 +51,7 @@ const accent = 'var(--color-accent-strong)';
 // existia apontando so para a home — agora fecha o circuito, com ancora de
 // palavra-chave e sem auto-link.
 const estiloElo = 'color:var(--color-primary);font-weight:700';
-const elos = ['Conhe\u00e7a tamb\u00e9m os <a href="/" style="' + estiloElo + '">outros servi\u00e7os de refrigera\u00e7\u00e3o comercial da Santos Refrigera\u00e7\u00e3o</a>'];
+const elos = ['Veja tamb\u00e9m os <a href="/" style="' + estiloElo + '">outros servi\u00e7os de refrigera\u00e7\u00e3o comercial da Santos Refrigera\u00e7\u00e3o</a>'];
 if (d.slug !== 'refrigeracao-cascadura') elos.push('a nossa <a href="/refrigeracao-cascadura.html" style="' + estiloElo + '">oficina de refrigera\u00e7\u00e3o em Cascadura</a>');
 if (d.slug !== 'tecnico-refrigeracao-comercial') elos.push('a <a href="/tecnico-refrigeracao-comercial.html" style="' + estiloElo + '">assist\u00eancia t\u00e9cnica em refrigera\u00e7\u00e3o comercial</a>');
 // Paginas de servico apontam para as paginas de cidade com ancora servico + cidade
@@ -59,8 +59,8 @@ if (d.slug !== 'tecnico-refrigeracao-comercial') elos.push('a <a href="/tecnico-
 const CIDADES = [['Niter\u00f3i','refrigeracao-comercial-niteroi'],['S\u00e3o Gon\u00e7alo','refrigeracao-comercial-sao-goncalo'],['Duque de Caxias','refrigeracao-comercial-duque-de-caxias'],['Nova Igua\u00e7u','refrigeracao-comercial-nova-iguacu'],['S\u00e3o Jo\u00e3o de Meriti','refrigeracao-comercial-sao-joao-de-meriti'],['Nil\u00f3polis','refrigeracao-comercial-nilopolis']];
 const TERMO_SERVICO = { 'camara-fria': 'c\u00e2mara fria', 'instalacao-de-camara-fria': 'instala\u00e7\u00e3o de c\u00e2mara fria', 'balcao-refrigerado': 'balc\u00e3o refrigerado', 'chopeiras': 'chopeira', 'assepsia-de-chopeira': 'assepsia de chopeira', 'cervejeira': 'cervejeira', 'expositor-de-bebidas': 'expositor de bebidas', 'conserto-de-freezer-comercial': 'freezer comercial', 'geladeira-comercial': 'geladeira comercial', 'maquina-de-gelo': 'm\u00e1quina de gelo' };
 const termoCidade = TERMO_SERVICO[d.slug];
-const paragrafoCidades = termoCidade ? 'Atendimento de ' + termoCidade + ' tamb\u00e9m no Grande Rio: ' + CIDADES.map(([c, sl], i) => (i === CIDADES.length - 1 ? 'e ' : '') + '<a href="/' + sl + '.html" style="' + estiloElo + '">' + termoCidade + ' em ' + c + '</a>').join(', ').replace(', e ', ' e ') + '.' : '';
-const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', ') + ' e ' + elos[elos.length - 1]) + ', no Rio e Grande Rio.';
+const paragrafoCidades = termoCidade ? 'Atendimento de ' + termoCidade + ' tamb\u00e9m em ' + CIDADES.map(([c, sl], i) => (i === CIDADES.length - 1 ? 'e ' : '') + '<a href="/' + sl + '.html" style="' + estiloElo + '">' + c + '</a>').join(', ').replace(', e ', ' e ') + '.' : '';
+const paragrafoElos = (elos.length === 1 ? elos[0] : elos.slice(0, -1).join(', ') + ' e ' + elos[elos.length - 1]) + '.';
 const an = ANIMACOES[d.slug];
 const capa = CAPAS[d.slug] || (d.gallery && d.gallery[0]) || '/assets/premium/tecnico.webp';
 const capaAlt = ALTS[capa] || (d.gallery && d.galleryAlts && d.galleryAlts[d.gallery.indexOf(capa)]) || d.title + ', atendimento da Santos Refrigeração';

@@ -143,13 +143,13 @@
       "Conserto e manutenção corretiva de emergência",
       "Limpeza técnica do condensador",
       "Inspeção e troca de gaxetas de vedação",
-      "Verificação de gás e caça a microvazamentos",
+      "Verificação de gás e localização de microvazamentos",
       "Troca de compressor, ventiladores e contatores",
       "Ajuste de parâmetros do controlador digital",
       "Reparo de isolamento e substituição de painéis",
       "Contrato de manutenção regular"
     ],
-    "signsTitle": "Sua câmara fria pode estar pedindo socorro",
+    "signsTitle": "Sinais de que a câmara fria precisa de conserto",
     "signs": [
       [
         "snowflake",
@@ -158,8 +158,8 @@
       ],
       [
         "volume-2",
-        "Ruídos anômalos",
-        "Barulhos estranhos vindos do compressor externo são sinal de desgaste."
+        "Barulho fora do normal",
+        "Ruído novo no compressor ou nos ventiladores pode indicar desgaste, vibração ou falha mecânica."
       ],
       [
         "thermometer-sun",
@@ -178,8 +178,8 @@
       ],
       [
         "alert-triangle",
-        "Motor desarmando",
-        "Desligamentos frequentes costumam ser condensador sujo ou pressão alta."
+        "Compressor desarmando",
+        "Pode ser condensador sujo, pressão alta, falta de ventilação ou problema elétrico. A medição mostra a causa."
       ]
     ],
     "ctaTitle": "Precisa de técnico de câmara fria no Rio de Janeiro?",
@@ -189,7 +189,7 @@
     ],
     "waMessage": "Olá! Preciso de atendimento para CÂMARA FRIA. Vou descrever o que está acontecendo com o equipamento e gostaria de agendar o diagnóstico.",
     "faqTitle": "Perguntas frequentes sobre câmara fria",
-    "emergency": "Câmara fria parada gera prejuízo por hora — mercadoria em risco e operação travada. Para câmara fria e sistemas que não podem parar, atendemos fora do horário comercial. Ligue e avaliamos na hora.",
+    "emergency": "Câmara fria sem funcionar coloca a mercadoria em risco. Quando o equipamento não pode ficar parado, avaliamos o atendimento também fora do horário comercial. Ligue para confirmar a disponibilidade.",
     "faq": [
       [
         "Quanto custa o conserto de uma câmara fria?",
@@ -213,7 +213,7 @@
       ],
       [
         "Vocês atendem câmara fria fora do horário comercial?",
-        "Para equipamentos que não podem parar — câmara fria, ultra freezer, ilha de congelados — sim. Ligue e avaliamos o caso na hora. Prejuízo por hora parada é o critério, não o relógio."
+        "Avaliamos, sim, quando o equipamento não pode ficar parado, como câmara fria, ultra freezer e ilha de congelados. Ligue para explicar o caso e confirmar a disponibilidade."
       ],
       [
         "Vocês cobram pela visita?",
@@ -255,11 +255,11 @@
     "metaDescription": "Instalação de câmara fria no RJ, do projeto e cálculo de carga térmica à montagem: piso, elétrica e equipamento. Peça seu orçamento no WhatsApp.",
     "heroTitle": "Instalação de câmara fria no Rio de Janeiro: projeto e montagem",
     "highlight": "Instalação de câmara fria",
-    "heroLead": "Do cálculo de carga térmica à câmara funcionando: fazemos o projeto completo, avaliamos piso, rede elétrica e estrutura, e montamos a sua câmara fria no Rio de Janeiro e Grande Rio.",
-    "servicesTitle": "Câmara fria começa com projeto, não com tamanho",
+    "heroLead": "A Santos Refrigeração faz o projeto e a instalação de câmara fria comercial no Rio de Janeiro e Grande Rio. O trabalho inclui visita ao local, cálculo de carga térmica, escolha do equipamento, montagem dos painéis e testes.",
+    "servicesTitle": "Por que a câmara fria precisa de projeto",
     "intro": [
       "Quem decide montar uma câmara fria costuma começar pelo tamanho: 2x2, 2x3, 3x3. Mas a dimensão é só uma parte da conta. Duas câmaras de 2x3, uma para bebida e outra para carne, não levam o mesmo equipamento: temperatura de trabalho, motor, isolamento e piso mudam conforme o que vai dentro. Quem escolhe pelo tamanho antes do cálculo compra errado. Para estoque de gelo, o guia <a href=\"/blog/camara-fria-para-gelo.html\">câmara fria para gelo</a> mostra temperatura, tamanho e o que define o preço. Se a câmara já existe, veja <a href=\"/camara-fria.html\">conserto de câmara fria</a> ou o plano de <a href=\"/manutencao-de-camara-fria.html\">manutenção de câmara fria</a>. Para bar, adega e distribuidora, veja também <a href=\"/blog/camara-fria-para-bebidas.html\">câmara fria para bebidas</a>. Para açougue, veja <a href=\"/blog/camara-fria-para-acougue.html\">câmara fria para açougue</a>.",
-      "A Santos Refrigeração faz o projeto completo, do zero à entrega. Nem toda empresa de refrigeração faz projeto; a Santos faz, e também faz a montagem de câmara fria e de câmara frigorífica no Rio de Janeiro e Grande Rio. Também atendemos <a href=\"/refrigeracao-comercial-niteroi.html\">câmara fria em Niterói</a>.",
+      "A Santos Refrigeração faz o projeto completo, do zero à entrega. Também faz a montagem de câmara fria e de câmara frigorífica no Rio de Janeiro e Grande Rio. Também atendemos <a href=\"/refrigeracao-comercial-niteroi.html\">câmara fria em Niterói</a>.",
       "A Santos Refrigeração pode participar desde o planejamento e o dimensionamento da câmara fria até a montagem e a instalação. Também é possível avaliar a montagem de uma câmara ou de um conjunto de equipamentos que o cliente já adquiriu, conforme as condições técnicas do projeto.",
       "Se você quer uma câmara fria e não sabe por onde começar, o ponto de partida é o contato. Avaliamos o espaço, calculamos a carga térmica e dimensionamos o equipamento antes de qualquer compra. Ligue para <a href=\"tel:+5521967826279\">(21) 96782-6279</a> ou chame no WhatsApp."
     ],
@@ -282,15 +282,15 @@
         "title": "Cálculo de carga térmica: o que você vai armazenar muda tudo",
         "body": [
           "Carga térmica é o calor que o equipamento precisa retirar da câmara para manter a temperatura. Ela depende do produto, do volume que entra por dia, da temperatura em que ele chega, de quantas vezes a porta abre e do calor do ambiente em volta. É esse cálculo que define a capacidade de refrigeração, e cada necessidade é um cálculo diferente.",
-          "Gelo, carne e bebida pedem câmaras diferentes. A câmara para bebida e refrigerante trabalha em temperatura positiva. A de carne congelada e a de gelo trabalham abaixo de zero, com motor mais robusto, painel mais espesso e resistência no dreno. Uma câmara fria para bebidas de 3x3 e uma câmara fria para gelo do mesmo 3x3 têm o mesmo tamanho e quase nada mais em comum.",
+          "Gelo, carne e bebida pedem câmaras diferentes. A câmara para bebida e refrigerante trabalha em temperatura positiva. A de carne congelada e a de gelo trabalham abaixo de zero, com motor mais robusto, painel mais espesso e resistência no dreno. Uma câmara fria para bebidas de 3x3 e uma câmara fria para gelo do mesmo 3x3 têm o mesmo tamanho, mas usam equipamento e isolamento diferentes.",
           "Equipamento subdimensionado não chega à temperatura de projeto, e o erro só aparece com a câmara carregada. Superdimensionado, gasta energia sem necessidade e liga e desliga demais. O cálculo evita os dois."
         ]
       },
       {
         "title": "O que entra no projeto: piso, isolamento, elétrica e estrutura",
         "body": [
-          "<strong>Piso e isolamento térmico.</strong> O piso precisa ser adequado ao uso. Em câmara de congelados, piso sem isolamento perde frio para o chão e obriga o equipamento a trabalhar mais. O tipo de painel isotérmico (EPS, PUR ou PIR) e a espessura dele são escolhidos pela temperatura de trabalho. As diferenças de projeto estão em <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">câmara fria de resfriados ou de congelados</a>.",
-          "<strong>Rede elétrica dimensionada.</strong> Câmara fria não é ligar na tomada. Compressor, ventiladores, resistências e quadro de comando precisam de circuito próprio, com cabo e disjuntor calculados para a carga. Rede subdimensionada derruba disjuntor e encurta a vida do compressor.",
+          "<strong>Piso e isolamento térmico.</strong> O piso precisa ser adequado ao uso. Em câmara de congelados, piso sem isolamento deixa entrar calor do chão e obriga o equipamento a trabalhar mais. O tipo de painel isotérmico (EPS, PUR ou PIR) e a espessura dele são escolhidos pela temperatura de trabalho. As diferenças de projeto estão em <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">câmara fria de resfriados ou de congelados</a>.",
+          "<strong>Rede elétrica dimensionada.</strong> Câmara fria não funciona em uma tomada comum. Compressor, ventiladores, resistências e quadro de comando precisam de circuito próprio, com cabo e disjuntor calculados para a carga. Rede subdimensionada derruba disjuntor e encurta a vida do compressor.",
           "<strong>Estrutura.</strong> O projeto olha o conjunto, não o painel isolado: onde fica a porta, por onde passa a tubulação, onde a condensadora vai trocar calor e como a câmara se encaixa no espaço e na rotina de quem vai usar.",
           "<strong>Documentação técnica.</strong> A documentação aplicável é definida conforme o escopo contratado, as características da instalação e as exigências pertinentes ao estabelecimento. Antes do início do serviço, a Santos Refrigeração esclarece quais etapas, registros e documentos estão incluídos na proposta."
         ]
@@ -342,8 +342,8 @@
     "ctaTitle": "Vai montar uma câmara fria? Comece pelo projeto.",
     "waMessage": "Olá! Quero fazer o PROJETO E INSTALAÇÃO DE CÂMARA FRIA. Vou contar o que pretendo armazenar e o espaço disponível.",
     "faqTitle": "Dúvidas sobre projeto e instalação de câmara fria",
-    "emergencyTitle": "Câmara fria parada não espera horário comercial",
-    "emergency": "Câmara fria parada gera prejuízo por hora — mercadoria em risco e operação travada. Para câmara fria e sistemas que não podem parar, atendemos fora do horário comercial. Ligue e avaliamos na hora.",
+    "emergencyTitle": "Câmara fria parada fora do horário comercial",
+    "emergency": "Câmara fria sem funcionar coloca a mercadoria em risco. Quando o equipamento não pode ficar parado, avaliamos o atendimento também fora do horário comercial. Ligue para confirmar a disponibilidade.",
     "faq": [
       [
         "Vocês fazem o projeto ou só a montagem?",
@@ -397,7 +397,7 @@
     "metaDescription": "Chope quente ou com muita espuma? Conserto e manutenção de chopeira no Rio e Grande Rio, com assepsia, diagnóstico medido e preço fechado. Visita sem custo.",
     "heroTitle": "Conserto e manutenção de chopeira no Rio e Grande Rio",
     "highlight": "chopeira",
-    "heroLead": "Especialistas em chopeiras comerciais, realizamos instalação, manutenção preventiva e corretiva, higienização e regulagem completa do sistema de tiragem. Atendemos bares, restaurantes, distribuidoras, eventos e operações de delivery, garantindo o máximo desempenho do equipamento, a qualidade do chopp servido e a continuidade da sua operação.",
+    "heroLead": "Especialistas em chopeiras comerciais, realizamos instalação, manutenção preventiva e corretiva, higienização e regulagem completa do sistema de tiragem. Atendemos bares, restaurantes, distribuidoras, eventos e operações de delivery. O técnico avalia temperatura, pressão e linha de chopp para encontrar a causa do problema.",
     "heroImageLabel": "Chopeira torre — serviço Santos Refrigeração",
     "gallery": [
       "/assets/opt-d0.webp",
@@ -407,12 +407,12 @@
       "/assets/trab-ch-5.webp",
       "/assets/trab-ch-6.webp"
     ],
-    "servicesTitle": "Conserto e manutenção de chopeira: tiragem e temperatura no ponto",
+    "servicesTitle": "Conserto e manutenção de chopeira: temperatura, pressão e limpeza",
     "intro": [
-      "A Santos Refrigeração Comercial atende chopeiras de bares, restaurantes, distribuidoras e eventos. Da instalação à manutenção corretiva, deixamos a tiragem no ponto certo e a temperatura ideal para o chopp render.",
+      "A Santos Refrigeração Comercial atende chopeiras de bares, restaurantes, distribuidoras e eventos. Da instalação à manutenção corretiva, ajustamos a pressão, a temperatura e a saída do chopp.",
       "Trabalhamos em todo o sistema de tiragem: refrigeração da torre e do banho de gelo, regulagem de pressão de CO₂, vazão e temperatura da serpentina, além da assepsia e sanitização periódica das linhas — etapa essencial para preservar o sabor e a qualidade do chopp. Também executamos projetos de instalação, montagem de chopeiras a gelo e de beertrucks, dimensionando o equipamento conforme o volume e o layout do seu ponto de venda.",
       "Para quem trabalha com alto giro, oferecemos contratos de manutenção preventiva e corretiva, inclusive para operações de delivery de chopp, com visitas programadas que evitam paradas no movimento. Você recebe o diagnóstico e o preço fechado antes de começar. Trabalho limpo, rápido e com garantia no serviço.",
-      "Quem busca técnico de chopeira ou assistência técnica de chopeira chega ao lugar certo: atendemos bares, restaurantes, distribuidoras e eventos com o mesmo padrão — diagnóstico primeiro, preço fechado depois."
+      "Quem busca técnico de chopeira ou assistência técnica de chopeira encontra aqui o serviço: atendemos bares, restaurantes, distribuidoras e eventos sempre com diagnóstico e preço fechado antes do serviço."
     ],
     "servicesListTitle": "Nossos serviços",
     "services": [
@@ -440,13 +440,13 @@
       ],
       [
         "wind",
-        "Muito chuvisco",
-        "Excesso de espuma e chuvisco indicam pressão ou temperatura erradas."
+        "Muita espuma",
+        "Pode ser temperatura, pressão de CO₂, regulagem ou sujeira na linha."
       ],
       [
         "droplets",
         "Gosto alterado ou chope turvo",
-        "Levedura e biofilme na linha mudam o sabor. Pede assepsia, não conserto."
+        "Resíduo na linha pode mudar o sabor e a aparência. Nesse caso, a assepsia costuma ser o serviço indicado."
       ],
       [
         "volume-2",
@@ -470,7 +470,7 @@
     "faq": [
       [
         "De quanto em quanto tempo a chopeira precisa de higienização?",
-        "Depende do giro. Os contratos da Santos têm visita a cada 15 dias, todo mês ou a cada 45 dias, e bar de movimento alto fica no intervalo mais curto. Também fazemos a assepsia avulsa, sem contrato. A assepsia periódica preserva o sabor do chope, evita chuvisco e prolonga a vida da chopeira."
+        "Depende do giro. Os contratos da Santos têm visita a cada 15 dias, todo mês ou a cada 45 dias, e bar de movimento alto fica no intervalo mais curto. Também fazemos a assepsia avulsa, sem contrato. A assepsia periódica preserva o sabor do chope, ajuda a evitar espuma demais e prolonga a vida da chopeira."
       ],
       [
         "O que é assepsia de chopeira?",
@@ -489,8 +489,8 @@
         "Sim. Fazemos o projeto de instalação dimensionado para o seu espaço e volume de vendas, incluindo chopeiras a gelo e montagem de beertrucks. Avaliamos ponto de água, energia, posicionamento da torre e do cilindro de CO₂ para garantir a tiragem correta desde o primeiro dia."
       ],
       [
-        "O chopp está saindo com muita espuma (chuvisco). O que pode ser?",
-        "Excesso de espuma e chuvisco geralmente indicam pressão de CO₂ desregulada, temperatura acima do ideal ou linha suja. Fazemos o diagnóstico medindo pressão e temperatura para identificar a causa real e ajustar o sistema — em vez de só tratar o sintoma."
+        "O chopp está saindo com muita espuma. O que pode ser?",
+        "Excesso de espuma geralmente indica pressão de CO₂ desregulada, temperatura acima do ideal ou linha suja. Fazemos o diagnóstico medindo pressão e temperatura para identificar a causa real e ajustar o sistema — em vez de só tratar o sintoma."
       ],
       [
         "Atendem bares, eventos e delivery de chopp?",
@@ -514,8 +514,8 @@
         "title": "Conserto de chopeira: os defeitos que mais atendemos",
         "body": [
           "Chope saindo quente quase sempre é refrigeração: compressor fraco, ventilador da condensadora parado, termostato desregulado ou, na chopeira com serpentina, banho de água que não forma gelo. O técnico mede a temperatura na saída da torneira e no banho antes de trocar qualquer peça.",
-          "Chope com muita espuma ou sem pressão aponta para o lado do gás e da linha: regulador de CO₂ com defeito, mangueira ressecada, conexão com vazamento ou extratora gasta. Vazamento de chope ou de água embaixo do equipamento costuma ser vedação, torneira ou mangueira do dreno.",
-          "O conserto de chopeira é feito no local, em bar, restaurante, distribuidora ou evento, com preço fechado antes de executar. Quando o defeito é só sujeira na linha, o serviço certo é a <a href=\"/assepsia-de-chopeira.html\">assepsia</a>, que custa menos que um reparo."
+          "Chope com muita espuma ou sem pressão aponta para o CO₂ ou para a linha: regulador de CO₂ com defeito, mangueira ressecada, conexão com vazamento ou extratora gasta. Vazamento de chope ou de água embaixo do equipamento costuma ser vedação, torneira ou mangueira do dreno.",
+          "O conserto de chopeira é feito no local, em bar, restaurante, distribuidora ou evento, com preço fechado antes de executar. Quando o defeito é só sujeira na linha, o serviço indicado é a <a href=\"/assepsia-de-chopeira.html\">assepsia</a>, sem mexer na refrigeração."
         ]
       },
       {
@@ -690,7 +690,7 @@
     "metaDescription": "Conserto, manutenção e instalação de gela caneca para bar e restaurante no Rio e Grande Rio. Diagnóstico com preço fechado antes de aprovar.",
     "heroTitle": "Conserto e manutenção de gela caneca no Rio e Grande Rio",
     "highlight": "gela caneca",
-    "heroLead": "Especialistas em gela caneca, cuidamos da instalação, manutenção preventiva e corretiva e do sistema de refrigeração que mantém as canecas na temperatura de congelamento. Atendemos bares, restaurantes, distribuidoras e eventos, garantindo a camada de gelo perfeita e a apresentação que valoriza o seu chopp e a sua cerveja.",
+    "heroLead": "Especialistas em gela caneca, cuidamos da instalação, manutenção preventiva e corretiva e do sistema de refrigeração que mantém as canecas na temperatura de congelamento. Atendemos bares, restaurantes, distribuidoras e eventos, para a caneca sair com a camada de gelo uniforme.",
     "heroImageLabel": "Foto do gela caneca / serviço",
     "gallery": [
       "/assets/trab-gc-1.webp",
@@ -701,9 +701,9 @@
     "galleryTitle": "Aparelhos de gela caneca que já atendemos",
     "galleryLead": "Equipamentos de clientes no Rio e Grande Rio, com a temperatura conferida no painel depois do serviço.",
     "galleryAlt": "Gela caneca atendido pela Santos Refrigeração",
-    "servicesTitle": "Conserto de gela caneca: compressor que aguenta a porta abrindo",
+    "servicesTitle": "Conserto de gela caneca: compressor, gás e vedação",
     "intro": [
-      "O gela caneca trabalha com temperaturas negativas e ciclo contínuo: o compressor precisa vencer a abertura constante do equipamento sem perder rendimento. Fazemos a instalação dimensionada para o seu volume, o nivelamento correto e a regulagem do termostato para que as canecas saiam sempre com a camada de gelo uniforme.",
+      "O gela caneca trabalha com temperaturas negativas e ciclo contínuo: o compressor precisa manter a temperatura mesmo com a tampa ou a porta abrindo toda hora. Fazemos a instalação dimensionada para o seu volume, o nivelamento correto e a regulagem do termostato para que as canecas saiam sempre com a camada de gelo uniforme.",
       "Na manutenção preventiva verificamos a carga de gás refrigerante, testamos o compressor e o ventilador, limpamos o condensador (sujeira eleva a pressão e derruba o congelamento), inspecionamos as borrachas de vedação e fazemos o degelo técnico para evitar acúmulo excessivo de gelo interno.",
       "Na corretiva resolvemos as falhas mais comuns — equipamento que não congela, formação exagerada de gelo, ruído no motor e alto consumo — com troca de compressor, recarga de gás, substituição de termostato e componentes elétricos. Você recebe o diagnóstico e o preço fechado antes de começar, com garantia no serviço.",
       "Também nos encontram como técnico de gela caneca ou assistência técnica de camiseiro. Atendemos esse tipo de equipamento com o mesmo critério de diagnóstico, do compressor à vedação da tampa. Gela caneca costuma dividir o balcão com a <a href=\"/chopeiras.html\">chopeira</a> e a <a href=\"/cervejeira.html\">cervejeira</a>, e atendemos os três na mesma visita."
@@ -947,7 +947,7 @@
     "highlight": "geladeira comercial",
     "heroLead": "Geladeira parada é produto estragado e prejuízo. Fazemos conserto, manutenção preventiva e corretiva e instalação de geladeiras e refrigeradores comerciais e industriais — verticais de quatro e seis portas, de encosto, de padaria e açougue e câmaras compactas — mantendo a temperatura estável e a conta de luz sob controle em todo o Rio e Grande Rio.",
     "heroImageLabel": "Foto da geladeira comercial / serviço",
-    "servicesTitle": "Conserto de geladeira comercial: temperatura estável com porta abrindo",
+    "servicesTitle": "Conserto de geladeira comercial no local, com preço fechado",
     "intro": [
       "Fazemos o conserto de geladeira comercial e de refrigerador comercial e industrial de mercados, padarias, açougues, restaurantes e lojas, sempre no local. Freezer horizontal e vertical tem atendimento próprio em <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. O ponto crítico desses equipamentos é a estabilidade da temperatura: portas que abrem o tempo todo, ambiente quente e sobrecarga de produtos exigem compressor e vedação em perfeito estado.",
       "No conserto resolvemos geladeira comercial que não gela, excesso de gelo, vazamento de água, ruído e alto consumo — com troca de compressor, recarga de gás, reparo de termostato, vedação e parte elétrica. Diagnóstico e preço fechado antes do serviço, trocando só o necessário, com garantia no reparo. As sete causas mais comuns e o que a equipe confere sozinha estão no guia <a href=\"/blog/geladeira-comercial-nao-gela.html\">geladeira comercial não gela</a>.",
@@ -958,8 +958,8 @@
       {
         "title": "Diagnóstico por medição, antes de trocar peça",
         "body": [
-          "Geladeira comercial que não gela pode ser gás baixo por vazamento, condensador obstruído, termostato ou controlador desregulado, ventilador parado ou compressor com baixo rendimento. Os sintomas são parecidos e os custos não são: a diferença entre uma limpeza técnica e uma troca de compressor é grande demais para se decidir por tentativa.",
-          "O técnico chega com instrumento de medição e afere pressão de alta e baixa, superaquecimento, sub-resfriamento e corrente do compressor. Com esses números se sabe o que trocar e o que não trocar. O diagnóstico e o valor do reparo vão juntos para a sua aprovação, antes de o serviço começar."
+          "Geladeira comercial que não gela pode ser gás baixo por vazamento, condensador obstruído, termostato ou controlador desregulado, ventilador parado ou compressor com baixo rendimento. Os sintomas são parecidos, mas os custos são diferentes: a diferença entre uma limpeza técnica e uma troca de compressor é grande demais para se decidir por tentativa.",
+          "O técnico chega com instrumento de medição e afere pressão de alta e baixa, superaquecimento, sub-resfriamento e corrente do compressor. Essas medidas mostram o que precisa ser trocado. O diagnóstico e o valor do reparo vão juntos para a sua aprovação, antes de o serviço começar."
         ]
       },
       {
@@ -974,7 +974,7 @@
         "body": [
           "Em operação que depende de frio, a manutenção programada custa menos que a parada. Condensador sujo é a maior causa de motor desarmando em dia quente, e também o que mais pesa na conta de luz: o compressor trabalha mais tempo para entregar a mesma temperatura. Limpeza técnica, verificação de carga de gás, aferição de termostato e inspeção de gaxeta em visita agendada evitam os dois problemas.",
           "A frequência da manutenção preventiva depende do tipo de equipamento, da intensidade de uso, da temperatura do ambiente e das condições de limpeza e ventilação. Equipamentos instalados em locais quentes, com grande circulação de pessoas ou em operação contínua podem exigir inspeções mais frequentes. A periodicidade é definida conforme as recomendações do fabricante e a avaliação técnica.",
-          "Trabalhamos com contrato de manutenção regular para mercado, padaria, açougue, restaurante e distribuidora, com visitas periódicas e prioridade no atendimento corretivo. Para quem tem vários equipamentos, é o que transforma emergência em rotina. Para cozinha industrial e distribuidora, veja <a href=\"/conserto-de-geladeira.html\">conserto de geladeira industrial</a>."
+          "Trabalhamos com contrato de manutenção regular para mercado, padaria, açougue, restaurante e distribuidora, com visitas periódicas e prioridade no atendimento corretivo. Para quem tem vários equipamentos, o contrato reduz os chamados de emergência. Para cozinha industrial e distribuidora, veja <a href=\"/conserto-de-geladeira.html\">conserto de geladeira industrial</a>."
         ]
       },
       {
@@ -1040,11 +1040,11 @@
     "ctaTitle": "Mais de uma geladeira no negócio? Agende a preventiva.",
     "waMessage": "Olá! Preciso de atendimento para GELADEIRA COMERCIAL. Vou descrever o que está acontecendo com o equipamento e gostaria de agendar o diagnóstico.",
     "faqTitle": "Dúvidas sobre geladeira comercial",
-    "emergency": "Geladeira comercial parada gera prejuízo por hora — mercadoria em risco e operação travada. Para geladeira comercial e sistemas que não podem parar, atendemos fora do horário comercial. Ligue e avaliamos na hora.",
+    "emergency": "Geladeira comercial sem funcionar coloca a mercadoria em risco. Quando o equipamento não pode ficar parado, avaliamos o atendimento também fora do horário comercial. Ligue para confirmar a disponibilidade.",
     "faq": [
       [
         "Vocês atendem fora do horário comercial?",
-        "Para equipamentos que não podem parar — câmara fria, ultra freezer, ilha de congelados — sim. Ligue e avaliamos o caso na hora. Prejuízo por hora parada é o critério, não o relógio."
+        "Avaliamos, sim, quando o equipamento não pode ficar parado, como câmara fria, ultra freezer e ilha de congelados. Ligue para explicar o caso e confirmar a disponibilidade."
       ],
       [
         "Minha geladeira comercial não está gelando. O que fazer?",
@@ -1105,7 +1105,7 @@
     "heroTitle": "Conserto de freezer comercial no Rio de Janeiro e Grande Rio",
     "highlight": "freezer comercial",
     "heroLead": "Conserto e manutenção de freezer comercial horizontal e vertical, no local, para mercado, padaria, açougue, sorveteria, bar e restaurante. Diagnóstico por medição e preço fechado antes do serviço.",
-    "servicesTitle": "Conserto de freezer comercial: congelado tem que continuar congelado",
+    "servicesTitle": "Conserto de freezer comercial que não congela",
     "intro": [
       "Freezer comercial trabalha abaixo de zero, com referência de −18 °C ou menos para congelados. Quando ele perde rendimento, o produto não derrete de uma vez: amolece, forma cristais de gelo e a perda só aparece dias depois. Por isso o conserto de freezer comercial começa pela medição: temperatura interna, pressão do gás e corrente do compressor.",
       "Atendemos freezer horizontal de tampa cega e de tampa de vidro, freezer vertical de porta cega e de porta de vidro, conservador de sorvete e de gelo e freezer de dupla ação. Equipamento que trabalha abaixo de −40 °C tem página própria, a de <a href=\"/ultra-freezer.html\">ultra freezer</a>, e o móvel aberto do mercado está em <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>.",
@@ -1290,15 +1290,15 @@
       {
         "title": "Quando o expositor não chega na temperatura",
         "body": [
-          "O sintoma é sempre o mesmo — a bebida não está gelada no ponto — e as causas não são. Pode ser condensador obstruído, ventilador do evaporador parado, degelo travado com bloco de gelo cobrindo a serpentina, carga de gás baixa por microvazamento, termostato ou controlador desregulado, borracha da porta de vidro ressecada, ou compressor com baixo rendimento.",
-          "O técnico chega com instrumento e afere pressão de alta e baixa, superaquecimento, sub-resfriamento, corrente do compressor e a temperatura real dentro do gabinete. Com esses números se sabe o que trocar e o que não trocar. O diagnóstico e o valor do reparo vão juntos para a sua aprovação, antes de o serviço começar."
+          "A bebida que não fica gelada pode ter várias causas. Pode ser condensador obstruído, ventilador do evaporador parado, degelo travado com bloco de gelo cobrindo a serpentina, carga de gás baixa por microvazamento, termostato ou controlador desregulado, borracha da porta de vidro ressecada, ou compressor com baixo rendimento.",
+          "O técnico chega com instrumento e afere pressão de alta e baixa, superaquecimento, sub-resfriamento, corrente do compressor e a temperatura real dentro do gabinete. Essas medidas mostram o que precisa ser trocado. O diagnóstico e o valor do reparo vão juntos para a sua aprovação, antes de o serviço começar."
         ]
       },
       {
-        "title": "A porta de vidro é a parte que mais custa em consumo",
+        "title": "Porta de vidro mal vedada aumenta a conta de luz",
         "body": [
-          "Num expositor, o que separa o frio do salão é um vidro e uma borracha. Gaxeta ressecada, vidro com vedação rompida ou dobradiça desalinhada fazem o equipamento puxar calor sem parar: o compressor não desliga, a bebida não chega no ponto e a conta de luz sobe sem que nada tenha \"quebrado\".",
-          "Na manutenção verificamos vedação e alinhamento das portas, o sistema de degelo, o ventilador, a iluminação e a limpeza do condensador. Em ponto de venda com movimento, é a diferença entre um equipamento que entrega bebida gelada na hora do pico e um que só gela de madrugada."
+          "No expositor, só o vidro e a borracha da porta separam a bebida gelada do calor do salão. Gaxeta ressecada, vidro com vedação rompida ou dobradiça desalinhada fazem o equipamento puxar calor sem parar: o compressor não desliga, a bebida não chega no ponto e a conta de luz sobe sem que nada tenha \"quebrado\".",
+          "Na manutenção verificamos vedação e alinhamento das portas, o sistema de degelo, o ventilador, a iluminação e a limpeza do condensador. Em ponto de venda com movimento, isso ajuda a manter a bebida gelada nos horários de maior movimento."
         ]
       },
       {
@@ -1362,7 +1362,7 @@
       [
         "lightbulb",
         "Vitrine escura",
-        "Falha na iluminação tira o expositor da função de vender."
+        "Falha na iluminação deixa as bebidas menos visíveis para o cliente."
       ]
     ],
     "ctaTitle": "Expositor de bebidas sem gelar? Fale conosco agora.",
@@ -1375,7 +1375,7 @@
       ],
       [
         "Meu expositor não está gelando. O que costuma ser?",
-        "As causas mais comuns são condensador sujo, degelo travado, ventilador do evaporador parado, gás baixo por microvazamento, termostato desregulado ou borracha da porta ressecada. Os sintomas são parecidos e os custos não são, então o diagnóstico é feito medindo pressão, corrente e a temperatura real do gabinete."
+        "As causas mais comuns são condensador sujo, degelo travado, ventilador do evaporador parado, gás baixo por microvazamento, termostato desregulado ou borracha da porta ressecada. Os sintomas são parecidos, mas os custos são diferentes. Por isso, o diagnóstico é feito medindo pressão, corrente e a temperatura real do gabinete."
       ],
       [
         "Vale a pena consertar ou é melhor trocar?",
@@ -1426,7 +1426,7 @@
     "galleryTitle": "Cervejeiras que já atendemos",
     "galleryLead": "Equipamentos de clientes no Rio e Grande Rio, depois do conserto e da manutenção.",
     "galleryAlt": "Cervejeira comercial atendida pela Santos Refrigeração",
-    "servicesTitle": "Conserto de cervejeira: a faixa de temperatura perto de zero",
+    "servicesTitle": "Conserto de cervejeira: por que ela precisa de temperatura perto de zero",
     "intro": [
       "A cervejeira não é um expositor com outro nome. Ela trabalha numa faixa mais baixa — perto de zero, e em alguns modelos de frost abaixo disso — para entregar a cerveja no ponto que o cliente espera. Por trabalhar mais no limite, qualquer perda de rendimento aparece nela antes de aparecer em qualquer outro equipamento do estabelecimento.",
       "Atendemos cervejeira vertical, cervejeira de encosto, freezer de cerveja e a cervejeira slim de bar, em bar, adega, distribuidora, conveniência, mercado e restaurante em todo o Rio e Grande Rio.",
@@ -1435,9 +1435,9 @@
     ],
     "sections": [
       {
-        "title": "A temperatura da cervejeira é o que mais exige do sistema",
+        "title": "Por que a cervejeira força mais o compressor",
         "body": [
-          "Manter cerveja perto de zero o dia inteiro, com a porta abrindo a cada minuto e o salão quente, é o serviço mais pesado que um refrigerador de balcão faz. O compressor trabalha por mais tempo, o degelo entra em ação com mais frequência e a vedação sofre com a diferença de temperatura entre o gabinete e o ambiente. É por isso que a cervejeira dá sinal de cansaço antes dos outros equipamentos.",
+          "Manter cerveja perto de zero o dia inteiro, com a porta abrindo a cada minuto e o salão quente, exige muito do equipamento. O compressor trabalha por mais tempo, o degelo entra em ação com mais frequência e a vedação sofre com a diferença de temperatura entre o gabinete e o ambiente. Por isso a cervejeira costuma apresentar defeito antes dos outros equipamentos.",
           "Quando a cerveja começa a sair \"fresca\" em vez de gelada, o técnico afere pressão de alta e baixa, superaquecimento, corrente do compressor e a temperatura real dentro do gabinete. Só com esses números se sabe se o caso é regulagem, carga de gás, degelo, ventilador ou compressor — causas parecidas no sintoma e bem diferentes no custo."
         ]
       },
@@ -1452,8 +1452,8 @@
       {
         "title": "Cervejeira formando gelo ou parando de gelar",
         "body": [
-          "Dois chamados dominam essa linha. O primeiro é a cervejeira que forma bloco de gelo na parte de trás: quase sempre é o degelo travado ou a vedação deixando entrar ar úmido do salão, e o gelo cobre a serpentina e corta o frio. O segundo é a cervejeira que não chega mais na temperatura: aí a medição separa carga de gás baixa por microvazamento, ventilador do evaporador parado e compressor com baixo rendimento.",
-          "Nessa faixa de trabalho não antecipamos diagnóstico por telefone. O mesmo sintoma — cerveja fora do ponto — aparece em problemas de custo muito diferente, e trocar peça por palpite sai caro. Você recebe o diagnóstico e o valor do reparo juntos, antes de o serviço começar."
+          "Dois defeitos são os mais comuns na cervejeira. O primeiro é a cervejeira que forma bloco de gelo na parte de trás: quase sempre é o degelo travado ou a vedação deixando entrar ar úmido do salão, e o gelo cobre a serpentina e corta o frio. O segundo é a cervejeira que não chega mais na temperatura: aí a medição separa carga de gás baixa por microvazamento, ventilador do evaporador parado e compressor com baixo rendimento.",
+          "Não damos diagnóstico de cervejeira por telefone. O mesmo sintoma — cerveja fora do ponto — aparece em problemas de custo muito diferente, e trocar peça por palpite sai caro. Você recebe o diagnóstico e o valor do reparo juntos, antes de o serviço começar."
         ]
       },
       {
@@ -1518,7 +1518,7 @@
       [
         "lightbulb",
         "Vitrine apagada",
-        "Falha na iluminação tira a cervejeira da função de vender."
+        "Falha na iluminação deixa a cerveja menos visível para o cliente."
       ]
     ],
     "emergency": "Bar cheio e a cervejeira parou? Atendemos chamado urgente de cervejeira no Rio e Grande Rio, para o equipamento não passar a noite fora do ponto e a cerveja não estragar.",
@@ -1536,7 +1536,7 @@
       ],
       [
         "A cervejeira não gela como antes. Costuma ser gás?",
-        "Pode ser, mas nem sempre. Carga baixa por microvazamento é uma das causas, e as outras são ventilador do evaporador parado, condensador sujo, degelo travado ou compressor com baixo rendimento. Como o sintoma é o mesmo e o custo não, medimos pressão, corrente e temperatura real antes de dar o diagnóstico."
+        "Pode ser, mas nem sempre. Carga baixa por microvazamento é uma das causas, e as outras são ventilador do evaporador parado, condensador sujo, degelo travado ou compressor com baixo rendimento. Como o mesmo sintoma pode ter causas e custos diferentes, medimos pressão, corrente e temperatura real antes de dar o diagnóstico."
       ],
       [
         "Qual a temperatura ideal de uma cervejeira?",
@@ -1578,7 +1578,7 @@
     "highlight": "balcão refrigerado",
     "heroLead": "O balcão refrigerado conserva e vende ao mesmo tempo — por isso precisa manter a temperatura certa com o produto bem exposto. Fazemos o conserto de balcão refrigerado, a instalação e a manutenção preventiva e corretiva de balcões e expositores em padarias, lanchonetes, mercados, açougues e lojas em todo o Rio e Grande Rio.",
     "heroImageLabel": "Balcão refrigerado expositor",
-    "servicesTitle": "Manutenção de balcão refrigerado: cortina de ar, vedação e circulação",
+    "servicesTitle": "Manutenção de balcão refrigerado: temperatura, vedação e circulação de ar",
     "intro": [
       "O balcão refrigerado tem um desafio específico: refrigerar com o vidro exposto e a abertura constante para atendimento. A cortina de ar, a vedação e a circulação interna precisam estar no ponto para conservar o produto sem embaçar o vidro nem estragar a mercadoria. Fazemos a instalação nivelada e a regulagem inicial completa.",
       "Na manutenção preventiva limpamos o condensador e a serpentina, verificamos a carga de gás, testamos o termostato e o sistema de circulação, inspecionamos as borrachas de vedação, a iluminação e o dreno. Balcão bem regulado conserva mais, embaça menos e gasta menos energia.",
@@ -1598,13 +1598,13 @@
       {
         "title": "Balcão refrigerado ou expositor de bebidas: qual é o seu caso",
         "body": [
-          "O balcão vizinho do expositor de bebidas costuma ser do mesmo cliente, mas o equipamento é outro: porta de vidro abrindo a cada minuto, iluminação interna gerando calor e a bebida tendo que chegar gelada com o salão quente. Essa linha tem página própria, com as marcas atendidas, os defeitos típicos e as fotos dos equipamentos: <a href=\"/expositor-de-bebidas.html\">conserto de expositor de bebidas e cervejeira</a>. Se a loja também tem adega de vinhos, veja o <a href=\"/adega-vinhos.html\">conserto de adega climatizada</a>."
+          "O expositor de bebidas costuma ficar na mesma loja que o balcão, mas é outro equipamento: porta de vidro abrindo a cada minuto, iluminação interna gerando calor e a bebida tendo que chegar gelada com o salão quente. Essa linha tem página própria, com as marcas atendidas, os defeitos típicos e as fotos dos equipamentos: <a href=\"/expositor-de-bebidas.html\">conserto de expositor de bebidas e cervejeira</a>. Se a loja também tem adega de vinhos, veja o <a href=\"/adega-vinhos.html\">conserto de adega climatizada</a>."
         ]
       },
       {
         "title": "Tipos de balcão que atendemos",
         "body": [
-          "Balcão refrigerado é uma família, não um equipamento só. Atendemos balcão de saladas — o buffet de self-service, com a parte fria que conserva a salada e a proteína no ponto —, balcão de condimentados (a condimentadora de pizzaria e lanchonete), balcão de bebidas, balcão de laticínios, balcão de doces e o conservador de proteínas de restaurante e açougue. Cada um trabalha com compressor e faixa de temperatura próprios, e um erro de regulagem que passa despercebido em um tipo pode estragar mercadoria em outro.",
+          "Existem vários tipos de balcão refrigerado. Atendemos balcão de saladas — o buffet de self-service, com a parte fria que conserva a salada e a proteína no ponto —, balcão de condimentados (a condimentadora de pizzaria e lanchonete), balcão de bebidas, balcão de laticínios, balcão de doces e o conservador de proteínas de restaurante e açougue. Cada um trabalha com compressor e faixa de temperatura próprios, e um erro de regulagem que passa despercebido em um tipo pode estragar mercadoria em outro.",
           "O nome muda de loja para loja, mas o serviço é o mesmo: diagnóstico com medição e preço fechado antes de aprovar. Se o seu equipamento é um expositor vertical de bebidas, veja a página de <a href=\"/expositor-de-bebidas.html\">expositor de bebidas e cervejeira</a>; se é freezer ou ilha, veja a de <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>."
         ]
       }
@@ -1687,7 +1687,7 @@
       ],
       [
         "O balcão não está conservando o produto. O que pode ser?",
-        "Normalmente é gás baixo por vazamento, condensador sujo, termostato desregulado ou compressor com desgaste. Medimos pressão e temperatura para achar a causa real e corrigir de forma definitiva."
+        "Normalmente é gás baixo por vazamento, condensador sujo, termostato desregulado ou compressor com desgaste. Medimos pressão e temperatura para achar a causa real e fazer o reparo certo."
       ],
       [
         "Vocês trocam vidro e iluminação do balcão?",
@@ -1785,11 +1785,11 @@
     "ctaTitle": "Ilha de congelados com problema? Fale conosco.",
     "waMessage": "Olá! Preciso de atendimento para ILHA DE CONGELADOS. Vou descrever o que está acontecendo com o equipamento e gostaria de agendar o diagnóstico.",
     "faqTitle": "Dúvidas sobre ilha de congelados",
-    "emergency": "Ilha de congelados parada gera prejuízo por hora — mercadoria em risco e operação travada. Para ilha de congelados e sistemas que não podem parar, atendemos fora do horário comercial. Ligue e avaliamos na hora.",
+    "emergency": "Ilha de congelados sem funcionar coloca a mercadoria em risco. Quando o equipamento não pode ficar parado, avaliamos o atendimento também fora do horário comercial. Ligue para confirmar a disponibilidade.",
     "faq": [
       [
         "Vocês atendem fora do horário comercial?",
-        "Para equipamentos que não podem parar — câmara fria, ultra freezer, ilha de congelados — sim. Ligue e avaliamos o caso na hora. Prejuízo por hora parada é o critério, não o relógio."
+        "Avaliamos, sim, quando o equipamento não pode ficar parado, como câmara fria, ultra freezer e ilha de congelados. Ligue para explicar o caso e confirmar a disponibilidade."
       ],
       [
         "A ilha está formando muito gelo. Qual a causa?",
@@ -1816,8 +1816,8 @@
       {
         "title": "Ilha de congelados para mercado, açougue e sorveteria",
         "body": [
-          "A ilha é medida em metros lineares, e o erro comum é escolher pelo espaço disponível em vez da carga térmica. Ilha de dois metros num corredor de passagem com porta próxima trabalha o dia inteiro no limite e o compressor não descansa — a conta chega na energia e na vida útil.",
-          "Sorveteria exige temperatura mais baixa e estável que mercado, porque sorvete que amolece e volta a congelar cristaliza e perde textura sem estragar. É o defeito que o cliente percebe antes do dono.",
+          "A ilha é medida em metros lineares, e o erro comum é escolher pelo espaço disponível em vez da carga térmica. Ilha de dois metros num corredor de passagem com porta próxima trabalha o dia inteiro no limite e o compressor não descansa — isso aumenta a conta de luz e reduz a vida útil do equipamento.",
+          "Sorveteria exige temperatura mais baixa e estável que mercado, porque sorvete que amolece e volta a congelar cristaliza e perde textura sem estragar. O cliente costuma perceber esse defeito antes do dono.",
           "<strong>Não vendemos ilha.</strong> Fazemos instalação nivelada, regulagem, manutenção preventiva e conserto de compressor, degelo, isolamento e sistema de refrigeração."
         ]
       },
@@ -1872,7 +1872,7 @@
       "O ultra freezer opera em temperaturas muito baixas (frequentemente abaixo de -40 °C) e protege conteúdos sensíveis e de alto valor. Isso exige compressores em cascata, isolamento reforçado e controle eletrônico preciso — qualquer oscilação pode comprometer todo o conteúdo, por isso o acompanhamento técnico é essencial.",
       "Na manutenção preventiva verificamos a carga de gás e microvazamentos, testamos os estágios de compressão, o controle eletrônico e os alarmes, limpamos o condensador e inspecionamos a vedação. Monitoramos a estabilidade da temperatura para garantir que o equipamento se mantenha na faixa programada.",
       "Na corretiva atuamos com urgência: equipamento que não atinge a temperatura, oscilações, alarme disparado, excesso de gelo ou ruído — com troca de compressor, recarga de gás, reparo de controle eletrônico, vedação e parte elétrica. Diagnóstico e preço fechado antes de começar, com garantia no reparo e prioridade no atendimento.",
-      "Se você procurou técnico de ultra freezer ou assistência técnica de freezer de baixa temperatura, é este o serviço — com atendimento também fora do horário comercial, porque ultra freezer parado não espera. Se o seu equipamento é um freezer de comércio comum, de −18 °C, veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. Para estoque de congelados em temperatura comum, veja também a <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>; para volume maior, a <a href=\"/camara-fria.html\">câmara fria</a>."
+      "Se você procurou técnico de ultra freezer ou assistência técnica de freezer de baixa temperatura, é este o serviço — e, como o conteúdo pode se perder, avaliamos também o atendimento fora do horário comercial. Se o seu equipamento é um freezer de comércio comum, de −18 °C, veja <a href=\"/conserto-de-freezer-comercial.html\">conserto de freezer comercial</a>. Para estoque de congelados em temperatura comum, veja também a <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>; para volume maior, a <a href=\"/camara-fria.html\">câmara fria</a>."
     ],
     "servicesListTitle": "Nossos serviços",
     "services": [
@@ -1925,11 +1925,11 @@
     "ctaTitle": "Ultra freezer com problema? Fale conosco agora.",
     "waMessage": "Olá! Preciso de atendimento para ULTRA FREEZER. Vou descrever o que está acontecendo com o equipamento e gostaria de agendar o diagnóstico.",
     "faqTitle": "Dúvidas sobre ultra freezer",
-    "emergency": "Ultra freezer parado gera prejuízo por hora — mercadoria em risco e operação travada. Para ultra freezer e sistemas que não podem parar, atendemos fora do horário comercial. Ligue e avaliamos na hora.",
+    "emergency": "Ultra freezer parado gera prejuízo por hora — mercadoria em risco e operação travada. Quando o equipamento não pode ficar parado, avaliamos o atendimento também fora do horário comercial. Ligue para confirmar a disponibilidade.",
     "faq": [
       [
         "Vocês atendem fora do horário comercial?",
-        "Para equipamentos que não podem parar — câmara fria, ultra freezer, ilha de congelados — sim. Ligue e avaliamos o caso na hora. Prejuízo por hora parada é o critério, não o relógio."
+        "Avaliamos, sim, quando o equipamento não pode ficar parado, como câmara fria, ultra freezer e ilha de congelados. Ligue para explicar o caso e confirmar a disponibilidade."
       ],
       [
         "O ultra freezer parou de atingir a temperatura. O que fazer?",
@@ -1937,7 +1937,7 @@
       ],
       [
         "Com que frequência fazer manutenção preventiva?",
-        "Por se tratar de equipamento crítico, recomendamos manutenção preventiva periódica e, quando possível, monitoramento da estabilidade da temperatura. A preventiva reduz drasticamente o risco de perda do conteúdo."
+        "Por se tratar de equipamento crítico, recomendamos manutenção preventiva periódica e, quando possível, monitoramento da estabilidade da temperatura. A preventiva reduz o risco de perda do conteúdo."
       ],
       [
         "Vocês atendem laboratórios e clínicas?",
@@ -1984,7 +1984,7 @@
       {
         "title": "Refresqueira de uma, duas ou três cubas",
         "body": [
-          "O número de cubas é decisão de cardápio, não de tamanho. Uma cuba serve quem trabalha com um sabor de giro alto. Duas é o arranjo mais comum em lanchonete, porque permite manter um sabor tradicional e um sazonal. Três em diante só se justifica com movimento que esvazie todas — suco parado na cuba perde aparência e vira desperdício.",
+          "O número de cubas depende de quantos sabores você quer vender. Uma cuba serve quem trabalha com um sabor de giro alto. Duas é o arranjo mais comum em lanchonete, porque permite manter um sabor tradicional e um sazonal. Três em diante só se justifica com movimento que esvazie todas — suco parado na cuba perde aparência e vira desperdício.",
           "A bomba é a peça que mais falha, e a causa quase sempre é higienização insuficiente: resíduo de polpa endurece no rotor. É reparo barato quando tratado cedo e troca completa quando não.",
           "<strong>Não vendemos refresqueira.</strong> Instalamos, higienizamos, fazemos manutenção preventiva e consertamos bomba, sistema de refrigeração e vedação."
         ]
@@ -2023,7 +2023,7 @@
       [
         "rotate-cw",
         "Não circula o suco",
-        "A bomba parada deixa o líquido parado e sem aparência."
+        "Com a bomba parada, o suco não se mistura e perde a boa aparência."
       ],
       [
         "droplets",
@@ -2052,7 +2052,7 @@
     "faq": [
       [
         "A refresqueira não está gelando o suco. O que pode ser?",
-        "Geralmente é gás baixo por vazamento, condensador sujo, termostato desregulado ou compressor com desgaste. Medimos pressão e temperatura para identificar a causa e corrigir de forma definitiva."
+        "Geralmente é gás baixo por vazamento, condensador sujo, termostato desregulado ou compressor com desgaste. Medimos pressão e temperatura para identificar a causa e fazer o reparo certo."
       ],
       [
         "O suco parou de circular. Como resolver?",
@@ -2207,7 +2207,7 @@
     "metaDescription": "Bar, restaurante, hotel e distribuidora sem gelo param de vender. Conserto e manutenção no Rio e Grande Rio, com diagnóstico e preço fechado.",
     "heroTitle": "Conserto e manutenção de máquina de gelo no Rio e Grande Rio",
     "highlight": "máquina de gelo",
-    "heroLead": "Faltar gelo no movimento é prejuízo certo. Fazemos o conserto de máquina de gelo, a instalação e a manutenção preventiva e corretiva em bares, restaurantes, hotéis e comércios, garantindo produção constante e gelo bem formado em todo o Rio e Grande Rio.",
+    "heroLead": "Faltar gelo no movimento é prejuízo certo. Fazemos o conserto de máquina de gelo, a instalação e a manutenção preventiva e corretiva em bares, restaurantes, hotéis e comérciosem todo o Rio e Grande Rio. O técnico avalia a refrigeração, a água e o ciclo de produção para encontrar a causa da falha.",
     "heroImageLabel": "Foto da máquina de gelo / serviço",
     "gallery": [
       "/assets/trab-mg-1.webp",
@@ -2224,8 +2224,8 @@
     "galleryFit": "cover",
     "servicesTitle": "Conserto de máquina de gelo: refrigeração, água e ciclo de produção",
     "intro": [
-      "A máquina de gelo depende de três sistemas em harmonia: refrigeração, água e ciclo de produção/colheita. A qualidade da água e a limpeza interna afetam diretamente o formato e a transparência do gelo. Fazemos a instalação com avaliação do ponto de água e energia e a regulagem do ciclo de produção.",
-      "Na manutenção preventiva limpamos e higienizamos o sistema (fundamental por produzir gelo para consumo), verificamos a carga de gás, testamos o compressor, o sistema de água e o filtro, e ajustamos o ciclo de produção e colheita. Máquina limpa produz mais, com gelo firme e transparente.",
+      "A máquina de gelo depende de três sistemas funcionando juntos: refrigeração, água e ciclo de produção/colheita. A qualidade da água e a limpeza interna afetam diretamente o formato e a transparência do gelo. Fazemos a instalação com avaliação do ponto de água e energia e a regulagem do ciclo de produção.",
+      "Na manutenção preventiva limpamos e higienizamos o sistema (fundamental por produzir gelo para consumo), conferimos o circuito de refrigeração, testamos o compressor, o sistema de água e o filtro, e ajustamos o ciclo de produção e colheita. A limpeza ajuda a manter a produção. A aparência do gelo também depende da água, do filtro e do estado da máquina.",
       "Na corretiva resolvemos máquina que produz pouco gelo, gelo mal formado, que trava no meio do ciclo, com ruído ou vazamento — com troca de compressor, recarga de gás, reparo do sistema de água, filtro e parte elétrica. Apresentamos o diagnóstico e o valor antes de executar, com garantia no reparo. O guia <a href=\"/blog/maquina-de-gelo-nao-faz-gelo.html\">máquina de gelo não faz gelo</a> explica as sete causas mais comuns e o que conferir antes de chamar o técnico.",
       "Se a busca foi técnico de máquina de gelo ou assistência técnica de máquina de gelo em escama ou cubo, é este o serviço — para bares, restaurantes, hotéis, peixarias e distribuidoras. Em bar e distribuidora, a máquina de gelo trabalha ao lado da <a href=\"/cervejeira.html\">cervejeira</a> e do <a href=\"/expositor-de-bebidas.html\">expositor de bebidas</a>, que também atendemos.",
       "Tem várias máquinas em andares ou unidades? Veja como cuidamos da <a href=\"/refrigeracao-para-hoteis.html\">refrigeração para hotéis e pousadas</a>."
@@ -2234,9 +2234,9 @@
       {
         "title": "Qual máquina de gelo o seu negócio precisa",
         "body": [
-          "A pergunta certa não é a marca, é a produção diária. Um bar de bairro consome entre 30 e 60 kg de gelo por dia; um restaurante com bar, de 80 a 150 kg; uma distribuidora ou hotel passa fácil de 300 kg. A máquina deve produzir com folga sobre o pico, não sobre a média — é no sábado à noite que ela falta.",
+          "Mais importante que a marca é a quantidade de gelo que a máquina produz por dia. A necessidade depende do movimento, do tipo de bebida ou alimento que você serve e da temperatura do lugar. A máquina precisa dar conta do dia de maior movimento, com alguma folga, e não só da média da semana.",
           "O formato também muda a escolha. Gelo em cubo serve bebida e é o mais comum em bar. Gelo em escama conserva peixe, carne e hortifruti, e é o de açougue, peixaria e mercado. Gelo em barra atende evento e transporte.",
-          "<strong>Não vendemos equipamento.</strong> Somos assistência técnica: instalamos a máquina que você comprar, fazemos a manutenção preventiva e o conserto. Se estiver escolhendo, converse conosco antes — dimensionamento errado é o defeito mais caro, porque não tem conserto."
+          "<strong>Não vendemos equipamento.</strong> Somos assistência técnica: instalamos a máquina que você comprar, fazemos a manutenção preventiva e o conserto. Se estiver escolhendo, converse conosco antes — máquina pequena demais para o movimento não se resolve com conserto."
         ]
       },
       {
@@ -2244,7 +2244,7 @@
         "body": [
           "A máquina de gelo é o único equipamento de refrigeração que produz alimento. O gelo passa pela placa de formação, pela calha de colheita e pelo reservatório, e tudo que estiver nesse caminho vai para dentro do copo do cliente. Limpeza externa e higienização interna são serviços diferentes.",
           "A higienização desmonta o circuito de água: placa ou cápsulas de formação, bomba, calha, cortina de descarga, reservatório e mangueiras, com produto próprio para superfície em contato com alimento, seguido de enxágue e sanitização. Trocamos o filtro na mesma visita, porque água dura deixa incrustação na placa e é a causa mais comum de gelo turvo e de queda de produção.",
-          "A frequência depende do volume de uso, da dureza da água na região e da orientação do fabricante do seu equipamento. Bar e restaurante de alto giro no Rio costumam precisar de intervalo menor do que o manual sugere, porque a máquina trabalha em ambiente quente e com ciclo contínuo. Definimos o calendário na primeira visita e trabalhamos com contrato de higienização programada."
+          "A frequência depende do volume de uso, da dureza da água na região e da orientação do fabricante do seu equipamento. Máquina em lugar quente e com uso o dia inteiro pode precisar de limpeza com mais frequência. Definimos o calendário na primeira visita e trabalhamos com contrato de higienização programada."
         ]
       }
     ],
@@ -2310,7 +2310,7 @@
       ],
       [
         "Preciso limpar a máquina de gelo com que frequência?",
-        "Como produz gelo para consumo, a higienização deve ser periódica e regular, junto com a troca do filtro de água. Isso garante gelo transparente, sem gosto, e evita a queda de produção."
+        "Como produz gelo para consumo, a higienização deve ser periódica e regular, junto com a troca do filtro de água. Isso ajuda a evitar gosto no gelo, sujeira e queda de produção."
       ],
       [
         "O gelo está com gosto ou turvo. O que fazer?",
@@ -2621,8 +2621,8 @@
     "heroImageLabel": "Técnico de refrigeração Santos Refrigeração em atendimento",
     "servicesTitle": "Técnico de refrigeração comercial para o seu negócio",
     "intro": [
-      "Equipamento de refrigeração parado em estabelecimento comercial não é inconveniente, é prejuízo em curso: estoque perdido, venda interrompida e cliente que vai embora. Por isso nosso atendimento é organizado em torno do diagnóstico rápido — identificar a causa real na primeira visita e resolver, em vez de trocar peça por tentativa.",
-      "Atendemos manutenção corretiva, manutenção preventiva programada e instalação, em equipamentos comerciais e industriais de qualquer marca. O técnico chega com instrumento de medição, não só com chave: medimos pressão de alta e baixa, superaquecimento, sub-resfriamento e corrente do compressor. Sintoma igual pode ter causa diferente, e é a medição que separa uma da outra.",
+      "Equipamento de refrigeração parado em estabelecimento comercial gera prejuízo: estoque perdido, venda interrompida e cliente que vai embora. Por isso nosso atendimento é organizado em torno do diagnóstico rápido — identificar a causa real na primeira visita e resolver, em vez de trocar peça por tentativa.",
+      "Atendemos manutenção corretiva, manutenção preventiva programada e instalação, em equipamentos comerciais e industriais de qualquer marca. O técnico chega com instrumentos de medição: medimos pressão de alta e baixa, superaquecimento, sub-resfriamento e corrente do compressor. Sintoma igual pode ter causa diferente, e é a medição que separa uma da outra.",
       "Trabalhamos com bar, restaurante, padaria, mercado, açougue, distribuidora, lanchonete, hotel, clínica e escritório. Para operações que não podem ter parada, oferecemos contrato de manutenção com visitas programadas — sai mais barato que o atendimento de emergência e evita a quebra no pior momento.",
       "Para empresa com vários equipamentos, veja o <a href=\"/contrato-de-manutencao-refrigeracao.html\">contrato de manutenção de refrigeração</a>."
     ],
@@ -2634,7 +2634,7 @@
       "Contrato de manutenção para empresas",
       "Diagnóstico técnico com medição de pressão",
       "Recarga e troca de gás refrigerante",
-      "Caça a vazamento com detector eletrônico",
+      "Localização de vazamento com detector eletrônico",
       "Troca de compressor e componentes",
       "Reparo de parte elétrica e quadro de comando",
       "Substituição de termostato e controlador digital",
@@ -2647,7 +2647,7 @@
       {
         "title": "Assistência técnica em refrigeração para o seu negócio",
         "body": [
-          "Um técnico de refrigeração não conserta aparelho, conserta sistema. O mesmo sintoma — não gela — pode ser gás baixo por vazamento, condensador sujo, compressor com baixo rendimento, válvula de expansão obstruída ou parâmetro errado no controlador. Trocar peça sem medir resolve por alguns dias e o problema volta.",
+          "Um mesmo sintoma — não gela — pode ser gás baixo por vazamento, condensador sujo, compressor com baixo rendimento, válvula de expansão obstruída ou parâmetro errado no controlador. Trocar peça sem medir resolve por alguns dias e o problema volta.",
           "Nosso atendimento parte da medição: pressão de alta e baixa, superaquecimento, sub-resfriamento e corrente do compressor. Com esses números se sabe onde está a falha. Só então apresentamos o diagnóstico e o preço fechado, para você aprovar antes de qualquer serviço."
         ]
       },
@@ -2811,7 +2811,7 @@
       ],
       [
         "Vale mais a pena consertar ou trocar o equipamento?",
-        "Depende da idade do equipamento, do custo do reparo e do histórico de falhas. Compressor queimado em equipamento antigo, com outros componentes no fim da vida útil, muitas vezes não compensa. Apresentamos o diagnóstico com o custo real do reparo para você decidir com número na mão — não empurramos serviço."
+        "Depende da idade do equipamento, do custo do reparo e do histórico de falhas. Compressor queimado em equipamento antigo, com outros componentes no fim da vida útil, muitas vezes não compensa. Apresentamos o diagnóstico com o custo real do reparo para você decidir com o valor em mãos — não empurramos serviço."
       ],
       [
         "Vocês fazem contrato de manutenção mensal?",
@@ -2981,7 +2981,7 @@
     "highlight": "manutenção",
     "heroLead": "Aparelho que não gela, pinga, faz ruído ou desarma sozinho tem causa identificável — e ela raramente é a que parece. Fazemos manutenção de ar condicionado comercial e residencial, preventiva programada e corretiva de emergência, com medição de pressão e diagnóstico antes de qualquer troca de peça.",
     "heroImageLabel": "Manutenção de ar condicionado — Santos Refrigeração",
-    "servicesTitle": "Manutenção de ar condicionado com diagnóstico, não por tentativa",
+    "servicesTitle": "Manutenção de ar condicionado com diagnóstico antes do reparo",
     "intro": [
       "O sintoma mais comum — não está gelando — tem pelo menos seis causas possíveis: carga de gás baixa por vazamento, serpentina obstruída, condensadora suja, capacitor com perda de capacidade, placa eletrônica com defeito ou sensor de temperatura descalibrado. Trocar peça sem medir resolve por alguns dias e o problema volta.",
       "Nosso atendimento começa pela medição: pressão de alta e baixa, superaquecimento, sub-resfriamento, corrente do compressor e temperatura de insuflamento e retorno. Com esses números se sabe onde está a falha, e só então apresentamos o diagnóstico com o preço fechado do reparo.",
@@ -3014,9 +3014,9 @@
         ]
       },
       {
-        "title": "Conserto de ar condicionado: quando o reparo entra no lugar da revisão",
+        "title": "Conserto de ar condicionado: quando a manutenção não basta",
         "body": [
-          "Conserto e manutenção não são a mesma coisa. Manutenção é o que se faz com o aparelho funcionando, para ele continuar funcionando. Conserto é o que se faz depois que ele parou, não liga, não gela ou desarmou o disjuntor — e nesse caso o que se procura é a peça com defeito, não o intervalo de revisão.",
+          "Conserto e manutenção não são a mesma coisa. Manutenção é o que se faz com o aparelho funcionando, para ele continuar funcionando. Conserto é o que se faz quando ele já parou, não liga, não gela ou desarmou o disjuntor. Nesse caso, o técnico procura a peça com defeito.",
           "Atendemos os dois, e também a <a href=\"/instalacao-ar-condicionado.html\">instalação de ar condicionado</a>, que é onde boa parte dos problemas de rendimento nasce. No conserto, a diferença está em quanto tempo se leva para chegar à causa: compressor que não parte, placa eletrônica queimada, capacitor sem capacidade, sensor descalibrado e vazamento na linha dão sintomas parecidos e têm custos muito diferentes. A medição separa um do outro antes de qualquer troca, e o valor do reparo vai para a sua aprovação junto com o diagnóstico."
         ]
       },
@@ -3024,7 +3024,7 @@
         "title": "Manutenção preventiva: de quanto em quanto tempo",
         "body": [
           "Em residência com uso moderado, uma revisão anual antes do verão dá conta. Em comércio e escritório, com o equipamento ligado dez horas por dia, o intervalo cai para seis meses. Cozinha, academia e ambiente com gordura ou poeira em suspensão pedem intervalos menores.",
-          "Preventiva não é gasto adiantado, é troca de um custo previsível por um imprevisível: limpeza e verificação custam uma fração do compressor queimado, e a parada não acontece no dia de maior movimento."
+          "A manutenção preventiva evita um gasto inesperado: limpeza e verificação custam uma fração do compressor queimado, e a parada não acontece no dia de maior movimento."
         ]
       },
       {
@@ -3097,7 +3097,7 @@
       ],
       [
         "Vale consertar ou trocar o aparelho?",
-        "Depende da idade, do custo do reparo e do histórico. Compressor queimado em aparelho de dez anos, com outros componentes no fim da vida, geralmente não compensa. Apresentamos o custo real do reparo para você decidir com número na mão."
+        "Depende da idade, do custo do reparo e do histórico. Compressor queimado em aparelho de dez anos, com outros componentes no fim da vida, geralmente não compensa. Apresentamos o custo real do reparo para você decidir com o valor em mãos."
       ],
       [
         "Vocês fazem contrato de manutenção mensal?",
@@ -3247,7 +3247,7 @@
       ],
       [
         "Preciso levar o equipamento ou vocês vão até mim?",
-        "Vamos até você. Atendimento no local é a regra, e não só por comodidade: geladeira deitada ou transportada sem cuidado pode ter migração do óleo do compressor para o circuito, criando um problema que não existia. Só levamos para a oficina quando o reparo exige bancada."
+        "Vamos até você. Damos preferência ao atendimento no local: geladeira deitada ou transportada sem cuidado pode ter migração do óleo do compressor para o circuito, criando um problema que não existia. Só levamos para a oficina quando o reparo exige bancada."
       ],
       [
         "Está juntando água dentro do equipamento. É grave?",
@@ -3255,7 +3255,7 @@
       ],
       [
         "Vale consertar ou comprar um novo?",
-        "Depende do reparo e da idade. Dreno, gaxeta e degelo quase sempre compensam. Compressor e placa eletrônica em equipamento de mais de dez anos merecem comparação com o preço de um novo. Apresentamos o custo fechado e a nossa leitura técnica para você decidir com número na mão."
+        "Depende do reparo e da idade. Dreno, gaxeta e degelo quase sempre compensam. Compressor e placa eletrônica em equipamento de mais de dez anos merecem comparação com o preço de um novo. Apresentamos o custo fechado e a nossa leitura técnica para você decidir com o valor em mãos."
       ],
       [
         "Vocês consertam freezer também?",
@@ -3292,7 +3292,7 @@
     "heroImageLabel": "Foto da oficina em Cascadura",
     "servicesTitle": "Assistência técnica em refrigeração perto de você",
     "intro": [
-      "Quem procura refrigeração em Cascadura raramente está pesquisando: está com um equipamento parado e mercadoria em risco. Por isso o atendimento começa pelo WhatsApp. Você descreve o equipamento e o sintoma, fazemos a triagem antes de agendar, e parte dos casos se resolve ali mesmo, por orientação. Muita gente chega procurando uma loja de refrigeração em Cascadura: o que existe no endereço é uma oficina de assistência técnica, com atendimento de balcão.",
+      "Quem procura refrigeração em Cascadura quase sempre está com um equipamento parado e mercadoria em risco. Por isso o atendimento começa pelo WhatsApp. Você descreve o equipamento e o sintoma, fazemos a triagem antes de agendar, e parte dos casos se resolve ali mesmo, por orientação. Muita gente chega procurando uma loja de refrigeração em Cascadura: o que existe no endereço é uma oficina de assistência técnica, com atendimento de balcão.",
       "São doze anos atendendo o comércio da Zona Norte — mercado, padaria, açougue, peixaria, bar, restaurante, lanchonete, distribuidora, sorveteria, hortifruti, hotel e cozinha industrial — e também indústria e cozinha de grande porte.",
       "Todo serviço passa por diagnóstico com medição, com preço fechado antes de você aprovar, e sai com garantia. Equipamento instalado é atendido no seu endereço. O que dá para transportar pode ser trazido à oficina para análise."
     ],
@@ -3306,21 +3306,21 @@
         ]
       },
       {
-        "title": "Refrigeração comercial para quem depende do frio",
+        "title": "Refrigeração comercial para empresas da região",
         "body": [
-          "O prejuízo não começa quando o equipamento para de gelar. Começa antes, na temperatura que saiu do ponto sem ninguém notar: produto comprometido, equipe improvisando, venda que não acontece. Em refrigeração comercial o custo real nunca é o conserto — é a parada.",
+          "O prejuízo não começa quando o equipamento para de gelar. Começa antes, na temperatura que saiu do ponto sem ninguém notar: produto comprometido, equipe improvisando, venda que não acontece. Muitas vezes, a parada custa mais do que o conserto.",
           "Atendemos <a href=\"/camara-fria.html\">câmara fria</a>, <a href=\"/geladeira-comercial.html\">geladeira e refrigerador comercial</a>, freezer, <a href=\"/balcao-refrigerado.html\">balcão refrigerado</a>, <a href=\"/ilha-de-congelados.html\">ilha de congelados</a>, <a href=\"/chopeiras.html\">chopeira</a>, <a href=\"/maquina-de-gelo.html\">máquina de gelo</a>, <a href=\"/refresqueira.html\">refresqueira</a>, <a href=\"/adega-vinhos.html\">adega climatizada</a> e <a href=\"/ar-condicionado.html\">ar condicionado</a>. Cada equipamento tem página própria, com o detalhe do serviço."
         ]
       },
       {
-        "title": "Manutenção antes da parada",
+        "title": "Manutenção preventiva para evitar paradas",
         "body": [
-          "Preventiva é acompanhar o equipamento enquanto ele ainda funciona: limpeza de condensador, medição de temperatura e de carga de gás, relatório do que foi verificado.",
+          "Na manutenção preventiva, cuidamos do equipamento enquanto ele ainda funciona: limpeza de condensador, medição de temperatura e de carga de gás, relatório do que foi verificado.",
           "Para quem tem vários equipamentos, o contrato programado sai mais barato que chamar avulso — visita agendada, escopo definido e prioridade quando algo quebra. Se o desempenho já caiu, o caminho é a <a href=\"/tecnico-refrigeracao-comercial.html\">assistência técnica em refrigeração comercial</a>."
         ]
       },
       {
-        "title": "Cascadura, Zona Norte e o resto do Rio",
+        "title": "Atendimento em Cascadura, na Zona Norte e em todo o Rio",
         "body": [
           "Estar em Cascadura encurta o caminho até Madureira e o Méier, e significa conhecer o comércio daqui: os equipamentos que se repetem, os fornecedores de peça mais próximos e as condições de instalação de loja de rua e de galeria.",
           "Perto da oficina: Madureira, Piedade, Engenho de Dentro, Méier, Todos os Santos, Cavalcanti, Quintino Bocaiúva, Bento Ribeiro, Marechal Hermes e Osvaldo Cruz.",
@@ -3420,7 +3420,7 @@
       ],
       [
         "Vocês atendem fora de Cascadura?",
-        "Sim — o resto da Zona Norte, a cidade inteira e o Grande Rio. Perto da oficina a resposta é mais rápida; fora dela o atendimento é agendado, com o prazo informado antes de você aprovar."
+        "Sim — toda a Zona Norte, o resto da cidade e o Grande Rio. Perto da oficina a resposta é mais rápida; fora dela o atendimento é agendado, com o prazo informado antes de você aprovar."
       ],
       [
         "Vocês vendem peças ou equipamentos?",
@@ -3747,7 +3747,7 @@
       ],
       [
         "A maresia pode prejudicar equipamentos de refrigeração em Niterói?",
-        "Sim. A maresia acelera a corrosão de componentes metálicos, serpentinas, condensadores e contatos elétricos. Em regiões próximas ao mar, a manutenção preventiva e a limpeza técnica dos condensadores são especialmente importantes para preservar a eficiência do sistema."
+        "Sim. A maresia pode acelerar a corrosão de componentes metálicos, serpentinas, condensadores e contatos elétricos. Em regiões próximas ao mar, a manutenção preventiva e a limpeza técnica dos condensadores são especialmente importantes para preservar a eficiência do sistema."
       ],
       [
         "Vocês fazem projeto e instalação de câmara fria em Niterói?",
@@ -4377,7 +4377,7 @@
           "Atendemos Centro, Vilar dos Teles, Coelho da Rocha, São Mateus, Jardim Meriti, Éden, Vila Rosali, Agostinho Porto, Parque Araruama e Venda Velha, além de outras regiões mediante agendamento."
         ],
         "after": [
-          "Também atendemos a cidade vizinha de <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a> e <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, além de toda a cidade do Rio de Janeiro."
+          "Também atendemos as cidades vizinhas de <a href=\"/refrigeracao-comercial-nilopolis.html\">Nilópolis</a> e <a href=\"/refrigeracao-comercial-duque-de-caxias.html\">Duque de Caxias</a>, além de toda a cidade do Rio de Janeiro."
         ]
       }
     ],
@@ -4546,7 +4546,7 @@
           "Atendemos Centro, Olinda, Cabral, Cabuís, Frigorífico, Manoel Reis, Nossa Senhora de Fátima, Novo Horizonte, Paiol de Pólvora e Santos Dumont, além de outras localidades mediante agendamento."
         ],
         "after": [
-          "Também atendemos a cidade vizinha de <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a>, além de toda a cidade do Rio de Janeiro."
+          "Também atendemos as cidades vizinhas de <a href=\"/refrigeracao-comercial-sao-joao-de-meriti.html\">São João de Meriti</a> e <a href=\"/refrigeracao-comercial-nova-iguacu.html\">Nova Iguaçu</a>, além de toda a cidade do Rio de Janeiro."
         ]
       }
     ],
@@ -4826,7 +4826,7 @@
     "highlight": "Manutenção de câmara fria",
     "heroLead": "Câmara fria não costuma parar de uma hora para outra. Ela vai dando sinal: o compressor trabalha mais, o gelo cresce no evaporador, a porta já não veda como antes. A manutenção serve para pegar isso cedo, antes de virar mercadoria perdida num sábado. A Santos Refrigeração Comercial monta um plano para a sua câmara, vai no dia marcado e deixa um relatório de cada visita.",
     "heroImageLabel": "Manutenção de câmara fria — Santos Refrigeração Comercial",
-    "servicesTitle": "Manutenção programada, não só quando quebra",
+    "servicesTitle": "Manutenção programada da câmara fria",
     "intro": [
       "Existem dois jeitos de cuidar de uma câmara fria. Um é esperar quebrar e chamar o técnico às pressas. O outro é ter alguém olhando o equipamento de tempos em tempos, com uma lista do que conferir. O segundo sai mais barato quase sempre, porque troca uma gaxeta ou limpa um condensador antes que isso custe um compressor.",
       "Nesta página falamos do plano de manutenção: as visitas programadas e o contrato. Se a sua câmara já está com defeito agora, o atendimento é o de <a href=\"/camara-fria.html\">conserto de câmara fria</a>, com visita sem custo para equipamento comercial. E se você quer entender o que dá para conferir sozinho entre uma visita e outra, o passo a passo está no <a href=\"/blog/manutencao-preventiva-camara-fria.html\">checklist de manutenção preventiva de câmara fria</a>.",
@@ -4890,7 +4890,7 @@
       {
         "title": "Contrato de manutenção de câmara fria",
         "body": [
-          "O contrato junta tudo isso num combinado fixo: a frequência das visitas, o que entra em cada uma e como funciona o atendimento se a câmara der problema fora do dia marcado. Você sabe quanto vai gastar por mês e não precisa lembrar de chamar ninguém.",
+          "O contrato define: a frequência das visitas, o que entra em cada uma e como funciona o atendimento se a câmara der problema fora do dia marcado. Você sabe quanto vai gastar por mês e não precisa lembrar de chamar ninguém.",
           "Ele faz mais sentido para quem tem mais de um equipamento ou depende da câmara para trabalhar todo dia. Dá para incluir no mesmo contrato as chopeiras, cervejeiras, balcões e freezers do estabelecimento.",
           "Para montar a proposta, a gente visita o local, vê a câmara, o equipamento e a rotina de uso, e passa o valor fechado. A visita é sem custo para equipamento comercial no Rio e no Grande Rio. Se a câmara ainda vai ser montada, veja <a href=\"/instalacao-de-camara-fria.html\">instalação de câmara fria</a>."
         ]
@@ -4984,13 +4984,13 @@
     "metaDescription": "Contrato de manutenção para empresas com vários equipamentos de refrigeração no Rio e Grande Rio. Levantamento no local, visitas programadas e relatório.",
     "heroTitle": "Contrato de manutenção de refrigeração comercial no Rio de Janeiro",
     "highlight": "Contrato de manutenção",
-    "heroLead": "Quem tem dez, trinta ou cem equipamentos não pode tratar cada defeito como um caso novo. A Santos vai ao local, levanta tudo o que existe e monta um plano de visitas para manter a operação gelando.",
+    "heroLead": "Para empresas com vários equipamentos de refrigeração. A Santos vai ao local, faz a lista dos equipamentos e monta um plano de visitas para reduzir as paradas.",
     "heroImageLabel": "Contrato de manutenção de refrigeração — Santos Refrigeração Comercial",
     "servicesTitle": "Um contrato para todos os equipamentos",
     "intro": [
-      "O conserto avulso resolve o equipamento que parou hoje. O contrato olha o conjunto: o que está bem, o que dá sinal de desgaste e o que não pode parar de jeito nenhum. Com isso a empresa sabe o que será feito e em que semana.",
-      "Atendemos negócio de um endereço só e empresa com várias unidades, no Rio de Janeiro e no Grande Rio. Veja também como trabalhamos com <a href=\"/refrigeracao-para-supermercados.html\">refrigeração para supermercados</a> e com <a href=\"/refrigeracao-para-hoteis.html\">refrigeração para hotéis e pousadas</a>.",
-      "Para quem tem apenas câmara fria, existe um plano próprio de <a href=\"/manutencao-de-camara-fria.html\">manutenção de câmara fria</a>. Se o foco é o ar-condicionado do prédio, o caminho é o <a href=\"/pmoc.html\">PMOC</a>."
+      "O conserto avulso resolve o equipamento que parou hoje. O contrato de manutenção cuida de todos: mostra quais estão em bom estado, quais têm desgaste e quais precisam de prioridade. A empresa sabe o que será feito em cada visita e quando.",
+      "Atendemos empresas com um endereço ou com várias unidades, no Rio de Janeiro e no Grande Rio. Veja também como trabalhamos com <a href=\"/refrigeracao-para-supermercados.html\">refrigeração para supermercados</a> e com <a href=\"/refrigeracao-para-hoteis.html\">refrigeração para hotéis e pousadas</a>.",
+      "Para quem tem apenas câmara fria, existe um plano próprio de <a href=\"/manutencao-de-camara-fria.html\">manutenção de câmara fria</a>. Se o foco é o ar-condicionado do prédio, veja o <a href=\"/pmoc.html\">PMOC</a>."
     ],
     "servicesListTitle": "O que pode entrar no contrato",
     "services": [
@@ -5007,21 +5007,21 @@
       {
         "title": "Como funciona o contrato de manutenção",
         "body": [
-          "O valor só sai depois de ver os equipamentos. Dois freezers iguais podem pedir cuidados diferentes se um fica na cozinha quente e o outro no estoque."
+          "O valor é definido depois que o técnico vê os equipamentos. Dois freezers iguais podem pedir cuidados diferentes se um fica na cozinha quente e o outro no estoque."
         ],
         "steps": [
           "Levantamento: o técnico visita o local e anota cada equipamento, o estado dele e o que é urgente.",
           "Proposta: você recebe a lista do que entra no contrato, a frequência das visitas e o valor.",
           "Teste, se preferir: em empresa com várias unidades, dá para começar por uma e ampliar depois.",
           "Visitas programadas: a equipe segue o plano combinado para cada equipamento.",
-          "Relatório: fica registrado o que foi feito, o que foi medido e o que precisa de atenção."
+          "Relatório: você recebe o registro do que foi feito, do que foi medido e do que precisa de atenção."
         ],
         "after": [
           "Serviço ou peça fora do combinado só é feito com a sua aprovação."
         ]
       },
       {
-        "title": "Para que tipo de empresa o contrato faz sentido",
+        "title": "Para quais empresas o contrato é indicado",
         "body": [
           "Costuma compensar quando há muitos equipamentos ou quando uma parada estraga mercadoria:"
         ],
@@ -5029,7 +5029,7 @@
           "<strong>Supermercados, mercados e açougues</strong>, com balcão, ilha, expositor e câmara na mesma loja.",
           "<strong>Hotéis e pousadas</strong>, com máquina de gelo, frigobar, cozinha e bar.",
           "<strong>Restaurantes e lanchonetes</strong>, com uma ou mais unidades.",
-          "<strong>Clubes</strong>, que somam bar, cozinha, salão e ar-condicionado.",
+          "<strong>Clubes</strong>, com bar, cozinha, salão e ar-condicionado.",
           "<strong>Escolas e universidades</strong>, com cantina, refeitório e salas climatizadas.",
           "<strong>Cozinhas industriais e distribuidoras</strong>, que dependem da câmara fria."
         ]
@@ -5138,12 +5138,12 @@
     "metaDescription": "Manutenção de câmara fria, ilha, balcão e expositor para supermercados no Rio e Grande Rio. Conserto, visitas programadas e contrato por loja ou rede.",
     "heroTitle": "Manutenção de equipamentos de refrigeração para supermercados no Rio",
     "highlight": "supermercados",
-    "heroLead": "No supermercado, um balcão que perde temperatura de madrugada vira mercadoria no lixo de manhã. A Santos cuida da loja inteira, da câmara do estoque à ilha do corredor.",
+    "heroLead": "Quando um balcão perde temperatura de madrugada, o supermercado pode perder mercadoria. A Santos conserta e faz a manutenção de balcões, ilhas, expositores, câmaras frias e máquinas de gelo.",
     "heroImageLabel": "Refrigeração para supermercados — Santos Refrigeração Comercial",
-    "servicesTitle": "A loja inteira com uma equipe só",
+    "servicesTitle": "Uma equipe para toda a refrigeração da loja",
     "intro": [
-      "Um supermercado tem frio em quase todo setor, e cada um falha de um jeito. Ter a mesma equipe olhando tudo ajuda a descobrir a causa: às vezes o problema do balcão está na porta da loja, na grade tampada por mercadoria ou no condensador que ninguém limpou.",
-      "Consertamos o equipamento que parou e fazemos manutenção com data marcada. Para juntar tudo num plano só, veja o <a href=\"/contrato-de-manutencao-refrigeracao.html\">contrato de manutenção de refrigeração</a>."
+      "Quase todos os setores do supermercado usam refrigeração, e cada equipamento tem defeitos próprios. Quando a mesma equipe cuida de todos, fica mais fácil descobrir a causa: às vezes o problema do balcão está na porta da loja, na grade tampada por mercadoria ou no condensador que ninguém limpou.",
+      "Consertamos o equipamento que parou e fazemos manutenção com data marcada. Para reunir todos os equipamentos em um plano, veja o <a href=\"/contrato-de-manutencao-refrigeracao.html\">contrato de manutenção de refrigeração</a>."
     ],
     "servicesListTitle": "O que fazemos no supermercado",
     "services": [
@@ -5160,10 +5160,10 @@
       {
         "title": "O que costuma dar problema em cada setor",
         "body": [
-          "Cada setor da loja castiga o equipamento de uma forma:"
+          "Os defeitos mais comuns em cada setor:"
         ],
         "list": [
-          "<strong>Açougue:</strong> <a href=\"/balcao-refrigerado.html\">balcão refrigerado</a> com vidro suando, dreno entupido ou carne escurecendo antes da hora.",
+          "<strong>Açougue:</strong> <a href=\"/balcao-refrigerado.html\">balcão refrigerado</a> com vidro suando, dreno entupido ou carne escurecendo antes do esperado.",
           "<strong>Frios e laticínios:</strong> <a href=\"/expositor-de-bebidas.html\">expositor</a> que gela embaixo e esquenta em cima, quase sempre com a saída de ar tampada.",
           "<strong>Congelados:</strong> <a href=\"/ilha-de-congelados.html\">ilha</a> com gelo nas bordas, tampa que não fecha ou degelo que falha.",
           "<strong>Bebidas:</strong> <a href=\"/cervejeira.html\">cervejeira</a> e expositor que não recuperam a temperatura depois da reposição.",
@@ -5172,16 +5172,16 @@
         ]
       },
       {
-        "title": "Como fazer a manutenção sem atrapalhar a loja",
+        "title": "Manutenção sem atrapalhar as vendas",
         "body": [
-          "A visita é combinada com a gerência, setor por setor, longe do horário de maior movimento. Quando é preciso esvaziar um balcão ou uma ilha, avisamos antes, para a equipe da loja separar espaço na câmara.",
-          "Se a loja tem dois equipamentos do mesmo tipo, a manutenção começa por um deles. Assim o setor continua vendendo."
+          "A visita é combinada com a gerência, setor por setor, fora do horário de maior movimento. Quando é preciso esvaziar um balcão ou uma ilha, avisamos antes, para a equipe da loja separar espaço na câmara.",
+          "Se a loja tem dois equipamentos do mesmo tipo, a manutenção começa por um deles. Assim o setor tem mais chance de continuar vendendo."
         ]
       },
       {
         "title": "Rede de supermercados: comece por uma loja",
         "body": [
-          "Quem tem várias lojas não precisa decidir tudo de uma vez. Uma loja serve de teste: fazemos o levantamento, seguimos o plano e a rede vê na prática como ficou. Depois, o mesmo modelo vai para as outras unidades, com ajuste para o que cada uma tem."
+          "Quem tem várias lojas não precisa decidir tudo de uma vez. Uma loja serve de teste: fazemos o levantamento, seguimos o plano e a rede avalia o resultado. Depois, o mesmo modelo vai para as outras unidades, com os ajustes que cada uma precisar."
         ]
       }
     ],
@@ -5210,7 +5210,7 @@
       [
         "thermometer-sun",
         "Temperatura que sobe à tarde",
-        "Com a loja cheia, o equipamento não acompanha."
+        "Com a loja cheia, o equipamento não mantém a temperatura."
       ],
       [
         "droplets",
@@ -5244,7 +5244,7 @@
     "faq": [
       [
         "Dá para consertar sem esvaziar o balcão?",
-        "Muitas vezes sim. Quando for preciso esvaziar, avisamos antes para a loja se organizar."
+        "Depende do defeito e da parte que precisa ser acessada. Quando for preciso retirar os produtos, avisamos antes para a loja se organizar."
       ],
       [
         "Vocês atendem uma rede com várias lojas?",
@@ -5272,11 +5272,11 @@
     "metaDescription": "Máquina de gelo, frigobar, câmara fria e cozinha de hotel no Rio e Grande Rio. Conserto e contrato de manutenção, com levantamento dos equipamentos.",
     "heroTitle": "Manutenção de refrigeração para hotéis e pousadas no Rio de Janeiro",
     "highlight": "hotéis e pousadas",
-    "heroLead": "Hotel tem frio espalhado pelo prédio todo: gelo nos andares, frigobar nos quartos, câmara na cozinha, chopeira no bar. A Santos levanta tudo e cuida em um contrato só.",
+    "heroLead": "Um hotel tem equipamentos de refrigeração em vários lugares: máquina de gelo nos andares, frigobar nos quartos, câmara fria na cozinha e chopeira no bar. A Santos cuida de todos, com conserto avulso ou contrato de manutenção.",
     "heroImageLabel": "Refrigeração para hotéis — Santos Refrigeração Comercial",
-    "servicesTitle": "Do frigobar do quarto à câmara da cozinha",
+    "servicesTitle": "Conserto e manutenção para todo o hotel",
     "intro": [
-      "No hotel, o defeito chega primeiro ao hóspede: a máquina do andar sem gelo, o frigobar quente, a bebida morna no bar. A manutenção programada serve para achar o problema antes dele.",
+      "No hotel, quem percebe o defeito primeiro costuma ser o hóspede: a máquina do andar está sem gelo, o frigobar não gela ou a bebida do bar sai quente. A manutenção programada ajuda a encontrar o problema antes disso.",
       "Atendemos hotel, pousada e hostel no Rio de Janeiro e no Grande Rio, com conserto avulso ou com <a href=\"/contrato-de-manutencao-refrigeracao.html\">contrato de manutenção</a> para todos os equipamentos."
     ],
     "servicesListTitle": "O que fazemos em hotéis e pousadas",
@@ -5292,12 +5292,12 @@
     ],
     "sections": [
       {
-        "title": "Onde está o frio do hotel",
+        "title": "Equipamentos que atendemos em cada área do hotel",
         "body": [
-          "O levantamento é feito por área, porque cada uma tem um ritmo:"
+          "Cada área do hotel tem equipamentos e horários de uso diferentes:"
         ],
         "list": [
-          "<strong>Andares:</strong> <a href=\"/maquina-de-gelo.html\">máquina de gelo</a> usada por todo mundo, a qualquer hora.",
+          "<strong>Andares:</strong> <a href=\"/maquina-de-gelo.html\">máquina de gelo</a> de uso dos hóspedes.",
           "<strong>Quartos:</strong> <a href=\"/conserto-de-geladeira.html\">frigobar</a> e <a href=\"/manutencao-ar-condicionado.html\">ar-condicionado</a>.",
           "<strong>Cozinha:</strong> <a href=\"/camara-fria.html\">câmara fria</a>, <a href=\"/geladeira-comercial.html\">geladeira</a> e <a href=\"/conserto-de-freezer-comercial.html\">freezer</a>.",
           "<strong>Bar e piscina:</strong> <a href=\"/chopeiras.html\">chopeira</a>, <a href=\"/cervejeira.html\">cervejeira</a> e <a href=\"/expositor-de-bebidas.html\">expositor de bebidas</a>."
@@ -5307,13 +5307,13 @@
         "title": "Máquina de gelo de hotel: por que ela produz menos no verão",
         "body": [
           "A máquina tira calor da água e joga esse calor no ambiente. Quando a copa do andar está quente ou o condensador está coberto de poeira, ela demora mais em cada ciclo e entrega menos gelo no dia, bem na época em que o hóspede mais pede.",
-          "Filtro vencido e incrustação na placa pioram a conta: o gelo sai turvo, oco ou quebrado. Por isso a visita junta limpeza do condensador, higienização do circuito de água e conferência do ciclo."
+          "Filtro vencido e crosta de calcário na placa também atrapalham: o gelo sai turvo, oco ou quebrado. Por isso a visita inclui a limpeza do condensador, a higienização do circuito de água e o teste da produção de gelo."
         ]
       },
       {
         "title": "Manutenção sem incomodar o hóspede",
         "body": [
-          "Quartos são feitos em lotes, de acordo com a ocupação. Cozinha e bar entram nos intervalos entre os serviços. Tudo é combinado antes com a manutenção ou a governança do hotel.",
+          "Os quartos são atendidos aos poucos, conforme a ocupação. Na cozinha e no bar, a equipe trabalha nos intervalos de menor movimento. Tudo é combinado antes com a manutenção ou a governança do hotel.",
           "O melhor momento para revisar é antes da alta temporada. Verão, Réveillon e Carnaval são os períodos em que uma máquina parada faz mais falta."
         ]
       }
@@ -5327,7 +5327,7 @@
       "/assets/trab-cf-2.webp"
     ],
     "galleryCols": 3,
-    "galleryTitle": "Equipamentos como os do seu hotel",
+    "galleryTitle": "Equipamentos que já atendemos",
     "galleryLead": "Fotos de atendimentos da Santos em comércios.",
     "galleryAlt": "Equipamento atendido pela Santos",
     "galleryAlts": [

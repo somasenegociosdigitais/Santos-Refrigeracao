@@ -74,9 +74,10 @@ const FOTO = { '/camara-fria.html': 'camara2', '/maquina-de-gelo.html': 'gelo', 
 const ORDEM = ['/camara-fria.html', '/maquina-de-gelo.html'];
 const grade = [...GRADE_HOME].filter((g) => FOTO[g[3]]).sort((a, b) => (ORDEM.indexOf(a[3]) + 1 || 9) - (ORDEM.indexOf(b[3]) + 1 || 9));
 const adega = GRADE_HOME.find((g) => g[3] === '/adega-vinhos.html');
-const temps = [['t30', 'Ultra freezer a −30 °C', '−30°', 10, 'Painel de um ultra freezer marcando 30 graus negativos', '40% 12%'], ['t18', 'Gela caneca a −18 °C', '−18°', 46, 'Painel de um gela caneca marcando 18 graus negativos', '82% 50%'], ['t8', 'Cervejeira a −7,9 °C', '−7,9°', 76, 'Termostato de uma cervejeira marcando 7,9 graus negativos', '66% 50%']];
-const equip = [['Câmara fria', 'uma câmara fria'], ['Máquina de gelo', 'uma máquina de gelo'], ['Chopeira', 'uma chopeira'], ['Cervejeira', 'uma cervejeira'], ['Balcão refrigerado', 'um balcão refrigerado'], ['Geladeira comercial', 'uma geladeira comercial'], ['Ilha de congelados', 'uma ilha de congelados'], ['Ar-condicionado', 'um ar-condicionado'], ['Outro', 'um equipamento de refrigeração']];
-const sint = ['Não está gelando', 'Não liga', 'Vazando água', 'Fazendo barulho', 'Quero instalar', 'Quero um contrato'];
+const temps = [['t30', 'Ultra freezer marcando −30 °C', '−30°', 10, 'Painel de um ultra freezer marcando 30 graus negativos', '40% 12%'], ['t18', 'Gela caneca marcando −18 °C', '−18°', 46, 'Painel de um gela caneca marcando 18 graus negativos', '82% 50%'], ['t8', 'Cervejeira marcando −7,9 °C', '−7,9°', 76, 'Termostato de uma cervejeira marcando 7,9 graus negativos', '66% 50%']];
+const equip = [['Câmara fria', 'uma câmara fria'], ['Máquina de gelo', 'uma máquina de gelo'], ['Chopeira', 'uma chopeira'], ['Cervejeira', 'uma cervejeira'], ['Balcão refrigerado', 'um balcão refrigerado'], ['Geladeira comercial', 'uma geladeira comercial'], ['Freezer comercial', 'um freezer comercial'], ['Ilha de congelados', 'uma ilha de congelados'], ['Ar-condicionado', 'um ar-condicionado'], ['Outro', 'um equipamento de refrigeração']];
+const precisa = [['conserto', 'Conserto'], ['manutencao', 'Manutenção'], ['instalacao', 'Instalação'], ['contrato', 'Contrato'], ['avaliacao', 'Não sei, quero uma avaliação']];
+const sint = ['Não está gelando', 'Não liga', 'Desliga sozinho', 'Vazando água', 'Formando gelo', 'Fazendo barulho', 'Outro defeito'];
 ---
 <Base
   titulo="Refrigeração Comercial no Rio de Janeiro | Santos Refrigeração"
@@ -87,16 +88,17 @@ const sint = ['Não está gelando', 'Não liga', 'Vazando água', 'Fazendo barul
 >
 <section class="ab inicio"><div>
 <h1>Refrigeração comercial no Rio de Janeiro e Grande Rio</h1>
-<p class="lead">A <strong>Santos Refrigeração Comercial</strong> instala, conserta e faz manutenção para bares, restaurantes, mercados, açougues, padarias, distribuidoras e cozinhas profissionais. O técnico mede, mostra o problema e fecha o preço antes de começar.</p>
+<p class="lead">A <strong>Santos Refrigeração Comercial</strong> instala, conserta e faz manutenção para bares, restaurantes, mercados, açougues, padarias, distribuidoras e cozinhas profissionais. O técnico avalia o equipamento, explica a causa do defeito e informa o preço antes de começar.</p>
 <div class="bts"><a class="b" href="#pedido"><Icone nome="message-circle" tam={20} />Pedir atendimento</a></div>
-<div class="esc-t"><p id="leg" aria-live="polite"><b>{temps[0][1]}</b>Foto de painel feita pela equipe em atendimento.</p>
+<div class="esc-t"><p id="leg" aria-live="polite"><b>{temps[0][1]}</b>Temperatura no momento da foto, feita pela equipe durante um atendimento.</p>
 <div class="reg" role="group" aria-label="Escolha a temperatura">{temps.map(([f, l, r, x], i) => (<button type="button" style={'left:' + x + '%'} aria-pressed={i === 0 ? 'true' : 'false'} data-l={l}>{r}</button>))}</div></div>
 </div><figure id="fotos">{temps.map(([f, l, r, x, alt, pos], i) => (<img class={i === 0 ? 'on' : ''} src={P + f + '.webp'} alt={alt} width="1200" height="900" style={'object-position:' + pos} loading={i ? 'lazy' : 'eager'} fetchpriority={i ? 'low' : 'high'}>))}</figure></section>
 
 <section class="faixa aco" id="pedido"><div class="w ped">
-<form id="fped"><h2 class="h2">O que parou de gelar?</h2>
+<form id="fped"><h2 class="h2">Como podemos ajudar?</h2>
 <fieldset><legend>Equipamento</legend><div class="ch">{equip.map(([t, a], i) => (<label><input type="radio" name="e" value={a} checked={i === 1}><span>{t}</span></label>))}</div></fieldset>
-<fieldset><legend>O que está acontecendo</legend><div class="ch">{sint.map((t, i) => (<label><input type="radio" name="s" value={t} checked={i === 0}><span>{t}</span></label>))}</div></fieldset></form>
+<fieldset><legend>O que você precisa</legend><div class="ch">{precisa.map(([v, t], i) => (<label><input type="radio" name="p" value={v} checked={i === 0}><span>{t}</span></label>))}</div></fieldset>
+<fieldset id="fsint"><legend>O que está acontecendo</legend><div class="ch">{sint.map((t, i) => (<label><input type="radio" name="s" value={t} checked={i === 0}><span>{t}</span></label>))}</div></fieldset></form>
 <div class="msg"><h3>Sua mensagem está pronta</h3><p id="tx">Olá! Tenho uma máquina de gelo com problema: não está gelando. Podem me atender?</p>
 <a class="b" id="ir" href={wa('Olá! Tenho uma máquina de gelo com problema: não está gelando. Podem me atender?')} data-origem="monta-pedido" data-pedido="Olá! Tenho uma máquina de gelo com problema: não está gelando. Podem me atender?" target="_blank" rel="noopener nofollow"><Icone nome="message-circle" tam={20} />Enviar pelo WhatsApp</a>
 <small>Segunda a sexta, das 8h às 18h. Sábado, das 8h às 13h.</small></div>
@@ -110,7 +112,7 @@ const sint = ['Não está gelando', 'Não liga', 'Vazando água', 'Fazendo barul
 <p class="mais">Também cuidamos de <a href={adega[3]}>adega climatizada de vinhos</a>. Não encontrou seu equipamento? <a href={zapOutro} target="_blank" rel="noopener nofollow">Pergunte pelo WhatsApp</a>.</p>
 </div></section>
 
-<section class="emp"><a href="/contrato-de-manutencao-refrigeracao.html"><h2 class="h2">Muitos equipamentos? Um contrato cuida de todos.</h2><p>Levantamento no local, visitas programadas e relatório do que foi feito.</p></a>
+<section class="emp"><a href="/contrato-de-manutencao-refrigeracao.html"><h2 class="h2">Tem vários equipamentos? Peça um contrato de manutenção.</h2><p>O técnico vê os equipamentos no local e a proposta diz quais entram, a frequência das visitas e o valor.</p></a>
 <a href="/refrigeracao-para-supermercados.html"><img src="/assets/trab-gcom-1.webp" alt="" loading="lazy" width="900" height="1200"><h3>Supermercados e mercados</h3></a>
 <a href="/refrigeracao-para-hoteis.html"><img src="/assets/trab-mg-5.webp" alt="" loading="lazy" width="900" height="1200"><h3>Hotéis e pousadas</h3></a></section>
 
@@ -167,6 +169,7 @@ const sint = ['Não está gelando', 'Não liga', 'Vazando água', 'Fazendo barul
 @media(max-width:860px){.inicio>div{display:contents}.inicio h1,.inicio .lead,.inicio .bts,.esc-t{margin-inline:18px}.inicio h1{padding-top:28px;order:0}.inicio .lead{order:1;padding-top:16px}.inicio .bts{order:2;padding-top:20px}.inicio figure{order:3;height:70vw;margin-top:26px}.esc-t{order:4;padding-block:18px 8px}
 .ped,.com{grid-template-columns:minmax(0,1fr)}.gs{gap:28px 14px}.gs article{grid-column:span 6}.gs .x,.gs .y{grid-column:1/-1}.gs figure{height:185px}.gs .x figure,.gs .y figure{height:280px}.gs h3{font-size:19px}
 .emp{grid-template-columns:1fr 1fr}.emp a:first-child{grid-column:1/-1;min-height:0;padding:44px 18px}.emp a{min-height:250px;padding:18px}.emp h3{font-size:20px}.com figure{min-height:0;height:96vw;max-height:520px}}
+#fped [hidden]{display:none}@media(max-width:860px){#fped .ch{gap:6px}#fped .ch span{padding:9px 11px;font-size:15.5px;min-height:44px}}
 </style>
 <script is:inline>
 (function () {
@@ -174,10 +177,13 @@ const sint = ['Não está gelando', 'Não liga', 'Vazando água', 'Fazendo barul
   b.forEach(function (x, i) { x.addEventListener('click', function () { b.forEach(function (y) { y.setAttribute('aria-pressed', y === x); }); f.forEach(function (y, j) { y.classList.toggle('on', i === j); }); l.textContent = x.dataset.l; }); });
   var fm = document.getElementById('fped'), tx = document.getElementById('tx'), ir = document.getElementById('ir');
   function monta() {
-    var d = new FormData(fm), e = d.get('e'), s = d.get('s');
-    var m = s === 'Quero instalar' ? 'Olá! Quero instalar ' + e + '. Podem me atender?' : s === 'Quero um contrato' ? 'Olá! Quero uma proposta de contrato de manutenção para ' + e + ' e outros equipamentos.' : 'Olá! Tenho ' + e + ' com problema: ' + s.toLowerCase() + '. Podem me atender?';
+    var d = new FormData(fm), e = d.get('e'), p = d.get('p'), s = d.get('s');
+    document.getElementById('fsint').hidden = p !== 'conserto';
+    var m = { conserto: 'Olá! Tenho ' + e + ' com problema: ' + s.toLowerCase() + '. Podem me atender?', manutencao: 'Olá! Preciso de manutenção em ' + e + '. Podem me atender?', instalacao: 'Olá! Quero instalar ' + e + '. Podem me atender?', contrato: 'Olá! Quero uma proposta de contrato de manutenção. Tenho ' + e + ' e outros equipamentos.', avaliacao: 'Olá! Tenho ' + e + ' e preciso da avaliação de um técnico. Podem me atender?' }[p];
     tx.textContent = m; ir.setAttribute('data-pedido', m); ir.href = 'https://wa.me/5521967826279?text=' + encodeURIComponent(m);
   }
+  var zf = document.querySelector('[data-origem="flutuante"]') || document.querySelector('.zap-flutuante');
+  if (zf && window.IntersectionObserver) new IntersectionObserver(function (v) { zf.style.visibility = v[0].isIntersecting ? 'hidden' : ''; }).observe(document.querySelector('.msg'));
   fm.addEventListener('change', monta); fm.addEventListener('submit', function (e) { e.preventDefault(); }); monta();
 })();
 </script>

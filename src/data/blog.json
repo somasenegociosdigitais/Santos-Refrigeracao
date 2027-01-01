@@ -10,8 +10,8 @@
     "readMin": 7,
     "cover": "/assets/trab-cfi-2.webp",
     "coverAlt": "Câmara fria vazia vista por dentro, com o evaporador ao fundo",
-    "excerpt": "Carne é o produto mais exigente que existe numa câmara fria. Veja como pensar a câmara do seu açougue: temperatura, tamanho, trilho, piso, porta e o que pesa no preço.",
-    "lead": "Quem tem açougue sabe: carne não perdoa. Um dia de temperatura errada e a peça escurece, solta líquido, perde peso e, no pior caso, vai para o lixo. É por isso que a câmara fria é o coração do açougue, e também por isso que ela não pode ser escolhida no olho. Aqui a gente conta o que costuma conversar com o dono do açougue na visita técnica, antes de desenhar qualquer projeto.",
+    "excerpt": "Carne exige bastante cuidado dentro da câmara fria. Veja como pensar a câmara do seu açougue: temperatura, tamanho, trilho, piso, porta e o que pesa no preço.",
+    "lead": "Quem tem açougue sabe: um dia de temperatura errada e a peça escurece, solta líquido, perde peso e, no pior caso, vai para o lixo. É por isso que a câmara fria é o coração do açougue, e também por isso que ela não pode ser escolhida no olho. Aqui a gente conta o que costuma conversar com o dono do açougue na visita técnica, antes de desenhar qualquer projeto.",
     "answer": {
       "title": "Qual câmara fria um açougue precisa?",
       "text": "Na maioria dos açougues, a câmara principal é de resfriados, trabalhando perto de zero para manter a carne fresca. Quem também trabalha com congelados costuma precisar de uma segunda câmara, ou de uma câmara dividida. O tamanho sai do volume de carne que entra por semana, e o preço depende do tamanho, do isolamento, do trilho para pendurar peças, da porta e do equipamento."
@@ -28,7 +28,7 @@
       },
       {
         "id": "tamanho",
-        "title": "2. O tamanho vem da sua entrega, não do espaço que sobrou",
+        "title": "2. O tamanho depende de quanta carne chega por semana",
         "body": [
           "A pergunta que a gente faz primeiro é: quanto de carne chega por semana, e de uma vez só? Açougue que recebe meia carcaça ou quarto de boi precisa de altura e de espaço para pendurar. Quem trabalha mais com caixas de cortes embalados precisa de prateleira e área de chão.",
           "Também conta o pico: fim de mês, véspera de feriado e fim de ano mudam muito o volume. A câmara tem que dar conta desses dias, não só da terça-feira tranquila."
@@ -218,7 +218,7 @@
       },
       {
         "id": "tamanho",
-        "title": "2. O tamanho vem do seu sábado, não da planta",
+        "title": "2. O tamanho depende do dia de maior movimento",
         "body": [
           "É comum o cliente chegar dizendo \"quero uma 2x2\". A pergunta que a gente devolve é outra: quantas caixas, fardos ou barris precisam estar gelados no sábado à noite? E quanto chega de mercadoria de uma vez?",
           "Uma distribuidora que recebe caminhão cheio precisa de piso livre e altura para empilhar. Um bar precisa de prateleira e de pegar rápido o que o garçom pediu. As duas podem ter a mesma metragem e precisar de câmaras bem diferentes. Na visita, essas respostas viram a medida certa e a força do equipamento."
@@ -226,7 +226,7 @@
       },
       {
         "id": "giro",
-        "title": "3. A bebida que chega quente pesa na conta",
+        "title": "3. Bebida que chega quente exige mais do equipamento",
         "body": [
           "Pouca gente lembra disso: a cerveja que o fornecedor entrega chega na temperatura da rua. No verão do Rio, isso é muito calor entrando de uma vez na câmara.",
           "Se o equipamento é fraco para o tanto que entra por dia, ele até gela a carga nova, mas às custas do estoque que já estava pronto. É assim que a cerveja \"esquenta\" justamente no horário de pico. Duas câmaras do mesmo tamanho, uma num bar e outra numa distribuidora, podem precisar de equipamentos bem diferentes por causa disso."
@@ -251,9 +251,9 @@
       },
       {
         "id": "chope",
-        "title": "6. Se tem chope, os barris agradecem",
+        "title": "6. Câmara fria para barris de chope",
         "body": [
-          "Em bar e casa de chope, a câmara também vira a casa dos barris. Barril bem gelado antes de ir para a chopeira ajuda muito: o chope sai com menos espuma e o equipamento não precisa compensar tudo sozinho.",
+          "Em bar e casa de chope, a câmara também guarda os barris. Barril bem gelado antes de ir para a chopeira ajuda muito: o chope sai com menos espuma e o equipamento não precisa compensar tudo sozinho.",
           "Se o problema hoje já é espuma demais no copo, a gente explica as causas em <a href=\"/blog/chopeira-com-muita-espuma.html\">chopeira com muita espuma</a>. E cuidamos da própria chopeira também, com <a href=\"/chopeiras.html\">manutenção de chopeira</a>."
         ]
       },
@@ -261,7 +261,7 @@
         "id": "preco",
         "title": "7. E quanto custa?",
         "body": [
-          "Essa é a pergunta que todo mundo faz primeiro, e a resposta honesta é: depende do que você precisa. O que mexe no valor é o tamanho, a espessura dos painéis, a porta (cega ou de vidro), o piso, o equipamento e a parte elétrica. Uma câmara de estoque e uma de exposição, do mesmo tamanho, não custam a mesma coisa.",
+          "Essa é a pergunta que todo mundo faz primeiro, e a resposta depende do que você precisa. O que mexe no valor é o tamanho, a espessura dos painéis, a porta (cega ou de vidro), o piso, o equipamento e a parte elétrica. Uma câmara de estoque e uma de exposição, do mesmo tamanho, não custam a mesma coisa.",
           "Só para ter uma ideia: em novembro de 2026, as mini câmaras prontas apareciam no varejo a partir de uns R$ 5,5 mil (700 litros), e anúncios de câmara modular pequena e nova partiam de R$ 10 mil a R$ 20 mil, sem contar piso, elétrica e instalação. Uma câmara para bebidas de bar ou distribuidora geralmente fica acima disso, porque precisa de mais volume e, muitas vezes, de porta de vidro.",
           "Juntamos faixas de referência e explicamos o peso de cada item em <a href=\"/blog/quanto-custa-camara-fria.html\">quanto custa uma câmara fria</a>. Mas o preço de verdade, fechado, só sai depois que a gente vê o local. Se o seu negócio é açougue, veja também <a href=\"/blog/camara-fria-para-acougue.html\">câmara fria para açougue</a>.",
           "Quer saber quanto fica a sua? Mande pelo WhatsApp o que você precisa guardar, quantas caixas gira no dia de mais movimento e onde a câmara vai ficar. A gente marca a visita e passa o projeto com preço fechado."
@@ -610,9 +610,9 @@
           "wide": true
         },
         "body": [
-          "A câmara fria congelando o evaporador é a causa mais comum de câmara que não gela. O evaporador é a serpentina com ventiladores que fica dentro da câmara. Ele resfria o ar que passa pelas aletas, e a umidade desse ar vira gelo na superfície.",
+          "Evaporador congelado é uma causa frequente de câmara fria que não gela. O evaporador é a serpentina com ventiladores que fica dentro da câmara. Ele resfria o ar que passa pelas aletas, e a umidade desse ar vira gelo na superfície.",
           "Um pouco de gelo é normal e sai no degelo. Quando o gelo se acumula até formar um bloco, o ar não passa mais pelas aletas. O compressor continua ligado, mas o frio não chega à mercadoria, e a temperatura sobe mesmo com o equipamento funcionando.",
-          "<strong>Como conferir:</strong> abra a câmara e olhe o evaporador. Aletas cobertas por gelo branco e grosso, ou gelo envolvendo os ventiladores, indicam que o degelo não está dando conta."
+          "<strong>Como conferir:</strong> abra a câmara e olhe o evaporador, sem tirar a proteção nem encostar nos ventiladores. Aletas cobertas por gelo branco e grosso, ou gelo envolvendo os ventiladores, indicam que o degelo não está dando conta."
         ]
       },
       {
@@ -625,7 +625,7 @@
           "wide": true
         },
         "body": [
-          "O degelo câmara fria é o ciclo em que a refrigeração para por alguns minutos para derreter o gelo do evaporador. Em câmara de resfriados, o degelo costuma ser feito só com a parada do compressor. Em câmara de congelados, uma resistência elétrica aquece o evaporador, porque o ar interno está frio demais para derreter o gelo sozinho. As outras diferenças entre os dois tipos estão em <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">câmara fria de resfriados ou de congelados</a>.",
+          "O degelo da câmara fria é o ciclo em que a refrigeração para por alguns minutos para derreter o gelo do evaporador. Em câmara de resfriados, o degelo costuma ser feito só com a parada do compressor. Em câmara de congelados, uma resistência elétrica aquece o evaporador, porque o ar interno está frio demais para derreter o gelo sozinho. As outras diferenças entre os dois tipos estão em <a href=\"/blog/camara-fria-resfriados-ou-congelados.html\">câmara fria de resfriados ou de congelados</a>.",
           "O degelo falha quando a resistência queima, quando o controlador está com intervalo ou duração errados ou quando o sensor de fim de degelo dá leitura errada. A água do degelo também precisa escoar: dreno entupido ou congelado devolve a água para a bandeja, e ela congela de novo.",
           "<strong>Como conferir:</strong> observe se, de tempos em tempos, a câmara para e o gelo do evaporador diminui. Se o gelo só aumenta, o degelo não está acontecendo ou está curto demais.",
           "Quando além do gelo há água pingando dentro da câmara, veja <a href=\"/blog/camara-fria-pingando-agua.html\">câmara fria pingando água</a>."
@@ -682,7 +682,7 @@
     ],
     "diagnosis": {
       "title": "Como descobrir qual é a causa",
-      "intro": "Siga esta ordem. Os primeiros passos não precisam de ferramenta.",
+      "intro": "Siga esta ordem e só observe: não retire proteções, não toque na parte elétrica e mantenha as mãos longe dos ventiladores.",
       "steps": [
         "Meça a temperatura dentro da câmara com um termômetro e compare com o visor do controlador.",
         "Olhe o evaporador: gelo grosso nas aletas aponta para degelo, porta ou umidade.",
@@ -700,7 +700,7 @@
     "conclusion": {
       "title": "Resumo",
       "table": {
-        "intro": "Na maioria das vezes a causa está no evaporador ou na porta. Nesta tabela estão as sete causas, o sinal que identifica cada uma e o que fazer.",
+        "intro": "Nesta tabela estão as sete causas, o sinal que identifica cada uma e o que fazer.",
         "head": [
           "Causa",
           "Como identificar",
@@ -761,7 +761,7 @@
       ],
       [
         "Posso tirar o gelo do evaporador com faca ou espátula?",
-        "Não. As aletas e os tubos do evaporador são finos e furam com facilidade, e um furo causa vazamento de gás. Desligue a câmara e deixe o gelo derreter, ou chame o técnico."
+        "Não. As aletas e os tubos do evaporador são finos e furam com facilidade, e um furo causa vazamento de gás. Também não desligue a câmara com mercadoria dentro sem ter para onde levar os produtos. O mais seguro é pedir a orientação de um técnico para fazer o degelo."
       ],
       [
         "Câmara fria não gela, mas o motor está ligando. O que pode ser?",
@@ -889,7 +889,7 @@
     ],
     "diagnosis": {
       "title": "Como descobrir qual é a causa",
-      "intro": "Siga esta ordem. Os primeiros passos não precisam de ferramenta.",
+      "intro": "Siga esta ordem e só observe: não retire proteções, não toque na parte elétrica e mantenha as mãos longe dos ventiladores.",
       "steps": [
         "Confira se a máquina está ligada na tomada certa e se o disjuntor não desarmou.",
         "Veja se o registro de água está todo aberto e se a mangueira não está dobrada.",
@@ -1101,7 +1101,7 @@
     ],
     "diagnosis": {
       "title": "Como descobrir qual é a causa",
-      "intro": "Siga esta ordem. Os primeiros passos não precisam de ferramenta.",
+      "intro": "Siga esta ordem e só observe: não retire proteções, não toque na parte elétrica e mantenha as mãos longe dos ventiladores.",
       "steps": [
         "Veja se o visor mostra degelo. Se a câmara volta sozinha em alguns minutos, a parada é normal.",
         "Anote o horário de cada parada e se coincide com a hora mais quente do dia ou com outros equipamentos ligando.",
@@ -1717,7 +1717,7 @@
     ],
     "diagnosis": {
       "title": "Como descobrir qual é a causa",
-      "intro": "Siga esta ordem. Os primeiros passos não precisam de ferramenta.",
+      "intro": "Siga esta ordem e só observe: não retire proteções, não toque na parte elétrica e mantenha as mãos longe dos ventiladores.",
       "steps": [
         "Teste a vedação com uma folha de papel em quatro ou cinco pontos da porta.",
         "Olhe a grade do condensador: se não enxerga as aletas, está na hora de limpar.",
@@ -1926,7 +1926,7 @@
     ],
     "diagnosis": {
       "title": "Como descobrir qual é a causa",
-      "intro": "Siga esta ordem. Os primeiros passos não precisam de ferramenta.",
+      "intro": "Siga esta ordem e só observe: não retire proteções, não toque na parte elétrica e mantenha as mãos longe dos ventiladores.",
       "steps": [
         "Confira se a geladeira está ligada, se o disjuntor não desarmou e se a regulagem de temperatura não foi alterada.",
         "Olhe a grade do condensador e veja se o ventilador ao lado dele está girando.",
@@ -2871,7 +2871,7 @@
     ],
     "diagnosis": {
       "title": "Como descobrir qual é a causa",
-      "intro": "Siga esta ordem. Os primeiros passos não precisam de ferramenta.",
+      "intro": "Siga esta ordem e só observe: não retire proteções, não toque na parte elétrica e mantenha as mãos longe dos ventiladores.",
       "steps": [
         "Confira se a cervejeira está ligada, se o disjuntor não desarmou e se ninguém mexeu na regulagem do painel.",
         "Olhe a grade da base e veja se o ventilador do condensador está girando.",
